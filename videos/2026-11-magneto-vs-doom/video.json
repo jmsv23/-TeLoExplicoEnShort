@@ -1,0 +1,149 @@
+{
+ "titulo": "Magneto vs Doom: por qué no puede quitarle la máscara",
+ "fecha": "2026-11-27",
+ "formato": "largo+short",
+ "estilo": "comic",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo",
+   "comic": {
+    "partes": [
+     [
+      "p1",
+      [
+       "hook",
+       "d1",
+       "d2"
+      ]
+     ],
+     [
+      "p2",
+      [
+       "d3",
+       "d4"
+      ]
+     ],
+     [
+      "p3",
+      [
+       "d5",
+       "d6"
+      ]
+     ],
+     [
+      "p4",
+      [
+       "d7",
+       "conclusion",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": 20,
+    "placa": [
+     "d(\\d+)",
+     "DETALLE",
+     7
+    ]
+   },
+   "partes": true,
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "magneto-mascara-doom",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "uno",
+       "dos",
+       "tres",
+       "cuatro"
+      ]
+     ]
+    ],
+    "dias": 20,
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "d1": "misterio",
+   "d2": "misterio",
+   "d3": "doom",
+   "d4": "doom",
+   "d5": "misterio",
+   "d6": "accion",
+   "d7": "accion",
+   "conclusion": "doom",
+   "cierre": "hook",
+   "uno": "misterio",
+   "dos": "doom",
+   "tres": "accion",
+   "cuatro": "doom"
+  }
+ },
+ "pronunciacion": [
+  [
+   "Entertainment Weekly",
+   "Entertéinment Uíkli"
+  ],
+  [
+   "SlashFilm",
+   "Slash Film"
+  ],
+  [
+   "Jack Kirby",
+   "Yak Kérbi"
+  ],
+  [
+   "Kirby",
+   "Kérbi"
+  ],
+  [
+   "John Byrne",
+   "Yon Bern"
+  ],
+  [
+   "IGN",
+   "i, ge, ene"
+  ],
+  [
+   "McKellen",
+   "Mac Kélen"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": "hecho",
+  "montaje": {
+   "largo": "hecho",
+   "short-01": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {}
+}

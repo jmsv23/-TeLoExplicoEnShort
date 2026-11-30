@@ -1,0 +1,32 @@
+{
+ "titulo": "Los Nuevos Vengadores (Thunderbolts) en Doomsday",
+ "fecha": "2026-11-27",
+ "formato": "largo+short",
+ "estilo": "comic",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo"
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": null
+  }
+ ],
+ "musica": {},
+ "pronunciacion": [],
+ "estado": {
+  "investigacion": null,
+  "brief": null,
+  "guion": null,
+  "assets": null,
+  "voz": null,
+  "montaje": null,
+  "entrega": null,
+  "publicado": null
+ },
+ "youtube": {}
+}

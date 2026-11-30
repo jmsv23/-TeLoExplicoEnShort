@@ -1,0 +1,342 @@
+{
+ "imagenes": [
+  {
+   "id": "a-magneto",
+   "archivo": "img/a-magneto.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "a-xavier",
+   "archivo": "img/a-xavier.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "a-reed",
+   "archivo": "img/a-reed.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "a-thor",
+   "archivo": "img/a-thor.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "a-cap",
+   "archivo": "img/a-cap.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "doomsday-logo",
+   "archivo": "img/doomsday-logo.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "lf/tr-magneto",
+   "archivo": "img/lf/tr-magneto.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "lf/doom-comic-clasico",
+   "archivo": "img/lf/doom-comic-clasico.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "lf/battleworld",
+   "archivo": "img/lf/battleworld.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "lf/tr-doom-cerca",
+   "archivo": "img/lf/tr-doom-cerca.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "lf/lf04/doom-rayos",
+   "archivo": "img/lf/lf04/doom-rayos.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/doom-de-pie",
+   "archivo": "img/lf/mvd/doom-de-pie.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/doom-hombro",
+   "archivo": "img/lf/mvd/doom-hombro.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/doom-ojo",
+   "archivo": "img/lf/mvd/doom-ojo.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de The Return oficial (Marvel) (the-return@44.3)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/doom-perfil",
+   "archivo": "img/lf/mvd/doom-perfil.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/magneto-cabestrillo",
+   "archivo": "img/lf/mvd/magneto-cabestrillo.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de Special Look oficial (Marvel) (special-look@19.3)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/magneto-casco",
+   "archivo": "img/lf/mvd/magneto-casco.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de Special Look oficial (Marvel) (special-look@58.3)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/magneto-esfuerzo",
+   "archivo": "img/lf/mvd/magneto-esfuerzo.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/magneto-mano",
+   "archivo": "img/lf/mvd/magneto-mano.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/magneto-ventana",
+   "archivo": "img/lf/mvd/magneto-ventana.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/mascara-jalon",
+   "archivo": "img/lf/mvd/mascara-jalon.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/mascara-ojos",
+   "archivo": "img/lf/mvd/mascara-ojos.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/mascara-verde",
+   "archivo": "img/lf/mvd/mascara-verde.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/ojos-verdes",
+   "archivo": "img/lf/mvd/ojos-verdes.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/puno-verde",
+   "archivo": "img/lf/mvd/puno-verde.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/rdj-comiccon",
+   "archivo": "img/lf/mvd/rdj-comiccon.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de The Return oficial (Marvel) (the-return@25.0)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/rdj-mascara-comiccon",
+   "archivo": "img/lf/mvd/rdj-mascara-comiccon.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de The Return oficial (Marvel) (the-return@31.0)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/thor-latveria",
+   "archivo": "img/lf/mvd/thor-latveria.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/thor-rayo",
+   "archivo": "img/lf/mvd/thor-rayo.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "lf/mvd/thor-stormbreaker",
+   "archivo": "img/lf/mvd/thor-stormbreaker.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma de spot oficial Magneto vs Doom (26-nov) (spot-tgv)",
+   "pin": true
+  },
+  {
+   "id": "comic-ff-annual-2",
+   "archivo": "img/comic-ff-annual-2.jpg",
+   "url": "https://i.ebayimg.com/images/g/oUsAAOSwQ6lifyY4/s-l1600.jpg",
+   "pagina": "https://ebay.com/itm/284878936822",
+   "fuente": "eBay",
+   "pin": true,
+   "tam": "1200x1600"
+  },
+  {
+   "id": "comic-ff278-mascara",
+   "archivo": "img/comic-ff278-mascara.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/john-byrne-updated-origin-story-of-doctor-doom-s-face-scar-when-he-first-dons-his-mask-in-fantastic-four-278-1.jpg?q=49&fit=contain&w=700&h=394&dpr=2",
+   "pagina": "https://screenrant.com/doctor-doom-face-mask-mystery-marvel-comics-answer/",
+   "fuente": "ScreenRant",
+   "pin": true,
+   "tam": "919x788"
+  },
+  {
+   "id": "comic-secret-wars-1",
+   "archivo": "img/comic-secret-wars-1.jpg",
+   "url": "https://i.ebayimg.com/images/g/cVAAAeSwBsFqOTWI/s-l1600.jpg",
+   "pagina": "https://ebay.com/itm/327226828732",
+   "fuente": "eBay",
+   "pin": true,
+   "tam": "1062x1600"
+  },
+  {
+   "id": "comic-doom-kirby-origen",
+   "archivo": "img/comic-doom-kirby-origen.jpg",
+   "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/07/doom-origin-header.jpg?q=49&fit=crop&w=480&h=400&dpr=2",
+   "pagina": "https://www.cbr.com/doctor-doom-reed-richards-relationship-explained/",
+   "fuente": "CBR",
+   "pin": true,
+   "tam": "960x800"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "lf04-trailer",
+   "url": null,
+   "archivo_original": "_motion/assets/video/camino-a-doomsday/lf/lf04-trailer.mp4",
+   "nota": "reusado de 2026-11-doomsday-equipos-y-duelos (tráiler final oficial, Marvel 23-nov)"
+  },
+  {
+   "id": "spot-tgv",
+   "url": "https://www.youtube.com/watch?v=DzgorMtx38c",
+   "nota": "spot oficial 15 s Magneto vs Doom (subido por TGV Cinemas, 26-nov)"
+  },
+  {
+   "id": "spot-kino",
+   "url": "https://www.youtube.com/watch?v=-l237RK1icA",
+   "nota": "spot oficial (KinoCheck, 26-nov)"
+  },
+  {
+   "id": "special-look",
+   "url": "https://www.youtube.com/watch?v=X1aFkAkFASk",
+   "nota": "Special Look oficial, Marvel Entertainment (Magneto con cabestrillo en 0:19)"
+  },
+  {
+   "id": "the-return",
+   "url": "https://www.youtube.com/watch?v=Fg0jyss_YnU",
+   "nota": "The Return oficial, Marvel Entertainment (RDJ en Comic-Con)"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "spot-mascara",
+   "fuente": "spot-tgv",
+   "inicio": 6.1,
+   "fin": 10.9,
+   "tipo": "voz",
+   "nota": "«I am Doom»: Magneto jala la máscara, energía verde, ojos, puño"
+  },
+  {
+   "id": "spot-dolor-extincion",
+   "fuente": "spot-tgv",
+   "inicio": 0.9,
+   "fin": 5.2,
+   "tipo": "voz",
+   "nota": "«He is pain. He is extinction.»"
+  },
+  {
+   "id": "spot-latveria",
+   "fuente": "spot-tgv",
+   "inicio": 10.5,
+   "fin": 13.05,
+   "tipo": "voz",
+   "nota": "Thor golpea a Doom en Latveria + logo"
+  },
+  {
+   "id": "short-mascara",
+   "fuente": "spot-tgv",
+   "inicio": 6.1,
+   "fin": 10.9,
+   "tipo": "voz",
+   "nota": "short: el jalón de la máscara"
+  }
+ ]
+}

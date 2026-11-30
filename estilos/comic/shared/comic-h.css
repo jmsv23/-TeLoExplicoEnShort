@@ -9,7 +9,7 @@
 .com.com-h .kw--sm, .com.com-h .ttl--sm { font-size: 90px; }
 .com.com-h .kw--lg, .com.com-h .ttl--lg { font-size: 200px; }
 .com.com-h .ono--sm { font-size: 120px; }
-.com.com-h .cap { max-width: none; font-size: 48px; white-space: nowrap; }
+.com.com-h .cap { max-width: none; font-size: 48px; white-space: nowrap; width: auto !important; } /* la caja se ajusta al texto: con ancho fijo + nowrap, el clip-path recortaba la frase */
 .com.com-h .globo, .com.com-h .nube { font-size: 48px; }
 .com.com-h .cinta { width: 2400px; height: 104px; font-size: 64px; }
 

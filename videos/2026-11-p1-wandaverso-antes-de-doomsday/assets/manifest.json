@@ -1,0 +1,659 @@
+{
+ "imagenes": [
+  {
+   "id": "rdj-thanksgiving-pizarron",
+   "archivo": "img/rdj-thanksgiving-pizarron.jpg",
+   "url": "https://imagenes.extra.ec/files/og_thumbnail/uploads/2026/11/25/6b07398f40b1d.png",
+   "pagina": "https://www.extra.ec/noticia/farandula/robert-downey-jr-pistas-esconde-imagen-avengers-doomsday-168904.html",
+   "fuente": "extra.ec",
+   "pin": true,
+   "tam": "1200x675"
+  },
+  {
+   "id": "rdj-thanksgiving-siesta",
+   "archivo": "img/rdj-thanksgiving-siesta.jpg",
+   "url": "https://thedisneyscoop.com/wp-content/uploads/2026/11/robert-downey-jr-doctor-doom-post-thanksgiving-nap.jpg",
+   "pagina": "https://thedisneyscoop.com/robert-downey-jr-shares-new-doctor-doom-thanksgiving-photo-photo",
+   "fuente": "thedisneyscoop.com",
+   "pin": true,
+   "tam": "1320x1315"
+  },
+  {
+   "id": "marvel-reloj-rojo",
+   "archivo": "img/marvel-reloj-rojo.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/doomsday-is-coming-clock-with-red-lettering-from-marvel-studios.jpg?q=49&fit=crop&w=825&dpr=2",
+   "pagina": "https://screenrant.com/visionquest-scarlet-witch-alive-elizabeth-olsen-return-avengers-doomsday/",
+   "fuente": "ScreenRant",
+   "pin": true,
+   "tam": "1650x928"
+  },
+  {
+   "id": "matalas-terry",
+   "archivo": "img/matalas-terry.jpg",
+   "url": "https://www.indiewire.com/wp-content/uploads/2026/10/GettyImages-2269113571.jpg?w=3000&h=1687&crop=1",
+   "pagina": "https://www.indiewire.com/features/interviews/terry-matalas-king-of-sci-fi-tv-visionquest-1235220300/",
+   "fuente": "IndieWire",
+   "pin": false,
+   "tam": "3000x1687"
+  },
+  {
+   "id": "olsen-retrato",
+   "archivo": "img/olsen-retrato.jpg",
+   "url": "https://people.com/thmb/AwYJbVHC-lCkRqQRXaZ9JN2nKBI=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(599x0:601x2)/elizabeth-olsen-Golden-Globes-Party-090825-30541de9d3254c679573fe44283b8685.jpg",
+   "pagina": "https://people.com/elizabeth-olsen-plunging-leather-dress-neon-green-bra-2025-golden-globes-party-tiff-11805427",
+   "fuente": "People",
+   "pin": false,
+   "tam": "1200x1800"
+  },
+  {
+   "id": "sylvie-loki",
+   "archivo": "img/sylvie-loki.jpg",
+   "url": "https://images.bauerhosting.com/legacy/media/60d8/fefd/71a1/7f0a/6cc3/b4fb/loki-sylvie.jpg?ar=16:9&fit=crop&crop=top&auto=format&w=1440&q=80",
+   "pagina": "https://www.empireonline.com/tv/features/loki-sophia-di-martino-talks-about-songs-sexuality-scoring-the-role-of-sylvie-and-more/",
+   "fuente": "Empire",
+   "pin": false,
+   "tam": "1440x810"
+  },
+  {
+   "id": "iw-vision-muerte",
+   "archivo": "img/iw-vision-muerte.jpg",
+   "url": "https://i.redd.it/3g2h1ufmq7d11.jpg",
+   "pagina": "https://www.reddit.com/r/marvelstudios/comments/93bfs0/in_infinity_war_when_wanda_is_destroying_the_mind/",
+   "fuente": "Reddit",
+   "pin": true,
+   "tam": "1897x802"
+  },
+  {
+   "id": "mom-poster",
+   "archivo": "img/mom-poster.jpg",
+   "url": "https://m.media-amazon.com/images/I/71Qi2jmfLnL.jpg",
+   "pagina": "https://www.amazon.com/dr-strange-multiverse-madness-poster/s?k=dr-strange-multiverse-of-madness-poster",
+   "fuente": "Amazon",
+   "pin": false,
+   "tam": "1166x1603"
+  },
+  {
+   "id": "visionquest-poster",
+   "archivo": "img/visionquest-poster.jpg",
+   "url": "https://cdn.marvel.com/content/2x/visionquest_d23_poster.webp",
+   "pagina": "https://www.marvel.com/articles/tv-shows/visionquest-d23-2026-trailer-poster-paul-bettany",
+   "fuente": "Marvel.com",
+   "pin": false,
+   "tam": "1086x1609"
+  },
+  {
+   "id": "comic-xmen-4-1964",
+   "archivo": "img/comic-xmen-4-1964.jpg",
+   "url": "https://goldenapplecomics.com/cdn/shop/files/32_0c5ae4ba-15cb-40a6-935b-02ecd64fbcb8.jpg?v=1739386152&width=1946",
+   "pagina": "https://goldenapplecomics.com/products/uncanny-x-men-4-marvel-1964-gd-vg-1st-scarlet-witch-quicksilver-magneto-1",
+   "fuente": "GoldenApple",
+   "pin": false,
+   "tam": "1946x2872"
+  },
+  {
+   "id": "russo-hermanos",
+   "archivo": "img/russo-hermanos.jpg",
+   "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/04/FotoJet-2026-04-13T095056.460.jpg?w=1920&h=1080&crop=1",
+   "pagina": "https://www.hollywoodreporter.com/news/general-news/russo-brothers-agbo-partners-with-sxsw-london-joe-anthony-1236562364/",
+   "fuente": "HollywoodReporter",
+   "pin": false,
+   "tam": "1920x1080"
+  },
+  {
+   "id": "clea-theron",
+   "archivo": "img/clea-theron.jpg",
+   "url": "https://images.thedirect.com/media/article_full/marvel-charlize-theron-doctor-strange-clea.jpg",
+   "pagina": "https://thedirect.com/article/charlize-theron-marvel-return-question",
+   "fuente": "TheDirect",
+   "pin": false,
+   "tam": "1280x720"
+  },
+  {
+   "id": "comic-childrens-crusade",
+   "archivo": "img/comic-childrens-crusade.jpg",
+   "url": "https://s3.amazonaws.com/comicgeeks/comics/covers/large-6663606.jpg?1783793564",
+   "pagina": "https://leagueofcomicgeeks.com/comic/6663606/avengers-the-childrens-crusade-1",
+   "fuente": "LeagueOfComicGeeks",
+   "pin": false,
+   "tam": "600x932"
+  },
+  {
+   "id": "comic-house-of-m-1",
+   "archivo": "img/comic-house-of-m-1.jpg",
+   "url": "https://i.pinimg.com/originals/cf/da/a4/cfdaa41c470e4b0325970136fb42e606.jpg",
+   "pagina": "https://www.pinterest.com/pin/386394843012077598/",
+   "fuente": "Pinterest",
+   "pin": true,
+   "tam": "1680x2594"
+  },
+  {
+   "id": "olsen-cara",
+   "archivo": "img/olsen-cara.jpg",
+   "url": "https://www.instyle.com/thmb/Z7Td7PRKLRFRwLawAc7x1KHDlC4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/instyle-elizabeth-olsen-009-1a72a1af2841435d8bf2d2829a037e4b.jpg",
+   "pagina": "https://www.instyle.com/elizabeth-olsen-eternity-interview-2025-11823757",
+   "fuente": "InStyle",
+   "pin": false,
+   "tam": "1500x1875"
+  },
+  {
+   "id": "agatha-poster",
+   "archivo": "img/agatha-poster.jpg",
+   "url": "https://image.tmdb.org/t/p/original/qiTk8O471Rvrbq8u1wnBKh0ZqGo.jpg",
+   "pagina": "https://www.themoviedb.org/tv/138501-agatha-all-along/images/posters",
+   "fuente": "TMDB",
+   "pin": false,
+   "tam": "2000x3000"
+  },
+  {
+   "id": "wandavision-poster",
+   "archivo": "img/wandavision-poster.jpg",
+   "url": "https://image.tmdb.org/t/p/original/jajNJI903SeUdq6JRgZ85RFgg6V.jpg",
+   "pagina": "https://www.themoviedb.org/tv/85271-wandavision/images/posters?language=en-US",
+   "fuente": "TMDB",
+   "pin": false,
+   "tam": "2000x3000"
+  },
+  {
+   "id": "winter-soldier-wanda",
+   "archivo": "img/winter-soldier-wanda.jpg",
+   "url": "https://thedirect.s3.amazonaws.com/media/photos/WVpic2.jpg",
+   "pagina": "https://thedirect.com/article/wandavision-connection-captain-america-the-winter-soldier-easter-eggs",
+   "fuente": "TheDirect",
+   "pin": false,
+   "tam": "800x841"
+  },
+  {
+   "id": "comic-doom-wanda-boda",
+   "archivo": "img/comic-doom-wanda-boda.jpg",
+   "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2021/08/Scarlet-Witch-Doctor-Doom-Young-Avengers.jpg?q=50&fit=crop&w=825&dpr=1.5",
+   "pagina": "https://www.cbr.com/scarlet-witch-doctor-doom-odd-romance/",
+   "fuente": "CBR",
+   "pin": false,
+   "tam": "825x413"
+  },
+  {
+   "id": "wv-hex-sitcom",
+   "archivo": "img/wv-hex-sitcom.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=MG48pedG2zc",
+   "fuente": "fotograma oficial Marvel: vq-i-lost-wanda @ 01:12.0",
+   "pin": true,
+   "tam": "1440x1080"
+  },
+  {
+   "id": "wv-wanda-vision-pareja",
+   "archivo": "img/wv-wanda-vision-pareja.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=ETlyrQTwioQ",
+   "fuente": "fotograma oficial Marvel: wv-grief @ 00:43.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "wv-gemelos",
+   "archivo": "img/wv-gemelos.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=MG48pedG2zc",
+   "fuente": "fotograma oficial Marvel: vq-i-lost-wanda @ 01:00.0",
+   "pin": true,
+   "tam": "1440x1080"
+  },
+  {
+   "id": "wv-bruja-escarlata",
+   "archivo": "img/wv-bruja-escarlata.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=aWzlQ2N6qqg",
+   "fuente": "fotograma oficial Marvel: mom-trailer @ 00:47.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "mom-wanda-oscura",
+   "archivo": "img/mom-wanda-oscura.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=aWzlQ2N6qqg",
+   "fuente": "fotograma oficial Marvel: mom-trailer @ 01:54.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "agatha-kathryn-hahn",
+   "archivo": "img/agatha-kathryn-hahn.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=R9pXbNz6Vbw",
+   "fuente": "fotograma oficial Marvel: agatha-trailer @ 00:10.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "agatha-billy-teen",
+   "archivo": "img/agatha-billy-teen.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=k7cJYRabjMQ",
+   "fuente": "fotograma oficial Marvel: agatha-find-tommy @ 01:06.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "agatha-rio-muerte",
+   "archivo": "img/agatha-rio-muerte.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=R9pXbNz6Vbw",
+   "fuente": "fotograma oficial Marvel: agatha-trailer @ 01:49.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "agatha-camino-brujas",
+   "archivo": "img/agatha-camino-brujas.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=R9pXbNz6Vbw",
+   "fuente": "fotograma oficial Marvel: agatha-trailer @ 01:47.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "vq-vision",
+   "archivo": "img/vq-vision.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=sXKnmgmbkoE",
+   "fuente": "fotograma oficial Marvel: vq-trailer @ 00:50.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "vq-ultron",
+   "archivo": "img/vq-ultron.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=sXKnmgmbkoE",
+   "fuente": "fotograma oficial Marvel: vq-trailer @ 00:36.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "vq-jocasta",
+   "archivo": "img/vq-jocasta.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=sXKnmgmbkoE",
+   "fuente": "fotograma oficial Marvel: vq-trailer @ 01:57.0",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "vq-ultravision",
+   "archivo": "img/vq-ultravision.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=WcUacQlY3pU",
+   "fuente": "fotograma oficial Marvel: vq-broadcasting @ 00:07.0",
+   "pin": true,
+   "tam": "608x1080"
+  },
+  {
+   "id": "doomsday-brujas-latveria",
+   "archivo": "img/doomsday-brujas-latveria.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma oficial Marvel: doomsday-trailer-final @ 01:26.0",
+   "pin": true,
+   "tam": "2560x1072"
+  },
+  {
+   "id": "doom-rdj-mascara",
+   "archivo": "img/doom-rdj-mascara.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma oficial Marvel: doomsday-trailer-final @ 01:24.0",
+   "pin": true,
+   "tam": "2560x1072"
+  },
+  {
+   "id": "doomsday-titulo",
+   "archivo": "img/doomsday-titulo.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma oficial Marvel: doomsday-trailer-final @ 02:47.0",
+   "pin": true,
+   "tam": "2560x1072"
+  },
+  {
+   "id": "re/a-scarlet",
+   "archivo": "img/re/a-scarlet.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true,
+   "tam": "1046x1533"
+  },
+  {
+   "id": "re/brujas",
+   "archivo": "img/re/brujas.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true,
+   "tam": "1920x690"
+  },
+  {
+   "id": "re/doom-catedral",
+   "archivo": "img/re/doom-catedral.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true,
+   "tam": "1920x690"
+  },
+  {
+   "id": "re/doom-comic-clasico",
+   "archivo": "img/re/doom-comic-clasico.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true,
+   "tam": "472x640"
+  },
+  {
+   "id": "re/doom-rayos",
+   "archivo": "img/re/doom-rayos.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true,
+   "tam": "1920x690"
+  },
+  {
+   "id": "re/doomsday-poster",
+   "archivo": "img/re/doomsday-poster.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true,
+   "tam": "1600x2400"
+  },
+  {
+   "id": "re/house-of-m-portada",
+   "archivo": "img/re/house-of-m-portada.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true,
+   "tam": "1680x2594"
+  },
+  {
+   "id": "re/olsen-bruja-corona",
+   "archivo": "img/re/olsen-bruja-corona.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-top-5-actrices-marvel",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "re/olsen-bruja-darkhold",
+   "archivo": "img/re/olsen-bruja-darkhold.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-top-5-actrices-marvel",
+   "pin": true,
+   "tam": "3836x1600"
+  },
+  {
+   "id": "re/olsen-wanda-promo",
+   "archivo": "img/re/olsen-wanda-promo.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-top-5-actrices-marvel",
+   "pin": true,
+   "tam": "4072x6102"
+  },
+  {
+   "id": "re/olsen-wandavision-cocina",
+   "archivo": "img/re/olsen-wandavision-cocina.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-top-5-actrices-marvel",
+   "pin": true,
+   "tam": "3840x2160"
+  },
+  {
+   "id": "re/olsen-wandavision-traje",
+   "archivo": "img/re/olsen-wandavision-traje.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-top-5-actrices-marvel",
+   "pin": true,
+   "tam": "4096x2730"
+  },
+  {
+   "id": "re/tr-doom-cerca",
+   "archivo": "img/re/tr-doom-cerca.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true,
+   "tam": "1920x800"
+  },
+  {
+   "id": "re/visionquest-wanda-revive",
+   "archivo": "img/re/visionquest-wanda-revive.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-top-5-actrices-marvel",
+   "pin": true,
+   "tam": "2000x1125"
+  },
+  {
+   "id": "vq-tommy",
+   "archivo": "img/vq-tommy.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=sXKnmgmbkoE",
+   "fuente": "fotograma oficial Marvel: vq-trailer @ 01:44.5",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "vq-abrazo",
+   "archivo": "img/vq-abrazo.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=sXKnmgmbkoE",
+   "fuente": "fotograma oficial Marvel: vq-trailer @ 02:14.3",
+   "pin": true,
+   "tam": "1920x804"
+  },
+  {
+   "id": "doomsday-logo",
+   "archivo": "img/doomsday-logo.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "mom-wundagore",
+   "archivo": "img/mom-wundagore.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=2MoDTg95okY",
+   "fuente": "fotograma de vq-poscreditos-limpio @ 00:12.0 (final de MoM, Wanda derrumba Wundagore)",
+   "pin": true,
+   "tam": "1920x1080"
+  },
+  {
+   "id": "mom-wundagore-monte",
+   "archivo": "img/mom-wundagore-monte.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=2MoDTg95okY",
+   "fuente": "fotograma de vq-poscreditos-limpio @ 00:09.3 (monte Wundagore)",
+   "pin": true,
+   "tam": "1920x1080"
+  },
+  {
+   "id": "mom-wanda-herida",
+   "archivo": "img/mom-wanda-herida.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=aWzlQ2N6qqg",
+   "fuente": "fotograma oficial Marvel: mom-trailer @ 02:00.6",
+   "pin": true,
+   "tam": "1920x804"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "vq-i-lost-wanda",
+   "url": "https://www.youtube.com/watch?v=MG48pedG2zc"
+  },
+  {
+   "id": "vq-like-mother",
+   "url": "https://www.youtube.com/watch?v=1UE2Oh_IwHs"
+  },
+  {
+   "id": "vq-ep8-clip",
+   "url": "https://www.youtube.com/watch?v=v4hcVRzht18"
+  },
+  {
+   "id": "vq-broadcasting",
+   "url": "https://www.youtube.com/watch?v=WcUacQlY3pU"
+  },
+  {
+   "id": "vq-finalizing",
+   "url": "https://www.youtube.com/watch?v=M3HnYC5ypzA"
+  },
+  {
+   "id": "vq-trailer",
+   "url": "https://www.youtube.com/watch?v=sXKnmgmbkoE"
+  },
+  {
+   "id": "doomsday-the-return",
+   "url": "https://www.youtube.com/watch?v=Fg0jyss_YnU"
+  },
+  {
+   "id": "doomsday-return-together",
+   "url": "https://www.youtube.com/watch?v=m5UXf0zQn5A"
+  },
+  {
+   "id": "doomsday-trailer-final",
+   "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+  },
+  {
+   "id": "wv-grief",
+   "url": "https://www.youtube.com/watch?v=ETlyrQTwioQ"
+  },
+  {
+   "id": "mom-trailer",
+   "url": "https://www.youtube.com/watch?v=aWzlQ2N6qqg"
+  },
+  {
+   "id": "agatha-trailer",
+   "url": "https://www.youtube.com/watch?v=R9pXbNz6Vbw"
+  },
+  {
+   "id": "agatha-find-tommy",
+   "url": "https://www.youtube.com/watch?v=k7cJYRabjMQ"
+  },
+  {
+   "id": "vq-poscreditos",
+   "url": "https://www.youtube.com/watch?v=2MoDTg95okY",
+   "nota": "reupload de terceros (NETFLIX PROBLEMS): Marvel no publicó la escena; excepción aprobada por el usuario 30-nov"
+  },
+  {
+   "id": "vq-poscreditos-limpio",
+   "url": null,
+   "nota": "derivado: vq-poscreditos 0-27 s con delogo=x=1665:y=40:w=240:h=120 (quita marca de agua)",
+   "pin": true
+  }
+ ],
+ "cortes": [
+  {
+   "id": "largo-c01",
+   "fuente": "vq-poscreditos-limpio",
+   "inicio": 17.4,
+   "fin": 21.7,
+   "tipo": "voz",
+   "bloque": "hook",
+   "nota": "Doom levanta escombros: «Scarlet Witch, awaken.»",
+   "pin": true
+  },
+  {
+   "id": "largo-c02",
+   "fuente": "wv-grief",
+   "inicio": 131.9,
+   "fin": 138.2,
+   "tipo": "voz",
+   "bloque": "a1",
+   "nota": "Visión: «But what is grief, if not love persevering?»"
+  },
+  {
+   "id": "largo-c03",
+   "fuente": "mom-trailer",
+   "inicio": 106.8,
+   "fin": 115.7,
+   "tipo": "voz",
+   "bloque": "a2",
+   "nota": "Wanda: «I do it and I become the enemy. That doesn't seem fair.»"
+  },
+  {
+   "id": "largo-c04",
+   "fuente": "agatha-trailer",
+   "inicio": 48.4,
+   "fin": 53.3,
+   "tipo": "voz",
+   "bloque": "a3",
+   "nota": "«The Witches' Road will give you the thing you want most… if you make it to the end.»"
+  },
+  {
+   "id": "largo-c05",
+   "fuente": "vq-i-lost-wanda",
+   "inicio": 4.8,
+   "fin": 9.2,
+   "tipo": "voz",
+   "bloque": "a4",
+   "nota": "Visión: «I cannot have a son.» — «Thomas Shepherd is your son. Tommy Maximoff is your son.»"
+  },
+  {
+   "id": "largo-c06",
+   "fuente": "vq-trailer",
+   "inicio": 110.4,
+   "fin": 115.3,
+   "tipo": "voz",
+   "bloque": "a4",
+   "nota": "Ultrón: «Now I'm going to finish what I started, all those years ago.» — «Ultron, stop.»"
+  },
+  {
+   "id": "largo-c07",
+   "fuente": "vq-poscreditos-limpio",
+   "inicio": 17.4,
+   "fin": 25.6,
+   "tipo": "voz",
+   "bloque": "a5",
+   "nota": "Escena completa: «Scarlet Witch, awaken. Your power will be mine.» + Wanda abre los ojos",
+   "pin": true
+  },
+  {
+   "id": "short-01-c01",
+   "fuente": "vq-poscreditos-limpio",
+   "inicio": 17.6,
+   "fin": 25.6,
+   "tipo": "voz",
+   "bloque": "hook",
+   "nota": "Escena completa con la frase de Doom",
+   "pin": true
+  },
+  {
+   "id": "short-02-c01",
+   "fuente": "vq-ep8-clip",
+   "inicio": 6.0,
+   "fin": 9.6,
+   "tipo": "voz",
+   "bloque": "dos",
+   "nota": "Tommy: «Vision's in trouble. We've already lost Mom. If we don't save him, we'll lose him too.» (subtítulos quemados)"
+  },
+  {
+   "id": "short-02-c02",
+   "fuente": "vq-poscreditos-limpio",
+   "inicio": 21.4,
+   "fin": 25.6,
+   "tipo": "voz",
+   "bloque": "tres",
+   "nota": "«Your power will be mine.» + Wanda abre los ojos",
+   "pin": true
+  }
+ ]
+}

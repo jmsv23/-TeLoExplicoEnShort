@@ -1,0 +1,893 @@
+{
+ "fecha": "2026-11-30",
+ "ventana": "7d",
+ "resumen": "La semana la domina GTA 6 una semana después del lanzamiento: la carrera de los fans por portarlo a PC con IA (y la respuesta legal de Take-Two) tiene la mejor mezcla de demanda y hueco en español. En Marvel, a 18 días de Doomsday, los Russo confirmaron elementos de Dinastía de M, un regalo para la serie camino-a-doomsday (p1-wandaverso). DC cambia de jefe mañana y el rumor de Cavill sirve como gancho del largo planeado. Lo demás (Star Wars Orca, AC Hexe, Iron Man en TGA) es material de Short.",
+ "historias": [
+  {
+   "id": "gta6-pc-ia",
+   "titular": "Fans usan IA para portar GTA 6 a PC sin permiso; Take-Two tumba más de 3,000 repositorios en GitHub",
+   "categoria": "videojuegos",
+   "franquicia": "GTA",
+   "fecha_original": "2026-11-24",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 85,
+   "confianza_razon": "BBC, Polygon, TechRadar y Mashable lo reportan por separado y la baja en GitHub (aviso de Take-Two del 24 nov) es pública; el rendimiento de los ports (los «180 FPS») no está verificado.",
+   "urgencia": "alta",
+   "urgencia_razon": "Es la conversación de la semana en PC (hilo de 7.8k pts en r/pcmasterrace) y se enfría en cuanto Rockstar anuncie la versión oficial o cierre los ports.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 9,
+    "momentum": 8,
+    "oportunidad_tiempo": 8,
+    "curiosidad": 9,
+    "retencion": 7,
+    "originalidad": 7,
+    "credibilidad": 8,
+    "mercado": 9
+   },
+   "senales": [
+    "medido: autocompletado «gta 6 inteligencia artificial» (11 hits, pos 0) y «gta 6 con ia» (4 hits)",
+    "medido: semana en YouTube 20 videos, solo 1 en español, 11 con 100k+ (top 2.99M): hueco ES/EN claro",
+    "medido: Reddit r/pcmasterrace 7785 pts / 1312 comentarios",
+    "cualitativo: BBC lo cubrió, lo que lo saca de la burbuja gamer"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Tras el lanzamiento de GTA 6 solo en consolas, grupos de fans usan herramientas de IA y archivos filtrados para intentar un port no oficial a PC. Take-Two mandó un aviso DMCA el 24 de noviembre y GitHub procesó 3,007 repositorios.",
+    "que_es_nuevo": "La velocidad: en días pasó de rumor a gameplay con shaders, y ahora hay una pelea legal abierta.",
+    "por_que_importa": "Es la primera vez que la IA acelera a este nivel un port pirata de un juego AAA; pone presión a Rockstar sobre la fecha de PC.",
+    "contexto": "Rockstar siempre lanza en PC uno o dos años después (GTA V: 2013 → 2015, RDR2: 2018 → 2019). La versión oficial de PC sigue sin fecha.",
+    "confirmado": [
+     "Take-Two pidió la baja; GitHub procesó 3,007 repositorios",
+     "No hay versión oficial de PC anunciada"
+    ],
+    "incierto": [
+     "Que algún port sea realmente jugable a 180 FPS",
+     "Si Rockstar adelantará la versión de PC"
+    ],
+    "reaccion": "Divide: entusiasmo en r/pcmasterrace y críticas a la piratería.",
+    "interes_creciente": "Autocompletado ya sugiere «gta 6 inteligencia artificial»."
+   },
+   "contenido": {
+    "titulos": [
+     "GTA 6 en PC con IA: lo que está pasando y por qué Rockstar los está cerrando",
+     "Portaron GTA 6 a PC con IA en días: la guerra con Take-Two explicada",
+     "¿Cuándo sale GTA 6 en PC? La IA se adelantó a Rockstar"
+    ],
+    "angulo": "Noticia explicada + historia: cómo la IA cambió la piratería y por qué Rockstar siempre hace esperar a PC (patrón GTA V / RDR2).",
+    "hook": "GTA 6 no existe en PC… y aun así ya hay gente jugándolo. Lo hicieron con inteligencia artificial, y Take-Two acaba de borrar 3 mil repositorios.",
+    "formato": "ambos",
+    "duracion": "Short 35 s + largo 7-9 min",
+    "puntos": [
+     "Qué es el port y cómo se hizo con IA y archivos filtrados",
+     "El aviso DMCA del 24 nov y los 3,007 repositorios",
+     "Lo falso vs lo real: los videos de «180 FPS»",
+     "El patrón de Rockstar: cuánto tardó PC en GTA V y RDR2",
+     "Cuándo podría salir la versión oficial (TEORÍA)"
+    ],
+    "miniatura": "Logo de GTA 6 dentro de un monitor de PC con un candado rojo y el texto «CON IA»; sello CONFIRMADO.",
+    "seguimiento": [
+     "Short cuando Rockstar anuncie fecha de PC",
+     "Short: requisitos estimados de GTA 6 en PC (marcado TEORÍA)"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "BBC",
+     "autor": "",
+     "fecha": "2026-11-28",
+     "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
+     "tipo": "secundaria",
+     "respalda": "Carrera con IA para portar GTA 6 a PC"
+    },
+    {
+     "fuente": "Polygon",
+     "autor": "",
+     "fecha": "2026-11-27",
+     "url": "https://www.polygon.com/gta-6-pc-port-update-progress-unofficial-cyberleek-leak/",
+     "tipo": "secundaria",
+     "respalda": "Avance del port no oficial"
+    },
+    {
+     "fuente": "TechRadar",
+     "autor": "",
+     "fecha": "2026-11-28",
+     "url": "https://www.techradar.com/gaming/how-unofficial-gta-6-pc-ports-are-giving-rockstar-its-toughest-mission-yet-and-what-these-ai-powered-heists-mean-for-the-average-gamer",
+     "tipo": "secundaria",
+     "respalda": "Cómo se hacen los ports y la respuesta de Rockstar"
+    },
+    {
+     "fuente": "Mashable",
+     "autor": "",
+     "fecha": "2026-11-24",
+     "url": "https://mashable.com/tech/gta-6-pc-port-project-shut-down-by-take-two",
+     "tipo": "secundaria",
+     "respalda": "Take-Two cierra el proyecto"
+    },
+    {
+     "fuente": "NeoTeo",
+     "autor": "",
+     "fecha": "2026-11-29",
+     "url": "https://neoteo.com/en/take-two-targeted-leonida-in-the-gta-6-pc-port-takedown",
+     "tipo": "secundaria",
+     "respalda": "GitHub procesó 3,007 repositorios"
+    },
+    {
+     "fuente": "r/pcmasterrace",
+     "autor": "",
+     "fecha": "2026-11-23",
+     "url": "https://www.reddit.com/r/pcmasterrace/comments/1y49z52/gta_6_gameplay_reached_with_shaders_graphics/",
+     "tipo": "secundaria",
+     "respalda": "Tracción de la comunidad (7785 pts)"
+    }
+   ],
+   "puntaje": 82,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "doomsday-dinastia-de-m",
+   "titular": "Los Russo confirman que Avengers: Doomsday toma elementos de Dinastía de M (House of M)",
+   "categoria": "cine",
+   "franquicia": "MCU / Avengers: Doomsday",
+   "fecha_original": "2026-11-27",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 80,
+   "confianza_razon": "Declaración de los Russo a SFX Magazine recogida por ScreenRant, ComicBookMovie y Dark Horizons; lo confirmado son «elementos», no una adaptación ni la presencia de Wanda.",
+   "urgencia": "oportuna",
+   "urgencia_razon": "Vale hasta el estreno (17-18 dic) y encaja en la serie camino-a-doomsday; después pierde el factor «antes de verla».",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 9,
+    "momentum": 7,
+    "oportunidad_tiempo": 9,
+    "curiosidad": 8,
+    "retencion": 8,
+    "originalidad": 8,
+    "credibilidad": 8,
+    "mercado": 7
+   },
+   "senales": [
+    "medido: autocompletado «dinastia de m» (7 hits), «doomsday vs wanda» (7), «avengers doomsday bruja escarlata» (2)",
+    "medido: semana en YouTube 7 videos en español, 0 con 100k+ con dato de vistas",
+    "cualitativo: Meristation y Vandal ya lo publicaron en español, pero sin explicar el cómic"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Joe y Anthony Russo dijeron a SFX Magazine que Doomsday incorpora elementos de House of M y que les gustaría una adaptación más completa a futuro.",
+    "que_es_nuevo": "Primera mención oficial de Dinastía de M ligada a Doomsday; reaviva el regreso de Wanda y las «brujas latverianas».",
+    "por_que_importa": "Dinastía de M es la historia donde Wanda dice «no más mutantes»: conecta directo con la llegada de los X-Men al MCU.",
+    "contexto": "Wanda «murió» en Doctor Strange 2 (2022); Agatha All Along dejó pistas. EW publicó quiénes son las brujas latverianas del tráiler.",
+    "confirmado": [
+     "Los Russo citan elementos de House of M"
+    ],
+    "incierto": [
+     "Si Elizabeth Olsen aparece",
+     "Qué elementos concretos usan"
+    ],
+    "reaccion": "Mucha especulación sobre Wanda y las brujas latverianas.",
+    "interes_creciente": "Búsquedas de «dinastia de m» con sugerencias de cómic narrado."
+   },
+   "contenido": {
+    "titulos": [
+     "Dinastía de M en Avengers: Doomsday: qué confirmaron los Russo y qué pasa en el cómic",
+     "¿Regresa la Bruja Escarlata? Doomsday usará Dinastía de M",
+     "«No más mutantes»: el cómic que Doomsday acaba de confirmar"
+    ],
+    "angulo": "Diferencias con el cómic: qué es Dinastía de M, qué confirmaron los Russo (CONFIRMADO) y qué podría usar Doomsday (TEORÍA). Alimenta el p1-wandaverso de la serie.",
+    "hook": "Los Russo lo dijeron: Doomsday toma elementos del cómic donde la Bruja Escarlata borró a casi todos los mutantes con tres palabras.",
+    "formato": "ambos",
+    "duracion": "Short 40 s + capítulo dentro de p1-wandaverso (8-10 min)",
+    "puntos": [
+     "Qué dijeron exactamente los Russo a SFX",
+     "Dinastía de M en 60 segundos",
+     "Por qué importa con los X-Men llegando",
+     "Las brujas latverianas del tráiler (TEORÍA)",
+     "Qué no está confirmado: Wanda"
+    ],
+    "miniatura": "Wanda con los ojos rojos y la frase «NO MÁS MUTANTES»; sello CONFIRMADO / TEORÍA.",
+    "seguimiento": [
+     "Integrar en 2026-11-p1-wandaverso-antes-de-doomsday",
+     "Short post-estreno: ¿cumplió?"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "ScreenRant",
+     "autor": "",
+     "fecha": "2026-11-28",
+     "url": "https://screenrant.com/avengers-doomsday-house-of-m-scarlet-witch-russo-brothers",
+     "tipo": "secundaria",
+     "respalda": "Russo a SFX sobre House of M"
+    },
+    {
+     "fuente": "ComicBookMovie",
+     "autor": "",
+     "fecha": "2026-11-28",
+     "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-will-incorporate-elements-of-house-of-m-confirm-the-russo-brothers-a231237",
+     "tipo": "secundaria",
+     "respalda": "Confirmación de elementos de House of M"
+    },
+    {
+     "fuente": "Dark Horizons",
+     "autor": "",
+     "fecha": "2026-11-29",
+     "url": "https://darkhorizons.com/avengers-doomsday-dabbles-into-house-of-m",
+     "tipo": "secundaria",
+     "respalda": "Mismo dato"
+    },
+    {
+     "fuente": "Entertainment Weekly",
+     "autor": "",
+     "fecha": "2026-11-29",
+     "url": "https://ew.com/latverian-witches-avengers-doomsday-explained-12284981",
+     "tipo": "secundaria",
+     "respalda": "Quiénes son las brujas latverianas"
+    },
+    {
+     "fuente": "Meristation",
+     "autor": "",
+     "fecha": "2026-11-30",
+     "url": "https://as.com/meristation/cine/es-oficial-vengadores-doomsday-incorporara-elementos-de-una-de-las-historias-mas-controvertidas-de-marvel-f202611-n/",
+     "tipo": "secundaria",
+     "respalda": "Cobertura en español"
+    }
+   ],
+   "puntaje": 80,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "gta6-contenido-cortado",
+   "titular": "Rockstar North explica lo que quitó de GTA 6: tenis, cines, gatear, decorar casas y crafteo",
+   "categoria": "videojuegos",
+   "franquicia": "GTA",
+   "fecha_original": "2026-11-25",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 90,
+   "confianza_razon": "Lo dicen Rob Nelson y Scott Mitchell de Rockstar North en entrevistas con PC Games y VGC.",
+   "urgencia": "oportuna",
+   "urgencia_razon": "El interés por GTA 6 sigue en pico la semana posterior al lanzamiento; como lista es casi evergreen.",
+   "spoiler": true,
+   "dimensiones": {
+    "demanda": 9,
+    "momentum": 6,
+    "oportunidad_tiempo": 6,
+    "curiosidad": 8,
+    "retencion": 9,
+    "originalidad": 6,
+    "credibilidad": 9,
+    "mercado": 6
+   },
+   "senales": [
+    "medido: autocompletado «gta 6 cosas confirmadas» / «gta 6 cosas que tendra» (12 hits)",
+    "medido: semana en YouTube 16 videos en español, 2 con 100k+ (229k, 223k)",
+    "medido: Reddit r/PS5 2137 pts / 756 comentarios"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Rob Nelson explicó por qué quitaron tenis, visitas al cine y teatro, gatear, decorar casas y crafteo; también por qué faltan armas y rampages clásicos.",
+    "que_es_nuevo": "Explicaciones oficiales; antes eran quejas de jugadores.",
+    "por_que_importa": "Responde la crítica principal post-lanzamiento («le faltan cosas de GTA V»).",
+    "contexto": "El canal ya tiene evolucion-del-gta y mejores-momentos-gta6: es seguimiento natural.",
+    "confirmado": [
+     "Tenis planeado y cortado",
+     "Cine y teatro descartados por poco interactivos"
+    ],
+    "incierto": [
+     "Si llegarán en actualizaciones o GTA Online"
+    ],
+    "reaccion": "Debate fuerte en r/rockstar (4.8k pts sobre opiniones honestas).",
+    "interes_creciente": "—"
+   },
+   "contenido": {
+    "titulos": [
+     "Todo lo que Rockstar QUITÓ de GTA 6 (y por qué)",
+     "GTA 6: 7 cosas que se cortaron y la razón de Rockstar",
+     "¿Por qué GTA 6 no tiene tenis ni cine? Rockstar responde"
+    ],
+    "angulo": "Ranking/lista «detalle N/N» comparando con GTA V y San Andreas.",
+    "hook": "Rockstar acaba de admitir que GTA 6 iba a tener tenis, cines y casas decorables. Los quitó, y esta es la razón.",
+    "formato": "ambos",
+    "duracion": "Short 30 s + largo 8 min",
+    "puntos": [
+     "Tenis",
+     "Cine y teatro",
+     "Gatear",
+     "Decorar casas",
+     "Crafteo",
+     "Armas eliminadas",
+     "¿Volverán en Online? (TEORÍA)"
+    ],
+    "miniatura": "Raqueta de tenis tachada sobre Vice City; texto «LO QUE QUITARON».",
+    "seguimiento": [
+     "Capítulo para la serie de GTA del canal"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Videogames Chronicle",
+     "autor": "Rob Nelson",
+     "fecha": "2026-11-26",
+     "url": "https://www.videogameschronicle.com/features/the-gta-6-spoiler-interview/",
+     "tipo": "primaria",
+     "respalda": "Entrevista a Rob Nelson sobre contenido cortado"
+    },
+    {
+     "fuente": "RockstarINTEL",
+     "autor": "",
+     "fecha": "2026-11-25",
+     "url": "https://rockstarintel.com/rob-nelson-explains-why-tennis-theatres-was-removed-from-gta-6/",
+     "tipo": "secundaria",
+     "respalda": "Tenis y teatros quitados (PC Games)"
+    },
+    {
+     "fuente": "Make Tech Easier",
+     "autor": "",
+     "fecha": "2026-11-27",
+     "url": "https://maketecheasier.com/gta-6-cut-features-tennis-crawling-rockstar-north/",
+     "tipo": "secundaria",
+     "respalda": "Lista de funciones cortadas"
+    },
+    {
+     "fuente": "ComicBook.com",
+     "autor": "",
+     "fecha": "2026-11-30",
+     "url": "https://comicbook.com/gaming/news/rockstar-games-reveals-why-certain-weapons-were-removed-from-gta-6/",
+     "tipo": "secundaria",
+     "respalda": "Armas removidas"
+    },
+    {
+     "fuente": "r/PS5",
+     "autor": "",
+     "fecha": "2026-11-25",
+     "url": "https://www.reddit.com/r/PS5/comments/1y59c88/gta_6_features_that_were_cut_per_a_pc_games/",
+     "tipo": "secundaria",
+     "respalda": "Tracción en comunidad"
+    }
+   ],
+   "puntaje": 75,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "star-wars-orca-filtracion",
+   "titular": "Se filtran 3 minutos de Project Orca, el Star Wars de mundo abierto que EA canceló",
+   "categoria": "videojuegos",
+   "franquicia": "Star Wars",
+   "fecha_original": "2026-11-29",
+   "clasificacion": "FILTRACION_CREIBLE",
+   "confianza": 70,
+   "confianza_razon": "Kotaku, Polygon y PC Gamer analizaron el video y coinciden con reportes previos del proyecto; EA no lo ha confirmado.",
+   "urgencia": "alta",
+   "urgencia_razon": "Las filtraciones de video se viralizan 48-72 h y luego se tumban por copyright.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 6,
+    "momentum": 7,
+    "oportunidad_tiempo": 7,
+    "curiosidad": 8,
+    "retencion": 7,
+    "originalidad": 7,
+    "credibilidad": 6,
+    "mercado": 8
+   },
+   "senales": [
+    "medido: autocompletado «juegos cancelados de star wars» (6 hits)",
+    "medido: semana en YouTube 4 videos en español, top 13k vistas: sin dueño",
+    "cualitativo: 7+ medios en 24 h"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Apareció un video de ~3 min de gameplay temprano de Project Orca (EA Vancouver), un Star Wars de mundo abierto con protagonista contrabandista estilo Uncharted.",
+    "que_es_nuevo": "Primera imagen del juego.",
+    "por_que_importa": "Suma a la lista de Star Wars cancelados de EA (Ragtag de Amy Hennig incluido): reusaba assets de Ragtag.",
+    "contexto": "EA canceló Ragtag en 2017; Orca se canceló en favor de otro proyecto que también murió.",
+    "confirmado": [
+     "El video circula y medios serios lo dan por auténtico"
+    ],
+    "incierto": [
+     "Confirmación oficial de EA"
+    ],
+    "reaccion": "Lamento de fans («lo que pudo ser»).",
+    "interes_creciente": "—"
+   },
+   "contenido": {
+    "titulos": [
+     "Se filtró el Star Wars que EA canceló: así era Project Orca",
+     "El Star Wars tipo Uncharted que nunca jugaremos",
+     "Todos los juegos de Star Wars que EA canceló (y el nuevo que se filtró)"
+    ],
+    "angulo": "Historia de la franquicia: la cadena de cancelaciones de EA con Star Wars, con la filtración como gancho.",
+    "hook": "Esto es un juego de Star Wars que nunca vas a jugar. EA lo canceló, y hoy se filtró.",
+    "formato": "short",
+    "duracion": "Short 35 s (+ largo opcional de juegos cancelados)",
+    "puntos": [
+     "Qué muestra la filtración",
+     "Ragtag → Orca → otro cancelado",
+     "Por qué EA soltó Star Wars"
+    ],
+    "miniatura": "Captura del contrabandista con banda «CANCELADO»; sello FILTRACIÓN.",
+    "seguimiento": [
+     "Largo evergreen: juegos de Star Wars cancelados"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Kotaku",
+     "autor": "",
+     "fecha": "2026-11-29",
+     "url": "https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688",
+     "tipo": "secundaria",
+     "respalda": "Clip filtrado"
+    },
+    {
+     "fuente": "Polygon",
+     "autor": "",
+     "fecha": "2026-11-29",
+     "url": "https://www.polygon.com/star-wars-orca-game-canceled-leaked-footage/",
+     "tipo": "secundaria",
+     "respalda": "Filtración de Project Orca"
+    },
+    {
+     "fuente": "PC Gamer",
+     "autor": "",
+     "fecha": "2026-11-29",
+     "url": "https://pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled",
+     "tipo": "secundaria",
+     "respalda": "Reuso de assets y cadena de cancelaciones"
+    }
+   ],
+   "puntaje": 70,
+   "sello": "FILTRACIÓN"
+  },
+  {
+   "id": "cavill-superman-latcham",
+   "titular": "Henry Cavill se dice abierto a volver como Superman justo cuando Gunn deja DC",
+   "categoria": "cine",
+   "franquicia": "DCU / Superman",
+   "fecha_original": "2026-11-27",
+   "clasificacion": "ESPECULACION",
+   "confianza": 40,
+   "confianza_razon": "La entrevista con Inverse existe, pero «abierto a volver» no es un plan; lo demás (Snyder dando like, «hacker ruso») es ruido.",
+   "urgencia": "alta",
+   "urgencia_razon": "Latcham asume DC Studios el 1 de diciembre (mañana): la pregunta «¿qué pasa con Superman?» pica esta semana.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 6,
+    "oportunidad_tiempo": 8,
+    "curiosidad": 8,
+    "retencion": 6,
+    "originalidad": 6,
+    "credibilidad": 3,
+    "mercado": 7
+   },
+   "senales": [
+    "medido: autocompletado «henry cavill superman 2» (9 hits), «henry cavill regresa como superman» (3)",
+    "medido: semana en YouTube 7 videos en español, top 60k: sin dueño",
+    "medido: Reddit r/NoStupidQuestions «Why was James Gunn fired» 229 pts / 383 com"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "En una entrevista con Inverse, Cavill habló de historias pendientes de su Superman; salió días después del anuncio de la salida de Gunn y Safran.",
+    "que_es_nuevo": "Coincidencia temporal con el cambio de mando en DC.",
+    "por_que_importa": "Corenswet sigue siendo Superman oficialmente; la pregunta es qué hará Latcham.",
+    "contexto": "Ya reportamos gunn-sale-dc (radar 25 nov); el largo de DC estaba planeado para el 1 dic.",
+    "confirmado": [
+     "Gunn y Safran salen; Latcham entra el 1 dic",
+     "Corenswet sigue como Superman"
+    ],
+    "incierto": [
+     "Cualquier regreso de Cavill"
+    ],
+    "reaccion": "Especulación alta en redes.",
+    "interes_creciente": "Sí, en autocompletado."
+   },
+   "contenido": {
+    "titulos": [
+     "¿Vuelve Henry Cavill como Superman? Lo que sí y lo que no",
+     "DC sin James Gunn: qué pasa con Superman desde el 1 de diciembre",
+     "Cavill, Corenswet y Latcham: el futuro de Superman explicado"
+    ],
+    "angulo": "Polémica explicada con sellos claros: el regreso de Cavill como TEORÍA dentro del largo de DC planeado para el 1 dic.",
+    "hook": "Desde mañana DC tiene nuevo jefe, y Henry Cavill dijo que todavía le quedan historias de Superman por contar. ¿Vuelve?",
+    "formato": "ambos",
+    "duracion": "Short 30 s + capítulo en el largo de DC",
+    "puntos": [
+     "Qué dijo Cavill exactamente",
+     "Quién es Jeremy Latcham",
+     "Qué pasa con Corenswet y Man of Tomorrow",
+     "Lo que es TEORÍA"
+    ],
+    "miniatura": "Cavill y Corenswet lado a lado con signo de interrogación; sello TEORÍA.",
+    "seguimiento": [
+     "Primeras declaraciones de Latcham"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "GQ Middle East",
+     "autor": "",
+     "fecha": "2026-11-30",
+     "url": "https://gqmiddleeast.com/article/henry-cavill-might-come-back-as-superman",
+     "tipo": "secundaria",
+     "respalda": "Cita de Cavill a Inverse"
+    },
+    {
+     "fuente": "X Trending",
+     "autor": "",
+     "fecha": "2026-11-27",
+     "url": "https://x.com/i/trending/2126450734774239374",
+     "tipo": "secundaria",
+     "respalda": "Resumen de la entrevista con Inverse"
+    },
+    {
+     "fuente": "Cosmic Book News",
+     "autor": "",
+     "fecha": "2026-11-28",
+     "url": "https://cosmicbook.news/snyder-affleck-cavill",
+     "tipo": "secundaria",
+     "respalda": "Snyder y el rumor del «hacker ruso»"
+    }
+   ],
+   "puntaje": 67,
+   "sello": "TEORÍA"
+  },
+  {
+   "id": "iron-man-ea-tga",
+   "titular": "El juego de Iron Man de EA podría reaparecer en The Game Awards tras 4 años de silencio",
+   "categoria": "videojuegos",
+   "franquicia": "Marvel / Iron Man",
+   "fecha_original": "2026-11-27",
+   "clasificacion": "ESPECULACION",
+   "confianza": 35,
+   "confianza_razon": "Las pistas son una actualización del sitio de EA Motive y un nuevo acuerdo de Disney; nada oficial.",
+   "urgencia": "proxima",
+   "urgencia_razon": "The Game Awards es el 10 de diciembre; un Short de «qué esperar» funciona la semana previa y la reacción en vivo esa noche.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 7,
+    "momentum": 6,
+    "oportunidad_tiempo": 7,
+    "curiosidad": 7,
+    "retencion": 6,
+    "originalidad": 7,
+    "credibilidad": 3,
+    "mercado": 9
+   },
+   "senales": [
+    "medido: autocompletado «iron man game ea» (6 hits), «iron man juego pc» (4)",
+    "medido: semana en YouTube 0 videos en español, 1 con 100k+ en inglés: hueco total"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Fans notaron que EA Motive actualizó su sitio dos semanas antes de TGA; varios medios conectan eso con una posible revelación.",
+    "que_es_nuevo": "Las pistas del sitio.",
+    "por_que_importa": "Diciembre de Marvel: Doomsday en cines + posible Iron Man en TGA.",
+    "contexto": "Anunciado en 2022; también está Marvel 1943: Rise of Hydra.",
+    "confirmado": [
+     "El juego sigue en desarrollo en EA Motive"
+    ],
+    "incierto": [
+     "Aparición en TGA"
+    ],
+    "reaccion": "Expectativa moderada.",
+    "interes_creciente": "—"
+   },
+   "contenido": {
+    "titulos": [
+     "¿Iron Man en The Game Awards? Las pistas que encontraron los fans",
+     "Todos los juegos de Marvel que podrían aparecer en The Game Awards 2026",
+     "El juego de Iron Man de EA: lo que sabemos tras 4 años"
+    ],
+    "angulo": "Predicción marcada como TEORÍA: «juegos de Marvel que podrían salir en TGA».",
+    "hook": "Cuatro años sin una sola imagen… y EA acaba de mover algo en su sitio. ¿Iron Man en The Game Awards?",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "Qué se anunció en 2022",
+     "Las 2 pistas",
+     "Qué más de Marvel podría salir"
+    ],
+    "miniatura": "Casco de Iron Man con el trofeo de TGA; sello TEORÍA.",
+    "seguimiento": [
+     "Reacción en vivo el 10 dic"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Eurogamer",
+     "autor": "",
+     "fecha": "2026-11-27",
+     "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
+     "tipo": "secundaria",
+     "respalda": "Actualización del sitio de EA Motive"
+    },
+    {
+     "fuente": "GamesRadar+",
+     "autor": "",
+     "fecha": "2026-11-27",
+     "url": "https://www.gamesradar.com/games/action/eas-iron-man-game-may-finally-resurface-at-the-game-awards-after-4-years-of-silence-internet-sleuths-believe/",
+     "tipo": "secundaria",
+     "respalda": "Teoría de los fans"
+    },
+    {
+     "fuente": "GameRant",
+     "autor": "",
+     "fecha": "2026-11-28",
+     "url": "https://gamerant.com/ea-iron-man-game-clues-game-awards-appearance",
+     "tipo": "secundaria",
+     "respalda": "Las 2 pistas"
+    }
+   ],
+   "puntaje": 66,
+   "sello": "TEORÍA"
+  },
+  {
+   "id": "ac-hexe-2028",
+   "titular": "Tom Henderson: Assassin's Creed Hexe se va a 2028 y Ubisoft canceló otro remake",
+   "categoria": "videojuegos",
+   "franquicia": "Assassin's Creed",
+   "fecha_original": "2026-11-28",
+   "clasificacion": "FILTRACION_CREIBLE",
+   "confianza": 60,
+   "confianza_razon": "Tom Henderson tiene historial sólido con Ubisoft, pero es una respuesta en X, no un reporte con fuentes detalladas; Ubisoft no comenta.",
+   "urgencia": "oportuna",
+   "urgencia_razon": "Noticia de 48 h; pierde valor en la semana.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 6,
+    "momentum": 7,
+    "oportunidad_tiempo": 6,
+    "curiosidad": 6,
+    "retencion": 5,
+    "originalidad": 5,
+    "credibilidad": 6,
+    "mercado": 9
+   },
+   "senales": [
+    "medido: autocompletado «assassins creed code hexe» (13 hits)",
+    "medido: semana en YouTube 0 videos en español; 1 con 100k+ en inglés"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Henderson respondió en X que espera Hexe en 2028 y que «el otro remake de AC fue cancelado».",
+    "que_es_nuevo": "Fecha estimada y la cancelación de un remake que Ubisoft negaba.",
+    "por_que_importa": "Hexe es el AC de brujas en Sacro Imperio, muy esperado.",
+    "contexto": "Black Flag Resynced tuvo éxito; Ubisoft dijo hace un mes que no tenía más remakes.",
+    "confirmado": [
+     "Henderson lo publicó"
+    ],
+    "incierto": [
+     "Fecha real de Hexe",
+     "Cuál remake"
+    ],
+    "reaccion": "Decepción.",
+    "interes_creciente": "—"
+   },
+   "contenido": {
+    "titulos": [
+     "Assassin's Creed Hexe se retrasa a 2028 (según Tom Henderson)",
+     "Ubisoft canceló otro remake de Assassin's Creed",
+     "¿Cuándo sale Assassin's Creed Hexe? Lo que sabemos"
+    ],
+    "angulo": "Noticia explicada con sello FILTRACIÓN.",
+    "hook": "Si esperabas Assassin's Creed Hexe pronto, malas noticias: según Tom Henderson, no llega antes de 2028.",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "Qué dijo Henderson",
+     "Qué es Hexe",
+     "El remake cancelado"
+    ],
+    "miniatura": "Bruja encapuchada con «2028»; sello FILTRACIÓN.",
+    "seguimiento": [
+     "Respuesta de Ubisoft"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "X (Tom Henderson)",
+     "autor": "Tom Henderson",
+     "fecha": "2026-11-28",
+     "url": "https://x.com/_Tom_Henderson_/status/2126469365151473907",
+     "tipo": "primaria",
+     "respalda": "Hexe en 2028 y remake cancelado"
+    },
+    {
+     "fuente": "Wccftech",
+     "autor": "",
+     "fecha": "2026-11-30",
+     "url": "https://wccftech.com/assassins-creed-hexe-2028-another-remake-canceled-tom-henderson/",
+     "tipo": "secundaria",
+     "respalda": "Mismo dato"
+    },
+    {
+     "fuente": "GamesRadar+",
+     "autor": "",
+     "fecha": "2026-11-30",
+     "url": "https://gamesradar.com/games/assassin-s-creed/a-mystery-assassins-creed-remake-was-reportedly-canned-some-time-ago-despite-the-success-of-black-flag-resynced",
+     "tipo": "secundaria",
+     "respalda": "Remake cancelado"
+    }
+   ],
+   "puntaje": 62,
+   "sello": "FILTRACIÓN"
+  },
+  {
+   "id": "silksong-sea-of-sorrow",
+   "titular": "Team Cherry fecha Sea of Sorrow (11 dic, gratis) y se vuelve publisher con tres juegos nuevos",
+   "categoria": "videojuegos",
+   "franquicia": "Hollow Knight",
+   "fecha_original": "2026-11-27",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 98,
+   "confianza_razon": "Anuncio en el blog oficial de Team Cherry.",
+   "urgencia": "proxima",
+   "urgencia_razon": "Lanzamiento el 11 de diciembre, un día después de TGA.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 5,
+    "momentum": 5,
+    "oportunidad_tiempo": 6,
+    "curiosidad": 5,
+    "retencion": 5,
+    "originalidad": 5,
+    "credibilidad": 10,
+    "mercado": 5
+   },
+   "senales": [
+    "cualitativo: 7+ medios; sin medición de YouTube en español esta corrida"
+   ],
+   "cualitativo": true,
+   "hallazgos": {
+    "que_paso": "En la presentación «Cherry Time» (27 nov) Team Cherry fechó Sea of Sorrow para el 11 dic y presentó tres juegos que publicará.",
+    "que_es_nuevo": "Fecha y nuevo sello editorial.",
+    "por_que_importa": "Cierra el pendiente de la watchlist.",
+    "contexto": "Pendiente del radar 25 nov.",
+    "confirmado": [
+     "11 dic, gratis",
+     "Tres juegos publicados por Team Cherry"
+    ],
+    "incierto": [
+     "—"
+    ],
+    "reaccion": "Positiva.",
+    "interes_creciente": "—"
+   },
+   "contenido": {
+    "titulos": [
+     "Silksong Sea of Sorrow: fecha, precio y todo lo nuevo",
+     "La expansión GRATIS de Silksong ya tiene fecha",
+     "Team Cherry ahora publica juegos: los 3 nuevos"
+    ],
+    "angulo": "«Todo lo que sabemos» corto.",
+    "hook": "La primera gran expansión de Silksong sale el 11 de diciembre y es gratis.",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "Fecha y precio",
+     "Qué trae",
+     "Los 3 juegos nuevos"
+    ],
+    "miniatura": "Hornet en el mar con «11 DIC GRATIS».",
+    "seguimiento": [
+     "Short de lanzamiento el 11 dic"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Team Cherry",
+     "autor": "",
+     "fecha": "2026-11-27",
+     "url": "https://www.teamcherry.com.au/blog/its-cherry-time",
+     "tipo": "primaria",
+     "respalda": "Fecha de Sea of Sorrow y 3 juegos"
+    },
+    {
+     "fuente": "Polygon",
+     "autor": "",
+     "fecha": "2026-11-27",
+     "url": "https://www.polygon.com/hollow-knight-silksong-dlc-release-date-sea-of-sorrow/",
+     "tipo": "secundaria",
+     "respalda": "Fecha confirmada"
+    }
+   ],
+   "puntaje": 56,
+   "sello": "CONFIRMADO"
+  }
+ ],
+ "recomendaciones": {
+  "publicar_ya": {
+   "id": "gta6-pc-ia",
+   "porque": "Franquicia top, tema de 72 h con 11 videos de 100k+ en inglés y solo 1 en español esta semana: el hueco más claro del radar."
+  },
+  "largo": {
+   "id": "doomsday-dinastia-de-m",
+   "porque": "Encaja en el p1-wandaverso ya planeado, con el ángulo de cómic que nadie explica en español y fecha límite natural (estreno)."
+  },
+  "short": {
+   "id": "star-wars-orca-filtracion",
+   "porque": "Filtración visual de 24 h con solo 4 videos en español (top 13k); se produce rápido."
+  },
+  "vigilar": {
+   "id": "iron-man-ea-tga",
+   "porque": "Si aparece en TGA (10 dic) es noticia grande y en español no hay nadie."
+  },
+  "evergreen": {
+   "id": "gta6-contenido-cortado",
+   "porque": "Lista «lo que quitaron» con fuente oficial; sirve meses y suma a la serie GTA del canal."
+  }
+ },
+ "watchlist": [
+  {
+   "item": "Latcham asume DC Studios; primeras declaraciones y destino de Superman (Cavill es TEORÍA)",
+   "tipo": "evento",
+   "fecha": "2026-12-01",
+   "nota": "Publicar el largo de DC ese día"
+  },
+  {
+   "item": "Silksong Sea of Sorrow sale gratis",
+   "tipo": "estreno",
+   "fecha": "2026-12-11",
+   "nota": "Short de lanzamiento"
+  },
+  {
+   "item": "Iron Man de EA en The Game Awards",
+   "tipo": "rumor",
+   "fecha": "2026-12-10",
+   "nota": "Pistas del sitio de EA Motive"
+  },
+  {
+   "item": "Ghost Rider: Mephisto como villano (Daniel Richtman) y Rosamund Pike / Betty Gilpin",
+   "tipo": "rumor",
+   "fecha": "",
+   "nota": "Solo insiders; Feige ya desmintió a Storrie"
+  },
+  {
+   "item": "GTA 6 en PC: fecha oficial",
+   "tipo": "anuncio",
+   "fecha": "",
+   "nota": "Ports no oficiales con IA en curso; Take-Two tumbó 3,007 repos"
+  }
+ ],
+ "descartadas": [
+  {
+   "titular": "Hunger Games: Sunrise on the Reaping lidera la taquilla de Acción de Gracias ($83.5M)",
+   "razon": "Dato de taquilla sin ángulo; franquicia fuera del foco cómics/juegos del canal"
+  },
+  {
+   "titular": "PS Plus diciembre / mejores juegos de eShop de noviembre",
+   "razon": "Nota de servicio"
+  },
+  {
+   "titular": "The Summer I Turned Pretty: The Movie fecha",
+   "razon": "Fuera del nicho"
+  },
+  {
+   "titular": "GTA 6 parche 1.003 (arregla el glitch de primera persona)",
+   "razon": "Nota de servicio; el dato cabe dentro de gta6-contenido-cortado"
+  },
+  {
+   "titular": "Clayface retirado de 720 salas",
+   "razon": "Seguimiento menor de DC ya cubierto en gunn-sale-dc"
+  },
+  {
+   "titular": "Remake de The Simpsons: Hit & Run posiblemente cancelado",
+   "razon": "Rumor sin evidencia independiente y demanda baja en español"
+  },
+  {
+   "titular": "Build a Rocket Boy demanda a un YouTuber por MindsEye",
+   "razon": "Nicho chico"
+  },
+  {
+   "titular": "Avengers: Doomsday dura ~150 min / Russo explica el hueco hasta Secret Wars",
+   "razon": "Datos menores; ya cubiertos en los videos de Doomsday del canal, sirven como dato dentro de la serie"
+  }
+ ],
+ "limites": [
+  "Google Trends no consultado",
+  "Portal Channel Insights sin videos (snapshot con error de auth): sin afinidad medida del canal; se usó la línea editorial",
+  "Vistas semanales de «dinastia de m doomsday» sin dato (20 sin vistas)",
+  "Corte semanal de «gta 6 pc ia» incluye videos de gameplay de PC, no solo del tema IA",
+  "Cita textual de Cavill a Inverse no leída en la fuente original"
+ ]
+}

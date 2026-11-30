@@ -1,0 +1,93 @@
+{
+  "titulo": "Perfiles de Doomsday: quién es quién (Shorts)",
+  "fecha": "2026-11-27",
+  "formato": "serie",
+  "estilo": "comic",
+  "voz": null,
+  "serie": null,
+  "piezas": [
+    {
+      "id": "short-01",
+      "tipo": "short",
+      "slug": "sentry"
+    },
+    {
+      "id": "short-02",
+      "tipo": "short",
+      "slug": "magneto"
+    },
+    {
+      "id": "short-03",
+      "tipo": "short",
+      "slug": "la-cosa"
+    },
+    {
+      "id": "short-04",
+      "tipo": "short",
+      "slug": "shang-chi"
+    },
+    {
+      "id": "short-05",
+      "tipo": "short",
+      "slug": "namor"
+    },
+    {
+      "id": "short-06",
+      "tipo": "short",
+      "slug": "steve-rogers"
+    },
+    {
+      "id": "short-07",
+      "tipo": "short",
+      "slug": "thor"
+    },
+    {
+      "id": "short-08",
+      "tipo": "short",
+      "slug": "profesor-x"
+    },
+    {
+      "id": "short-09",
+      "tipo": "short",
+      "slug": "bestia"
+    },
+    {
+      "id": "short-10",
+      "tipo": "short",
+      "slug": "ciclope"
+    },
+    {
+      "id": "short-11",
+      "tipo": "short",
+      "slug": "mystique"
+    },
+    {
+      "id": "short-12",
+      "tipo": "short",
+      "slug": "gambito"
+    },
+    {
+      "id": "short-13",
+      "tipo": "short",
+      "slug": "yelena"
+    },
+    {
+      "id": "short-14",
+      "tipo": "short",
+      "slug": "sam-wilson"
+    }
+  ],
+  "musica": {},
+  "pronunciacion": [],
+  "estado": {
+    "investigacion": null,
+    "brief": null,
+    "guion": null,
+    "assets": null,
+    "voz": null,
+    "montaje": null,
+    "entrega": null,
+    "publicado": null
+  },
+  "youtube": {}
+}

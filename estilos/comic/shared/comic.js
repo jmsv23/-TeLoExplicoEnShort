@@ -426,7 +426,7 @@
     const c = document.createElement("div");
     c.className = "com-chrome";
     // SIN barra de progreso: la serie no la usa (ver COM.chrome)
-    c.innerHTML = '<div class="com-grano"></div><div class="com-marca">explicando</div><div class="com-flash"></div>';
+    c.innerHTML = '<div class="com-grano"></div><div class="com-marca">@TeLoExplicoEnShort</div><div class="com-flash"></div>';
     stage.appendChild(c);
     // defs SVG comunes: patrón Ben-Day <pattern id="com-benday"> (círculos tinta, 15/30 %)
     const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -449,7 +449,7 @@
   }
 
   // COM.chrome: como EXP.chrome pero SIN barra de progreso (la serie no la usa; no llames a
-  // EXP.chrome) y con la marca "explicando" como sticker abajo (y 1560). Devuelve { el, flash }.
+  // EXP.chrome) y con la marca "@TeLoExplicoEnShort" como sticker abajo (y 1560). Devuelve { el, flash }.
   function chrome(tl, stage, t) {
     setup(stage);
     const c = stage.querySelector(":scope > .com-chrome");

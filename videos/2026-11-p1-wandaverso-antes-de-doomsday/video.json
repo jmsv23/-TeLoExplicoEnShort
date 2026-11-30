@@ -1,0 +1,178 @@
+{
+ "titulo": "WandaVision, Agatha y VisionQuest: por qué Doom quiere a Wanda",
+ "fecha": "2026-11-27",
+ "formato": "largo+serie",
+ "estilo": "comic",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo",
+   "comic": {
+    "partes": [
+     [
+      "p1",
+      [
+       "hook",
+       "a1"
+      ]
+     ],
+     [
+      "p2",
+      [
+       "a2",
+       "a3"
+      ]
+     ],
+     [
+      "p3",
+      [
+       "a4"
+      ]
+     ],
+     [
+      "p4",
+      [
+       "a5",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": 16,
+    "placa": [
+     "a(\\d+)",
+     "PARTE",
+     5
+    ]
+   },
+   "partes": true,
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "doom-desperto-a-wanda",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "uno",
+       "dos",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": 16,
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-02",
+   "tipo": "short",
+   "slug": "los-hijos-de-wanda",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "uno",
+       "dos",
+       "tres",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": 16,
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "a1": "misterio",
+   "a2": "doom",
+   "a3": "misterio",
+   "a4": "accion",
+   "a5": "doom",
+   "cierre": "hook",
+   "uno": "misterio",
+   "dos": "doom",
+   "tres": "doom",
+   "_defecto": "misterio"
+  }
+ },
+ "pronunciacion": [
+  [
+   "Agnes",
+   "Ágnes"
+  ],
+  [
+   "Rio Vidal",
+   "Río Vidál"
+  ],
+  [
+   "William Kaplan",
+   "Uíliam Káplan"
+  ],
+  [
+   "Virgil Horton",
+   "Vérchil Jórton"
+  ],
+  [
+   "James Spader",
+   "Yéims Spéider"
+  ],
+  [
+   "UltraVision",
+   "Ultravíshon"
+  ],
+  [
+   "Terry Matalas",
+   "Téri Matálas"
+  ],
+  [
+   "Hex",
+   "Jex"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "largo": "hecho",
+   "short-01": "hecho",
+   "short-02": "hecho"
+  },
+  "montaje": null,
+  "entrega": null,
+  "publicado": null
+ },
+ "youtube": {}
+}

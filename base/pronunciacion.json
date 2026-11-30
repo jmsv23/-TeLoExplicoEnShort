@@ -2,6 +2,18 @@
  "_nota": "Cómo debe decir el TTS los nombres propios. Se aplica de la más larga a la más corta, con límite de palabra. Cada video puede agregar o sobreescribir en video.json → \"pronunciacion\": [[\"original\", \"como suena\"]].",
  "reglas": [
   [
+   "Agatha",
+   "Ágata"
+  ],
+  [
+   "Agatha All Along",
+   "Ágata Ol Alóng"
+  ],
+  [
+   "Agatha Harkness",
+   "Ágata Járknes"
+  ],
+  [
    "Amazon",
    "Ámazon"
   ],
@@ -26,6 +38,10 @@
    "Avényers"
   ],
   [
+   "Banner",
+   "Báner"
+  ],
+  [
    "Batman",
    "Bátman"
   ],
@@ -36,6 +52,10 @@
   [
    "Bigfoot",
    "Bígfut"
+  ],
+  [
+   "Billy",
+   "Bíli"
   ],
   [
    "Black Widow",
@@ -96,6 +116,14 @@
   [
    "Daniel",
    "Dániel"
+  ],
+  [
+   "Daniel Richtman",
+   "Dániel Ríchtman"
+  ],
+  [
+   "Darkhold",
+   "Dárjold"
   ],
   [
    "Denis",
@@ -234,6 +262,10 @@
    "Jot Cófi"
   ],
   [
+   "House of M",
+   "Jáus of Em"
+  ],
+  [
    "Hulk",
    "Julk"
   ],
@@ -246,8 +278,20 @@
    "Íyo Juan"
   ],
   [
+   "Illuminati",
+   "Iluminati"
+  ],
+  [
    "Infinity War",
    "Infíniti Uor"
+  ],
+  [
+   "insider",
+   "insáider"
+  ],
+  [
+   "Instagram",
+   "Ínstagram"
   ],
   [
    "Iron Man",
@@ -278,6 +322,10 @@
    "yétpak"
   ],
   [
+   "Joe Russo",
+   "Yóu Rúso"
+  ],
+  [
    "Johnny",
    "Yóni"
   ],
@@ -288,6 +336,10 @@
   [
    "Kai Cenat",
    "Kái Sénat"
+  ],
+  [
+   "Kamar-Taj",
+   "Kámar Tash"
   ],
   [
    "Kate Bishop",
@@ -398,6 +450,10 @@
    "Píers"
   ],
   [
+   "Pietro",
+   "Piétro"
+  ],
+  [
    "PlayStation",
    "Pléisteishon"
   ],
@@ -412,6 +468,10 @@
   [
    "Red Guardian",
    "Red Gárdian"
+  ],
+  [
+   "Reddit",
+   "Rédit"
   ],
   [
    "Reed",
@@ -432,6 +492,10 @@
   [
    "Robert",
    "Róbert"
+  ],
+  [
+   "Robert Downey Junior",
+   "Róbert Dáuni Yúnior"
   ],
   [
    "Rockstar",
@@ -484,6 +548,18 @@
   [
    "Shang-Chi",
    "Shang Chi"
+  ],
+  [
+   "showrunner",
+   "shóurraner"
+  ],
+  [
+   "Sir",
+   "Ser"
+  ],
+  [
+   "sitcom",
+   "sítcom"
   ],
   [
    "Skunk Ape",
@@ -578,6 +654,10 @@
    "Tómi Verchéti"
   ],
   [
+   "Tony Stark",
+   "Tóni Stark"
+  ],
+  [
    "Trevor",
    "Trévor"
   ],
@@ -618,12 +698,24 @@
    "Guandavíshon"
   ],
   [
+   "Westview",
+   "Uéstviu"
+  ],
+  [
    "Willyrex",
    "Wílirex"
   ],
   [
+   "Wundagore",
+   "Uúndagor"
+  ],
+  [
    "X-Men",
    "Equis Men"
+  ],
+  [
+   "Xavier",
+   "Sávier"
   ],
   [
    "Yelena Belova",

@@ -117,7 +117,7 @@
   function chrome(tl, root, t) {
     const c = document.createElement("div");
     c.className = "exp-chrome";
-    c.innerHTML = '<div class="exp-grano"></div><div class="exp-marca">explicando</div>' +
+    c.innerHTML = '<div class="exp-grano"></div><div class="exp-marca">@TeLoExplicoEnShort</div>' +
       '<div class="exp-progress"><i></i></div><div class="exp-flash"></div>';
     root.appendChild(c);
     tl.fromTo(c.querySelector(".exp-progress > i"), { scaleX: 0 }, { scaleX: 1, ease: "none", duration: t.dur }, 0);

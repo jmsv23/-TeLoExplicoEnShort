@@ -1,0 +1,78 @@
+[
+ {
+  "id": "miniatura-A",
+  "pieza": "largo",
+  "layout": "hero",
+  "datos": {
+   "img": {
+    "img": "re/visionquest-wanda-revive",
+    "pos": "55% 45%"
+   },
+   "kick": "TRAS VISIONQUEST",
+   "l1": "DOOM LA",
+   "l2": "DESPERTÓ",
+   "logo": {
+    "img": "doomsday-logo",
+    "x": 56,
+    "y": 24,
+    "w": 300
+   },
+   "top": 150
+  }
+ },
+ {
+  "id": "miniatura-B",
+  "pieza": "largo",
+  "layout": "versus",
+  "datos": {
+   "a": {
+    "img": "re/olsen-bruja-corona",
+    "etiqueta": "WANDA",
+    "pos": "50% 30%"
+   },
+   "b": {
+    "img": "doom-rdj-mascara",
+    "etiqueta": "DOOM",
+    "pos": "50% 35%"
+   },
+   "l1": "«TU PODER",
+   "l2": "SERÁ MÍO»",
+   "logo": {
+    "img": "doomsday-logo",
+    "x": "centro",
+    "y": 250,
+    "w": 340
+   }
+  }
+ },
+ {
+  "id": "portada-short-01",
+  "pieza": "short-01",
+  "layout": "portada",
+  "datos": {
+   "img": {
+    "img": "re/visionquest-wanda-revive",
+    "pos": "50% 45%"
+   },
+   "kick": "ESCENA POSCRÉDITOS",
+   "l1": "DOOM NO",
+   "l2": "LA RESCATÓ",
+   "sello": "¿PARA QUÉ?"
+  }
+ },
+ {
+  "id": "portada-short-02",
+  "pieza": "short-02",
+  "layout": "portada",
+  "datos": {
+   "img": {
+    "img": "vq-abrazo",
+    "pos": "45% 50%"
+   },
+   "kick": "VISIONQUEST",
+   "l1": "LOS HIJOS",
+   "l2": "DE WANDA",
+   "sello": "¡VIVOS!"
+  }
+ }
+]

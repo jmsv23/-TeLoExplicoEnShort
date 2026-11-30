@@ -1,0 +1,46 @@
+"""DETALLE 2 · El tirón: la placa sí se mueve. Defensas de la armadura (cómic / teoría de foros)."""
+from esc_largo._k import tag, tv, still, SPOT
+import lib as L
+
+
+def build(S):
+    s = S.scene(S.w("Detalle dos"), bg="tinta", enter="cut")
+    tv(s, "jal", 6.4, s.start + 0.02, S.peek("O sea") - s.start, slam=False)
+    t = S.w("Se mueve")
+    s.text("sm", "¡SE MUEVE!", "ono", "amarillo", 1500, 900, t, rot=-6)
+    s.zoom(t, 1.2)
+
+    s = S.scene(S.w("O sea"), bg="heroe", enter="whip")
+    tag(s, "C", s.start + 0.1)
+    still(s, "me", "magneto-esfuerzo", (110, 70, 1000, 940), s.start + 0.02, kb=S.peek("En los cómics"), pos="50% 40%", frm="L")
+    t = S.w("no falla por débil")
+    s.text("nd", "NO ES DÉBIL", "kw", "amarillo", 1500, 300, t, size=100, rot=-4)
+    t = S.w("Su poder funciona")
+    s.obj("mag", L.magnet(260), 1500, 620, t, how="pop", rot=-12)
+    t = S.w("unos centímetros")
+    still(s, "cm", "mascara-jalon", (1140, 620, 680, 380), t - 0.2, frm="R", label="UNOS CENTÍMETROS")
+
+    s = S.scene(S.w("En los cómics"), bg="ceniza", enter="pageflip")
+    tag(s, "K", s.start + 0.1)
+    s.img("dk", "lf/doom-comic-clasico.jpg", 140, 170, 560, 760, s.start + 0.05, frm="L", rot=-3, label="LA ARMADURA")
+    t = S.w("titanio")
+    s.text("ti", "TITANIO", "ttl", "papel", 1300, 220, t, size=140, rot=-4)
+    t = S.w("campos de fuerza")
+    s.text("cf", "CAMPOS DE FUERZA", "kw", "ciencia", 1300, 420, t, size=84, rot=-3)
+    t = S.w("un truco")
+    s.text("tr", "+ UN TRUCO PARA CADA ENEMIGO", "kw", "amarillo", 1300, 580, t, size=56, rot=-2)
+    t = S.w("Los fans")
+    s = S.scene(t, bg="multi", enter="halftone", color="multi")
+    tag(s, "T", s.start + 0.1)
+    s.text("lf", "LOS FANS DICEN…", "kw", "papel", 960, 200, s.start + 0.1, size=90, rot=-3)
+    s.obj("mg2", L.magnet(220), 360, 440, s.start + 0.3, how="pop", rot=-12)
+    t = S.w("invertir su polaridad")
+    s.text("pol", "+ / −", "ttl", "amarillo", 960, 420, t, size=300, rot=-6, misreg=True)
+    s.text("inv", "¿INVERTIR LA POLARIDAD?", "kw", "papel", 960, 760, t + 0.2, size=90, rot=-3)
+    t = S.w("teoría de foros")
+    s.sello("tf", "TEORÍA DE FOROS", 1500, 200, t, color="multi", rot=-8, size=60)
+    t = S.w("no pasa nada de eso")
+    s = S.scene(t, bg="doom", enter="ink", color="doom")
+    still(s, "mv", "mascara-verde", (110, 70, 1700, 940), s.start + 0.02, kb=S.t1, scale=1.2)
+    t = S.w("mucho más raro")
+    s.text("mr", "ALGO MÁS RARO…", "ttl", "papel", 960, 900, t, size=130, rot=-4, misreg=True)
