@@ -28,5 +28,10 @@
   "entrega": null,
   "publicado": null
  },
- "youtube": {}
+ "youtube": {},
+ "cancelado": {
+  "fecha": "2026-12-04",
+  "motivo": "Chocaba con el ranking de poder de todo el elenco (mismos personajes, mismo público). Su investigación se reutiliza en el ranking.",
+  "reemplazo": "2026-12-personajes-doomsday-ranking-de-poder"
+ }
 }

@@ -1,0 +1,128 @@
+{
+ "titulo": "La escena filtrada de Brand New Day: Doctor Strange, Wong y Doom",
+ "fecha": "2026-12-03",
+ "formato": "largo+short",
+ "estilo": "comic",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo",
+   "comic": {
+    "partes": [
+     [
+      "p1",
+      [
+       "hook",
+       "contexto",
+       "m1"
+      ]
+     ],
+     [
+      "p2",
+      [
+       "m2",
+       "m3"
+      ]
+     ],
+     [
+      "p3",
+      [
+       "m4",
+       "m5"
+      ]
+     ],
+     [
+      "p4",
+      [
+       "m6",
+       "significado"
+      ]
+     ],
+     [
+      "p5",
+      [
+       "nosabemos",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": 15,
+    "placa": [
+     "m(\\d+)",
+     "MOMENTO",
+     6
+    ]
+   },
+   "partes": true,
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "strange-sale-del-espejo",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "escena",
+       "debate",
+       "final"
+      ]
+     ]
+    ],
+    "dias": 15,
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "contexto": "misterio",
+   "m1": "misterio",
+   "m2": "misterio",
+   "m3": "misterio",
+   "m4": "doom",
+   "m5": "misterio",
+   "m6": "accion",
+   "significado": "doom",
+   "nosabemos": "misterio",
+   "cierre": "hook",
+   "escena": "misterio",
+   "debate": "misterio",
+   "final": "doom"
+  }
+ },
+ "pronunciacion": [],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "largo": "hecho",
+   "short-01": "hecho"
+  },
+  "montaje": {
+   "largo": "hecho",
+   "short-01": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {}
+}

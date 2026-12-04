@@ -19,7 +19,7 @@
 1. {pregunta que se abre al inicio y se cierra al final}
 
 ## Estructura del largo
-{HOOK → … → PREGUNTA DE DEBATE (a mitad) → … → CIERRE (siguiente video)}
+{HOOK → … → PREGUNTA DE DEBATE (a mitad) → … → CIERRE (remate del tema; la pantalla final pide suscribirse)}
 
 ## Shorts
 - short-01: {ángulo propio, ≤ 60 s, lleva al largo}

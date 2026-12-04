@@ -63,7 +63,49 @@ def render(v, pieza, workers=None, draft=False):
         E.mezclar(v, pieza, mudo, final)
     else:
         mezclar(v, pieza, E, mudo, final)
+    if v.pieza(pieza).get("creditos", True):
+        if v.pieza(pieza).get("tipo") == "largo":
+            pantalla_final(final)
+        else:
+            credito_short(final)
     return final
+
+
+FINAL = ROOT / "base/canal/pantalla-final"
+
+
+def credito_short(final):
+    """Shorts: sin pantalla final (cortaría el bucle y la viralidad). Solo un texto chico arriba al centro, todo el video."""
+    font = FINAL / "assets/BricolageGrotesque.ttf"
+    txt = "Te Lo Explico en Short · Producido por Horizonte Studio"
+    vf = (f"drawtext=fontfile='{font}':text='{txt}':fontsize=27:fontcolor=0xF2F0E8@0.92:"
+          "x=(w-text_w)/2:y=18:shadowcolor=0x171715@0.85:shadowx=2:shadowy=2:box=1:boxcolor=0x171715@0.35:boxborderw=8")
+    tmp = final.with_suffix(".cred.mp4")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(final), "-vf", vf, "-c:v", "libx264", "-preset", "medium",
+                    "-crf", "18", "-c:a", "copy", "-movflags", "+faststart", str(tmp)], check=True)
+    tmp.replace(final)
+    print("  ✓ crédito «Producido por Horizonte Studio» arriba al centro")
+
+
+def pantalla_final(final):
+    """Regla del canal (2-dic-2026): cada largo cierra con la pantalla final del canal (base/canal/pantalla-final, 10 s):
+    zona para el video recomendado y la suscripción (elementos de pantalla final de YouTube), voz del narrador
+    («¿Te gustó? Suscríbete… aquí te dejo otro video…») y, discreto, «Producido por horizonte.studio · enlace en la
+    descripción». Se renderiza una vez (se rehace si cambia index.html) y se pega al final, normalizada al loudness del canal."""
+    card = FINAL / "pantalla-final.mp4"
+    if not card.exists() or card.stat().st_mtime < (FINAL / "index.html").stat().st_mtime:
+        npx_render(FINAL, card)
+    ln = CONFIG["loudness"]
+    tmp = final.with_suffix(".cred.mp4")
+    fc = ("[0:v]fps=30,scale=1920:1080,setsar=1,format=yuv420p[v0];[1:v]fps=30,scale=1920:1080,setsar=1,format=yuv420p[v1];"
+          "[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];"
+          f"[1:a]loudnorm=I={ln['I']}:TP={ln['TP']}:LRA={ln['LRA']},aresample=48000,aformat=channel_layouts=stereo[a1];"
+          "[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(final), "-i", str(card), "-filter_complex", fc,
+                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-c:a", "aac",
+                    "-b:a", "192k", "-movflags", "+faststart", str(tmp)], check=True)
+    tmp.replace(final)
+    print(f"  ✓ pantalla final del canal ({dur(final):.1f} s)")
 
 
 def hoja(video, salida, cada=1.0, ancho=320, cols=10):

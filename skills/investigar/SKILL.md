@@ -32,7 +32,7 @@ Llena `brief.md`:
 - **ángulo:** la tesis en una frase;
 - **hook:** la frase de los primeros 3-5 s;
 - **bucles abiertos;**
-- **estructura del largo:** con la pregunta de debate a mitad y el cierre hacia el siguiente video;
+- **estructura del largo:** con la pregunta de debate a mitad y el cierre con un remate del tema (sin prometer otro video: la pantalla final se encarga);
 - **ángulo propio de cada short:** cada uno es independiente y lleva al largo;
 - **datos clave con sello;**
 - **visual:** qué imágenes y clips harán falta;

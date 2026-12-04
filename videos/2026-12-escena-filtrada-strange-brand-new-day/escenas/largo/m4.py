@@ -1,0 +1,58 @@
+"""MOMENTO 4/6 · La lista: «Banner. La Capitana Marvel… y yo». Cierra el bucle 1."""
+from esc_largo._k import tag, still, full, REC
+
+
+def build(S):
+    s = S.scene(S.t0, bg="tinta", enter="ink")
+    full(s, "sl", "strange-mom-oficial", S.t0 + 0.02, S.peek("Y explica"), scale=1.12, pos="35% 30%", label="MULTIVERSO DE LA LOCURA")
+    tag(s, "F", S.t0 + 0.3)
+    t = S.w("el más importante")
+    s.sello("mi", "EL MÁS IMPORTANTE", 1480, 220, t, color="rojo", rot=-8, size=70)
+    t = S.w("No me estaba escondiendo")
+    s.globo("ne", "«NO ME ESTABA ESCONDIENDO…»", 140, 720, 900, 180, t, size=56)
+    t = S.w("Estaba huyendo")
+    s.text("eh", "«…ESTABA HUYENDO»", "ttl", "amarillo", 1250, 820, t, size=110, rot=-4, misreg=True, zoom=True)
+    s.sfx("braam", t, -6)
+
+    s = S.scene(S.w("Y explica"), bg="doom", enter="ink", color="doom")
+    full(s, "dc", "doom-centinelas", s.start + 0.02, S.peek("Y da nombres"), scale=1.12, label="TRÁILER OFICIAL")
+    t = S.w("provocó las incursiones")
+    s.cinta("in", "EL QUE PROVOCÓ LAS INCURSIONES", color="doom", top=150, rot=-4, at=t)
+    t = S.w("se está llevando")
+    s.text("ll", "SE LOS ESTÁ LLEVANDO", "kw", "amarillo", 960, 900, t, size=86, rot=-3)
+    t = S.w("capaces de detenerlas")
+    s.sello("cd", "A LOS QUE PUEDEN DETENERLO", 960, 760, t, color="rojo", rot=-4, size=60)
+
+    s = S.scene(S.w("Y da nombres"), bg="papel", enter="pageflip")
+    t = S.w("Banner")
+    s.ficha("fb", "BANNER", "HULK", "hulk-ruffalo.jpg", 520, 520, t, estado="CAPTURADO", ecolor="rojo", rot=-3, frm="L")
+    s.sfx("stamp", t, -4)
+    t = S.w("Capitana Marvel")
+    s.ficha("fc", "CAPITANA MARVEL", "CAROL DANVERS", "capitana-marvel-the-marvels.jpg", 1400, 520, t, estado="CAPTURADA", ecolor="rojo", rot=3, frm="R")
+    s.sfx("stamp", t + 0.1, -4)
+
+    s = S.scene(S.w("Banner es"), bg="heroe", enter="halftone")
+    still(s, "bh", "hulk-ruffalo", (110, 70, 1700, 940), s.start + 0.02, kb=S.peek("Y la Capitana"), scale=1.1, label="BRUCE BANNER · HULK")
+    tag(s, "F", s.start + 0.2)
+    s = S.scene(S.w("Y la Capitana"), bg="heroe", enter="whip")
+    still(s, "cm", "capitana-marvel-the-marvels", (110, 70, 1700, 940), s.start + 0.02, kb=S.peek("Y algunas"), scale=1.1, pos="50% 30%", label="CAROL DANVERS")
+    t = S.w("más poderosa")
+    s.text("mp", "LA MÁS PODEROSA", "ttl", "amarillo", 960, 900, t, size=130, rot=-4, misreg=True)
+
+    s = S.scene(S.w("Y algunas"), bg="tinta", enter="ink")
+    full(s, "sl2", "strange-lista", s.start + 0.02, S.peek("Ahí se cierra"), scale=1.18, label=REC)
+    t = S.w("tercera palabra")
+    s.text("3p", "¿UNA TERCERA PALABRA?", "kw", "papel", 960, 180, t, size=80, rot=-3)
+    t = S.w("y yo")
+    s.text("yy", "«…Y YO»", "ttl", "amarillo", 960, 880, t, size=200, rot=-5, misreg=True, zoom=True)
+    s.sfx("braam", t, -5)
+
+    s = S.scene(S.w("Ahí se cierra"), bg="rojo", enter="whip")
+    t = S.w("más poderosos")
+    s.img("h1", "hulk-ruffalo.jpg", 120, 260, 520, 420, t - 0.4, frm="L", rot=-4, label="HULK")
+    s.img("h2", "capitana-marvel-the-marvels.jpg", 700, 260, 520, 420, t - 0.2, frm="B", rot=2, label="CAPITANA MARVEL", pos="50% 30%")
+    s.text("cp", "LOS MÁS PODEROSOS", "kw", "papel", 960, 140, t, size=80, rot=-3)
+    t = S.w("el siguiente en la lista")
+    s.img("h3", "strange-mom-closeup.jpg", 1280, 260, 520, 420, t - 0.5, frm="R", rot=4, label="¿STRANGE?")
+    s.sello("sg", "EL SIGUIENTE", 1540, 760, t, color="tinta", rot=-8, size=90)
+    s.sfx("slam", t, -4)

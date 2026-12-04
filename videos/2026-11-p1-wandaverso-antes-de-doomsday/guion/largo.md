@@ -10,7 +10,7 @@ Doom no la rescató. La despertó.
 [clip: largo-c01]
 «Tu poder será mío.» Eso le dice Doctor Doom a Wanda Maximoff, enterrada bajo una montaña, en la escena final de VisionQuest. No es un rescate. Es un reclutamiento.
 > fuentes #7, #21
-Y para entender por qué Wanda es la pieza que le falta a Doom, necesitas tres series y una película. Te las resumo en cinco partes, en orden, hasta llegar a esa montaña. Y al final te cuento lo que los hermanos Russo acaban de admitir, y por qué en los cómics esto ya terminó muy mal.
+Y para entender por qué Wanda es la pieza que le falta a Doom, necesitas tres series y una película. Te las resumo en cinco partes, en orden, hasta llegar a esa montaña. Y al final te digo qué papel tendría en Doomsday: lo confirmado, la filtración y lo que los hermanos Russo acaban de admitir. Porque en los cómics, esto ya terminó muy mal.
 
 ## a1 · PARTE 1 / 5 · WandaVision
 Parte uno: WandaVision. Todo empieza con un duelo. Wanda perdió a sus padres, perdió a su hermano Pietro, y en Infinity War vio morir a Visión dos veces. Después de Endgame, no le queda nadie.

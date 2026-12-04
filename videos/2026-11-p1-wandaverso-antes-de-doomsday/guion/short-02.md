@@ -6,7 +6,7 @@ direccion: "Narrador de cómics para Shorts: arranque con sorpresa desde la prim
 > Una idea: los hijos de Wanda volvieron, y solo falta ella. Cierra en bucle con la primera frase.
 
 ## hook · HOOK
-Los hijos de Wanda siguen vivos. Los dos.
+¿Te acuerdas de los gemelos de WandaVision? Siguen vivos. Los dos.
 
 ## uno · UNO
 Billy y Tommy desaparecieron con el Hex en WandaVision. Billy renació en Agatha All Along. Tommy volvió en VisionQuest.

@@ -2,47 +2,30 @@
  {
   "id": "miniatura-A",
   "pieza": "largo",
-  "layout": "hero",
-  "datos": {
-   "img": {
-    "img": "re/visionquest-wanda-revive",
-    "pos": "55% 45%"
-   },
-   "kick": "TRAS VISIONQUEST",
-   "l1": "DOOM LA",
-   "l2": "DESPERTÓ",
-   "logo": {
-    "img": "doomsday-logo",
-    "x": 56,
-    "y": 24,
-    "w": 300
-   },
-   "top": 150
-  }
+  "html": "miniaturas/a-esta-viva.html"
  },
  {
   "id": "miniatura-B",
   "pieza": "largo",
+  "html": "miniaturas/b-se-filtro.html"
+ },
+ {
+  "id": "miniatura-C",
+  "pieza": "largo",
   "layout": "versus",
   "datos": {
    "a": {
-    "img": "re/olsen-bruja-corona",
-    "etiqueta": "WANDA",
-    "pos": "50% 30%"
+    "img": "re/doom-rayos",
+    "pos": "64% 40%",
+    "css": "filter:brightness(1.2) contrast(1.1)"
    },
    "b": {
-    "img": "doom-rdj-mascara",
-    "etiqueta": "DOOM",
-    "pos": "50% 35%"
+    "img": "re/visionquest-wanda-revive",
+    "pos": "38% 45%",
+    "css": "filter:brightness(1.25) contrast(1.15)"
    },
-   "l1": "«TU PODER",
-   "l2": "SERÁ MÍO»",
-   "logo": {
-    "img": "doomsday-logo",
-    "x": "centro",
-    "y": 250,
-    "w": 340
-   }
+   "l1": "SU PODER",
+   "l2": "SERÁ MÍO"
   }
  },
  {
@@ -52,27 +35,19 @@
   "datos": {
    "img": {
     "img": "re/visionquest-wanda-revive",
-    "pos": "50% 45%"
+    "pos": "40% 45%",
+    "css": "filter:brightness(1.55) contrast(1.15) saturate(1.1)"
    },
-   "kick": "ESCENA POSCRÉDITOS",
-   "l1": "DOOM NO",
-   "l2": "LA RESCATÓ",
-   "sello": "¿PARA QUÉ?"
-  }
+   "kick": "VISIONQUEST",
+   "l1": "¿MUERTA?",
+   "sello": "DOOM LA DESPERTÓ",
+   "top": 1180
+  },
+  "css": ".lienzo{background-color:#B3122B}.short .l1{font-size:240px}.sello{font-size:76px}"
  },
  {
   "id": "portada-short-02",
   "pieza": "short-02",
-  "layout": "portada",
-  "datos": {
-   "img": {
-    "img": "vq-abrazo",
-    "pos": "45% 50%"
-   },
-   "kick": "VISIONQUEST",
-   "l1": "LOS HIJOS",
-   "l2": "DE WANDA",
-   "sello": "¡VIVOS!"
-  }
+  "html": "miniaturas/portada-02-familia.html"
  }
 ]

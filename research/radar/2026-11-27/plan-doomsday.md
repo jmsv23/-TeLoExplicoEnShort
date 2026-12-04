@@ -54,10 +54,12 @@ Para empezar una: «desarrolla el video `<carpeta>` con crear-video, partiendo d
 | 2 | `videos/2026-11-p2-doom-a-fondo` | largo + short | dom 6-dic |
 | 3 | `videos/2026-11-p3-perfiles-doomsday` | 14 shorts | 1 al día, del 3 al 16-dic |
 | 4 | `videos/2026-11-p4-loki-antes-de-doomsday` | largo + short | mié 9-dic |
-| 5 | `videos/2026-11-p5-x-men-de-doomsday` | largo + short | sáb 12-dic |
-| 6 | `videos/2026-11-p6-4-fantasticos-de-doomsday` | largo + short | mar 15-dic |
-| 7 | `videos/2026-11-p7-vengadores-de-doomsday` | largo + short | jue 17-dic |
-| 8 | `videos/2026-11-p8-nuevos-vengadores-de-doomsday` | largo + short | dom 20-dic (después del estreno) |
-| 9 | `videos/2026-11-p9-sin-equipo-de-doomsday` | largo + short | mié 23-dic (después del estreno) |
+| 5 | `videos/2026-11-p5-x-men-de-doomsday` | largo + short | ~~sáb 12-dic~~ **CANCELADO** (4-dic) |
+| 6 | `videos/2026-11-p6-4-fantasticos-de-doomsday` | largo + short | ~~mar 15-dic~~ **CANCELADO** (4-dic) |
+| 7 | `videos/2026-11-p7-vengadores-de-doomsday` | largo + short | ~~jue 17-dic~~ **CANCELADO** (4-dic) |
+| 8 | `videos/2026-11-p8-nuevos-vengadores-de-doomsday` | largo + short | ~~dom 20-dic (después del estreno)~~ **CANCELADO** (4-dic) |
+| 9 | `videos/2026-11-p9-sin-equipo-de-doomsday` | largo + short | ~~mié 23-dic (después del estreno)~~ **CANCELADO** (4-dic) |
+
+**4-dic-2026:** p5–p9 se cancelan. Los reemplaza un solo largo, `videos/2026-12-personajes-doomsday-ranking-de-poder` (sección «Ranking de poder», `base/canal/series/ranking-de-poder.md`), que reutiliza su investigación.
 
 Demanda por personaje: `youtube-perfiles-doomsday.json`.

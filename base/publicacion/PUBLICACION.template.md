@@ -25,6 +25,8 @@ Título de respaldo: **{título C}**
 
 Datos: {dato — fuente, fecha}. Fragmentos usados con fines de comentario y análisis.
 
+Te Lo Explico en Short · Producido por Horizonte Studio → https://horizonte.studio
+
 #{Hashtag1} #{Hashtag2} #{Hashtag3}
 
 ### Etiquetas
@@ -42,7 +44,7 @@ Datos: {dato — fuente, fecha}. Fragmentos usados con fines de comentario y an�
 
 **Portada:** `portada-short-01.png`
 **Título:** {título} {emoji} #shorts
-**Descripción:** {1-2 líneas + pregunta} #{H1} #{H2} #{H3}
+**Descripción:** {1-2 líneas + pregunta} Producido por Horizonte Studio → https://horizonte.studio #{H1} #{H2} #{H3}
 **Video relacionado:** el video largo.
 
 ---

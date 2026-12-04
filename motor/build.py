@@ -78,11 +78,11 @@ class Assets:
             if kind == "img":
                 ff("-i", src, "-vf", E.IMG_VF(bn), "-q:v", "3", out)
             else:
+                # Congela el último fotograma 12 s más: si el plano dura más que el clip, HyperFrames sigue leyendo
+                # más allá del final y muestra fotogramas ajenos; así se queda quieto (con el Ken Burns encima).
                 vf = E.VID_VF(bn) if hasattr(E, "VID_VF") else None
-                if vf:
-                    ff("-i", src, "-an", "-vf", vf, "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", out)
-                else:
-                    ff("-i", src, "-an", "-c:v", "copy", out)
+                vf = ",".join(x for x in (vf, "tpad=stop_mode=clone:stop_duration=12") if x)
+                ff("-i", src, "-an", "-vf", vf, "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", out)
         if faltan:
             die("faltan assets (ver assets/manifest.json → ./tl assets fetch):\n  " + "\n  ".join(faltan))
         fd = self.hf / "assets/fonts"

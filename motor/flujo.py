@@ -58,6 +58,10 @@ def gb(n):
 def estado(nombre=None):
     vids = [Video(nombre)] if nombre else [Video(d.name) for d in sorted((ROOT / "videos").iterdir()) if (d / "video.json").exists()]
     for v in vids:
+        if v.meta.get("cancelado"):
+            c = v.meta["cancelado"]
+            print(f"{v.slug:42s} {v.meta['formato']:12s} {v.estilo:9s} CANCELADO {c.get('fecha', '')} → {c.get('reemplazo', '')}")
+            continue
         est = v.meta.get("estado", {})
         marcas = []
         for f in FASES:
@@ -129,6 +133,8 @@ def qa(v, piezas=None, hojas=True):
         con_largo = any(not v.vertical(p) for p in v.piezas)
         if con_largo and any(v.vertical(p) for p in v.piezas) and not re.search(r"(?i)video relacionado|video largo|historia completa", txt):
             errores.append("PUBLICACION.md: los Shorts deben llevar al largo (Video relacionado → largo)")
+        if "https://horizonte.studio" not in txt:  # regla del 2-dic-2026: crédito de producción en cada descripción
+            errores.append("PUBLICACION.md: falta el crédito «Producido por Horizonte Studio → https://horizonte.studio» en las descripciones")
     minis = {it["id"]: it for it in json.loads((v.dir / "miniaturas.json").read_text())} if (v.dir / "miniaturas.json").exists() else {}
     for p in piezas or v.piezas:
         tiene = [m for m in minis.values() if m["pieza"] == p]

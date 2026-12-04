@@ -1,0 +1,109 @@
+{
+ "titulo": "Lo que revelaron los TV spots de Avengers: Doomsday",
+ "fecha": "2026-12-01",
+ "formato": "largo+short",
+ "estilo": "comic",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo",
+   "comic": {
+    "partes": [
+     [
+      "p1",
+      [
+       "hook",
+       "e1",
+       "e2"
+      ]
+     ],
+     [
+      "p2",
+      [
+       "e3",
+       "e4"
+      ]
+     ],
+     [
+      "p3",
+      [
+       "e5",
+       "e6",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": 16,
+    "placa": [
+     "e(\\d+)",
+     "ESCENA",
+     6
+    ]
+   },
+   "partes": true,
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "steve-tumba-hijo-doom",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "uno",
+       "dos",
+       "tres"
+      ]
+     ]
+    ],
+    "dias": 16,
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "e1": "misterio",
+   "e2": "doom",
+   "e3": "accion",
+   "e4": "misterio",
+   "e5": "accion",
+   "e6": "doom",
+   "cierre": "hook",
+   "uno": "misterio",
+   "dos": "doom",
+   "tres": "misterio"
+  }
+ },
+ "pronunciacion": [],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": "hecho",
+  "montaje": {
+   "largo": "hecho",
+   "short-01": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {}
+}

@@ -45,3 +45,6 @@ research/radar/*/barrido.json
 research/radar/*/youtube.json
 research/radar/*/suggestions.json
 research/radar/*/canal.json
+
+# ---- Pantalla final del canal: se renderiza desde base/canal/pantalla-final/index.html ----
+base/canal/pantalla-final/pantalla-final.mp4

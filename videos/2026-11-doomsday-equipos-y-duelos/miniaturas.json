@@ -68,6 +68,11 @@
   }
  },
  {
+  "id": "miniatura-C",
+  "pieza": "largo",
+  "html": "miniaturas/c-quien-le-gana.html"
+ },
+ {
   "id": "portada-short-01",
   "pieza": "short-01",
   "layout": "portada",

@@ -24,10 +24,25 @@ Las reglas salen de ese diagnóstico.
 
 1. **Una sola idea por Short**, no una lista de 6 datos. Si el tema da para varias ideas, haz varios Shorts o un largo.
 2. **El segundo 0 ya es el gancho.** La voz arranca en el primer fotograma con la promesa concreta («Rockstar escondió ESTO en GTA 6»), no con el tema («Tráiler final»). El texto en pantalla repite la promesa en grande. Prohibido abrir con un plano fijo u oscuro: algo se mueve o cambia antes de 1 s.
+   - **El inicio es un anuncio en el feed.** En el feed de Shorts, el Short que está en pantalla se reproduce solo y con sonido mientras la gente desliza. Esos primeros segundos, imagen y voz juntas, deciden si se queda o lo descarta. Por eso, desde el fotograma 0:
+     - **Cara o escena reconocible, nítida y bien iluminada, en movimiento real.** Por ejemplo, Wanda abriendo los ojos, o la familia completa de WandaVision. Nada de planos borrosos, hombros, pantallas casi negras ni recortes que no se entienden. Si el clip es oscuro, súbele el brillo con un filtro.
+     - **Sin animación de entrada en el primer plano.** Usa `at=None` en `s.img` o un clip que ya esté corriendo. Si el plano entra deslizándose, el feed enseña el fondo de color. El movimiento lo dan el clip o un zoom lento (`kenburns`, `zoom`).
+     - **Una pregunta corta y enorme en pantalla desde el primer cuadro** («¿MUERTA?», «¿TE ACUERDAS?»). Tiene que entenderse de un vistazo y sin contexto.
+     - **Voz desde el primer cuadro, sin silencio ni intro musical, con algo que el espectador ya conoce** («¿Te acuerdas de los gemelos de WandaVision?»), no un tema que necesita explicación previa («Los hijos de Wanda»). Un golpe de sonido (`braam`, `slam`) en el segundo 0 refuerza la entrada.
+     - **Nada de negros ni huecos** cuando acaba un clip. Deja un fotograma congelado debajo (`frame()`) y pon `bg="transparent"`.
+     - **La portada usa la misma imagen y la misma pregunta** que el segundo 0, para que la miniatura y el inicio que se reproduce solo cuenten lo mismo.
+   - Resultado (1-dic-2026, shorts de Wandaverso): con este inicio, los dos shorts llegaron a las ~1000 vistas más rápido que la versión anterior, que abría oscura o borrosa. Pero se volvieron a quedar en ese número. El inicio hace que la gente se quede en el feed; que el Short siga creciendo depende de la retención y del final que regresa al inicio.
 3. **Imagen real y personas.** Usa clips en movimiento, caras y momentos humanos reconocibles. El Short que más jaló fue un streamer real borrando GTA 6 (2,576 vistas). Las fotos fijas con zoom son lo último que se usa.
 4. **El final regresa al inicio.** La última frase se conecta con la primera para que el Short se repita, sin despedida. **Prohibido cerrar con «en el video completo, en mi canal»**: avisa que ya terminó y la gente desliza. El largo se enlaza con «Video relacionado» y en el comentario fijado (`base/publicacion/REGLAS.md`), no con la voz.
 5. **Pregunta de debate a la mitad** o una opinión polémica. Los comentarios y compartidos son la señal que falta. El Top 5 de actrices, que tenía pregunta, sacó 4.4 % de likes y 7 comentarios.
 6. **Revisa los primeros 3 s a 1 fps** (`./tl hoja`) antes de dar el Short por bueno. Si los 3 primeros fotogramas son casi iguales, rehaz el gancho.
+
+## Cierre del largo
+
+La sección `cierre` es el remate del tema: 1-3 frases que cierran la tesis o los bucles (por ejemplo, «El hechicero supremo no llega a Doomsday a salvar el día. Llega huyendo.»).
+- **Nunca prometas un video concreto** («te lo explico en el siguiente video», «aquí te dejo el video de Doom a fondo»). Ese video puede no existir todavía y, de todos modos, el recomendado lo elige el usuario en Studio al subir.
+- **No pidas la suscripción en la voz del cierre.** La pantalla final del canal (`base/canal/pantalla-final/`, 10 s) va justo después y ya lo dice: «¿Te gustó? Suscríbete para no perderte lo que viene. Y aquí te dejo otro video que te va a encantar», con «Producido por horizonte.studio» abajo. `./tl render` la pega sola.
+- En pantalla, el cierre lleva solo el remate. Nada de miniaturas ni tarjetas de «próximo video».
 
 ## guion/<pieza>.md
 

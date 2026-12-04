@@ -1,0 +1,75 @@
+[
+ {
+  "id": "miniatura-A",
+  "pieza": "largo",
+  "html": "miniaturas/a-esconde-sable.html"
+ },
+ {
+  "id": "miniatura-B",
+  "pieza": "largo",
+  "layout": "versus",
+  "datos": {
+   "a": {
+    "img": "cade-skywalker",
+    "etiqueta": "CADE · 2006",
+    "css": "object-position:50% 15%"
+   },
+   "b": {
+    "img": "re/kade-mirada",
+    "etiqueta": "KADE · 2027",
+    "css": "object-position:27% 30%;filter:brightness(1.55) contrast(1.15)"
+   },
+   "l1": "EL ÚLTIMO",
+   "l2": "SKYWALKER"
+  }
+ },
+ {
+  "id": "portada-short-01",
+  "pieza": "short-01",
+  "layout": "portada",
+  "datos": {
+   "img": {
+    "img": "re/kade-cabina-grito",
+    "pos": "52% 40%",
+    "css": "filter:brightness(1.15) contrast(1.12)"
+   },
+   "kick": "RÉCORD · STAR WARS",
+   "l1": "EL TRÁILER MÁS VISTO",
+   "l2": "¿DE QUIÉN ES?"
+  },
+  "css": ".short .l1{font-size:78px}.short .l2{font-size:120px}"
+ },
+ {
+  "id": "portada-short-02",
+  "pieza": "short-02",
+  "layout": "portada",
+  "datos": {
+   "img": {
+    "img": "re/kade-cabina-grito",
+    "pos": "52% 40%",
+    "css": "filter:brightness(1.15) contrast(1.12)"
+   },
+   "kick": "RYAN GOSLING · STAR WARS",
+   "l1": "¿ES UN",
+   "l2": "SKYWALKER?",
+   "sello": "TEORÍA"
+  },
+  "css": ".short .l2{font-size:130px}"
+ },
+ {
+  "id": "portada-short-03",
+  "pieza": "short-03",
+  "layout": "portada",
+  "datos": {
+   "img": {
+    "img": "re/kade-cabina-frontal",
+    "pos": "50% 40%",
+    "css": "filter:brightness(1.15) contrast(1.12)"
+   },
+   "kick": "KADE AUBERON VS HAN SOLO",
+   "l1": "¿QUIÉN ES",
+   "l2": "MEJOR PILOTO?"
+  },
+  "css": ".short .l2{font-size:112px}"
+ }
+]

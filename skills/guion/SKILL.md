@@ -14,7 +14,7 @@ Lee primero `base/guion/REGLAS.md` (formato, TTS, duraciones) y `base/canal/LINE
 - En el largo, formato lista o «N / N» cuando el tema lo permite, con el contador en pantalla. El Short lleva una sola idea.
 - Pregunta de debate a mitad del video, la misma que irá al comentario fijado.
 - Cada dato con su sello tal cual está en `fuentes.md`. TEORÍA y FILTRACIÓN se dicen como tales («según el insider X…», «la teoría más fuerte es…»).
-- Short: sigue la sección «Shorts: pasar el primer filtro» de `REGLAS.md`: una idea, gancho desde el segundo 0, imagen real y un final que regresa al inicio. **Nunca** cierres con «en el video completo, en mi canal»: el largo se enlaza al publicar. Largo: cierra con el siguiente video de la serie o con la pregunta.
+- Short: sigue la sección «Shorts: pasar el primer filtro» de `REGLAS.md`: una idea, gancho desde el segundo 0, imagen real y un final que regresa al inicio. **Nunca** cierres con «en el video completo, en mi canal»: el largo se enlaza al publicar. Largo: cierra con un remate del tema o con la pregunta, **sin prometer ningún video concreto** (ver «Cierre del largo» en `REGLAS.md`).
 - Escenas con sonido (`[clip: id]`): de 4 a 8 s cada una y ≤ 60 s en total por largo. Se presentan antes y se comentan después.
 - `direccion` en el frontmatter, ajustada al tono de la pieza.
 

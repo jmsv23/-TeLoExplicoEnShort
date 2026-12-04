@@ -1,0 +1,34 @@
+/* Hiperespacio · skin de miniaturas: la imagen real manda (fotograma grande, nítido), HUD y ámbar solo de acento */
+@font-face{font-family:Jost;src:url({FONTS}/Jost.ttf);font-weight:100 900}
+@font-face{font-family:Corm;src:url({FONTS}/CormorantGaramond-Italic.ttf);font-style:italic}
+@font-face{font-family:Mono;src:url({FONTS}/JetBrainsMono.ttf);font-weight:100 900}
+body{background:#05060b;font-family:Jost,sans-serif;color:#ece6da}
+.lienzo{position:absolute;inset:0;background:radial-gradient(ellipse at 60% 45%,#0e1422 0%,#05060b 72%)}
+.hero{position:absolute;right:0;top:0;width:1000px;height:720px;object-fit:cover;filter:contrast(1.12) saturate(1.1) brightness(1.05)}
+.fade{position:absolute;inset:0;background:linear-gradient(90deg,#05060b 0%,#05060b 22%,rgba(5,6,11,.55) 42%,rgba(5,6,11,0) 62%);box-shadow:inset 0 0 140px 30px rgba(0,0,0,.75)}
+.hero-v{position:absolute;left:0;top:0;width:1080px;height:1300px;object-fit:cover;filter:contrast(1.12) saturate(1.1) brightness(1.05)}
+.fade-v{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,11,0) 0%,rgba(5,6,11,0) 46%,rgba(5,6,11,.75) 60%,#05060b 68%,#05060b 100%)}
+.kick{font-family:Mono,monospace;font-weight:600;font-size:26px;letter-spacing:.32em;color:#6fb6ff;text-transform:uppercase}
+.short .kick{font-size:36px;color:#bfe0ff}
+.l1{font-size:96px;font-weight:600;letter-spacing:.03em;line-height:1;margin-top:18px;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.9)}
+.short .l1{font-size:100px;margin-top:26px;white-space:nowrap}
+.l2{background:linear-gradient(100deg,#b8641c 0%,#ffcf8a 35%,#fff4e0 50%,#ffcf8a 65%,#b8641c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  font-size:150px;font-weight:800;letter-spacing:.02em;line-height:.95;display:inline-block;padding-right:12px;filter:drop-shadow(0 4px 14px rgba(0,0,0,.9))}
+.short .l2{font-size:136px;line-height:1.05;white-space:nowrap;padding:0 10px}
+.sub{font-family:Corm,serif;font-style:italic;font-size:46px;margin-top:18px}
+.sello{display:inline-flex;align-items:center;gap:14px;margin-top:26px;font-family:Mono,monospace;font-weight:800;font-size:46px;letter-spacing:.2em;color:#e8a13a;
+  border:4px solid #e8a13a;padding:10px 26px;background:rgba(5,6,11,.7)}
+.sello::before{content:"";width:20px;height:20px;background:#e8a13a}
+.fila{position:absolute;left:56px;bottom:52px;display:flex;gap:14px}
+.short .fila{left:0;right:0;bottom:110px;justify-content:center;gap:16px}
+.fila div{width:120px;height:120px;border-radius:50%;overflow:hidden;border:5px solid #fff;box-shadow:0 0 0 3px #e8a13a,0 8px 24px rgba(0,0,0,.8)}
+.short .fila div{width:150px;height:150px}
+.fila img{width:100%;height:100%;object-fit:cover}
+.fila .fila-q{border:5px solid #e8a13a;display:flex;align-items:center;justify-content:center;background:#05060b}
+.fila-q .l2{font-size:72px;padding:0}
+.vs-a,.vs-b{position:absolute;top:0;width:640px;height:720px;object-fit:cover;filter:contrast(1.12) saturate(1.1)}.vs-a{left:0}.vs-b{right:0}
+.vs-linea{position:absolute;left:638px;top:0;width:4px;height:720px;background:linear-gradient(180deg,#6fb6ff,#e8a13a);box-shadow:0 0 18px rgba(232,161,58,.8)}
+.fade-b{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,11,0) 45%,rgba(5,6,11,.92));box-shadow:inset 0 0 140px 30px rgba(0,0,0,.7)}
+.vs-et{position:absolute;top:30px;font-size:68px}.vs-et-a{left:40px}.vs-et-b{right:40px}
+.vs-et-a.l1{color:#bfe0ff}
+.largo .centro .l1{font-size:84px}.largo .centro .l2{font-size:124px}

@@ -1,0 +1,735 @@
+{
+ "imagenes": [
+  {
+   "id": "poster-starfighter",
+   "archivo": "img/poster-starfighter.jpeg",
+   "url": "https://lumiere-a.akamaihd.net/v1/images/star-wars-starfighter-teaser-poster-trailer-feature_7b96d65e.jpeg?region=0,0,1600,900",
+   "pagina": "https://www.starwars.com/news/star-wars-starfighter-trailer",
+   "fuente": "starwars.com",
+   "pin": true,
+   "tam": "1600x900"
+  },
+  {
+   "id": "legacy-1-portada",
+   "archivo": "img/legacy-1-portada.jpg",
+   "url": "https://i.ebayimg.com/images/g/SbUAAOSwr-hfhM6j/s-l1600.jpg",
+   "pagina": "https://ebay.com/itm/264897275335",
+   "fuente": "ebay.com",
+   "pin": true,
+   "tam": "1078x1600"
+  },
+  {
+   "id": "cade-skywalker",
+   "archivo": "img/cade-skywalker.jpg",
+   "url": "https://i.pinimg.com/originals/db/87/4d/db874d6e0e09fce1731befc83778c878.jpg",
+   "pagina": "https://ar.pinterest.com/pin/342344009179413917/",
+   "fuente": "ar.pinterest.com",
+   "pin": true,
+   "tam": "1024x768"
+  },
+  {
+   "id": "han-solo-ford",
+   "archivo": "img/han-solo-ford.jpg",
+   "url": "https://m.media-amazon.com/images/M/MV5BMTYwNTk5OTE1OV5BMl5BanBnXkFtZTgwOTIwMzQyNDM@.jpg",
+   "pagina": "https://newsletter.bioline.com/featured/2026/11/how-old-was-harrison-ford-in-empire-strikes-back",
+   "fuente": "newsletter.bioline.com",
+   "pin": true,
+   "tam": "2048x1535"
+  },
+  {
+   "id": "halcon-milenario",
+   "archivo": "img/halcon-milenario.jpg",
+   "url": "https://wallpaperaccess.com/full/2504839.jpg",
+   "pagina": "https://wallpaperaccess.com/star-wars-millennium-falcon",
+   "fuente": "wallpaperaccess.com",
+   "pin": true,
+   "tam": "2560x1440"
+  },
+  {
+   "id": "luke-skywalker",
+   "archivo": "img/luke-skywalker.jpg",
+   "url": "https://cdn.mos.cms.futurecdn.net/QQoS38TsjTyhkkDm5gCx8V.jpg",
+   "pagina": "https://www.cinemablend.com/news/2475441/mark-hamill-confirms-the-peculiar-way-luke-returns-for-star-wars-the-rise-of-skywalker",
+   "fuente": "cinemablend.com",
+   "pin": true,
+   "tam": "2000x1125"
+  },
+  {
+   "id": "rey-skywalker",
+   "archivo": "img/rey-skywalker.jpg",
+   "url": "https://images.thedirect.com/media/article_full/star-wars-daisy-ridley-rey.jpg",
+   "pagina": "https://thedirect.com/article/star-wars-daisy-ridley",
+   "fuente": "thedirect.com",
+   "pin": true,
+   "tam": "1280x720"
+  },
+  {
+   "id": "darth-vader",
+   "archivo": "img/darth-vader.jpg",
+   "url": "https://images3.alphacoders.com/229/thumb-1920-229885.jpg",
+   "pagina": "https://wall.alphacoders.com/big.php?i=229885",
+   "fuente": "wall.alphacoders.com",
+   "pin": true,
+   "tam": "1920x1200"
+  },
+  {
+   "id": "ben-solo",
+   "archivo": "img/ben-solo.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/adam-driver-as-ben-solo-in-star-wars-rise-of-skywalker.jpg?q=49&fit=contain&w=750&h=422&dpr=2",
+   "pagina": "https://screenrant.com/star-wars-the-hunt-for-ben-solo-adam-driver-character-fate-revealed",
+   "fuente": "screenrant.com",
+   "pin": true,
+   "tam": "1500x844"
+  },
+  {
+   "id": "thrawn",
+   "archivo": "img/thrawn.jpg",
+   "url": "https://ew.com/thmb/c3Hy5__ge5gjMaDCqaE30D41XkQ=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc()/Grand-Admiral-Thrawn-Ahsoka-091923-9e47d916c8e047f3b381f1e8db6af776.jpg",
+   "pagina": "https://ew.com/tv/ahsoka-lars-mikkelsen-talks-grand-admiral-thrawn/",
+   "fuente": "ew.com",
+   "pin": true,
+   "tam": "2000x1334"
+  },
+  {
+   "id": "poster-last-jedi",
+   "archivo": "img/poster-last-jedi.jpg",
+   "url": "https://www.originalfilmart.com/cdn/shop/products/Star_wars_last_jedi_2017_advance_intl_original_film_art.jpg?v=1551894965&width=1200",
+   "pagina": "https://www.originalfilmart.com/products/star-wars-the-last-jedi-intl",
+   "fuente": "originalfilmart.com",
+   "pin": true,
+   "tam": "1200x1763"
+  },
+  {
+   "id": "poster-mando-grogu",
+   "archivo": "img/poster-mando-grogu.jpg",
+   "url": "https://m.media-amazon.com/images/I/71hDf0xShmL.jpg",
+   "pagina": "https://www.amazon.com/STAR-WARS-MANDALORIAN-POSTER-ORIGINAL/dp/B0FVT7QVKM",
+   "fuente": "amazon.com",
+   "pin": true,
+   "tam": "900x1348"
+  },
+  {
+   "id": "poster-rise-skywalker",
+   "archivo": "img/poster-rise-skywalker.jpg",
+   "url": "https://i.redd.it/kryaya55v5p31.jpg",
+   "pagina": "https://www.reddit.com/r/starwarscanon/comments/da2ls4/star_wars_the_rise_of_skywalker_official/",
+   "fuente": "reddit.com",
+   "pin": true,
+   "tam": "1080x1632"
+  },
+  {
+   "id": "mia-goth",
+   "archivo": "img/mia-goth.jpeg",
+   "url": "https://www.starwarsnewsnet.com/wp-content/uploads/2025/06/GsxmqbnWgAAbTgE-scaled.jpeg",
+   "pagina": "https://www.starwarsnewsnet.com/2025/10/mia-goth-praises-star-wars-starfighter-script-shawn-levy-says-she-is-a-unicorn-of-an-actress.html",
+   "fuente": "starwarsnewsnet.com",
+   "pin": true,
+   "tam": "2560x1574"
+  },
+  {
+   "id": "hail-mary-gosling",
+   "archivo": "img/hail-mary-gosling.jpg",
+   "url": "https://people.com/thmb/2i02HseerKrgntHD_qQG9oSd_SE=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(999x0:1001x2):format(webp)/ryan-gosling-project-hail-mary-031826-2-1392898bc9d446a18710dc956ac4f803.jpg",
+   "pagina": "https://people.com/ryan-gosling-lonely-project-hail-mary-directors-made-mop-moppy-ringwald-exclusive-11929453",
+   "fuente": "people.com",
+   "pin": true,
+   "tam": "2000x1333"
+  },
+  {
+   "id": "levy-gosling",
+   "archivo": "img/levy-gosling.jpg",
+   "url": "https://people.com/thmb/yVXVbmjgGhqmdRFu7ZBBLk4JSeQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(999x0:1001x2):format(webp)/ryan-gosling-shawn-levy-star-wars-celebration-041825-tout-5699141fbff445b79d9bd39a7ed19f2a.jpg",
+   "pagina": "https://people.com/ryan-gosling-confirmed-lead-new-star-wars-film-starfighter-11717782",
+   "fuente": "people.com",
+   "pin": true,
+   "tam": "1500x1000"
+  },
+  {
+   "id": "cade-skywalker-sable",
+   "archivo": "img/cade-skywalker-sable.jpg",
+   "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/88a0e857-a109-41ca-867f-7f9ef980f8ec/djpx5hg-8b2fbe54-b57f-47de-9665-8321ca846a43.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzg4YTBlODU3LWExMDktNDFjYS04NjdmLTdmOWVmOTgwZjhlY1wvZGpweDVoZy04YjJmYmU1NC1iNTdmLTQ3ZGUtOTY2NS04MzIxY2E4NDZhNDMuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.MDP52WqLKG0Ue-MZOnDF75plo-_bb-fPrvrgQ2ubO6E",
+   "pagina": "https://www.deviantart.com/f4i541/art/Luke-Skywalker-vs-Cade-Skywalker-By-Jan-Duursema-1192394500",
+   "fuente": "deviantart.com",
+   "pin": true,
+   "tam": "1829x2766"
+  },
+  {
+   "id": "poster-force-awakens",
+   "archivo": "img/poster-force-awakens.jpg",
+   "url": "https://www.originalfilmart.com/cdn/shop/products/star_wars_force_awakens_2015_original_film_art.jpg?v=1578816848&width=1200",
+   "pagina": "https://originalfilmart.com/products/force-awakens-adv",
+   "fuente": "originalfilmart.com",
+   "pin": true,
+   "tam": "1033x1500"
+  },
+  {
+   "id": "re/kade-cabina-final",
+   "archivo": "img/re/kade-cabina-final.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=tMCPLeDlkio",
+   "fuente": "fotograma del tráiler oficial doblado (Star Wars Latinoamérica)",
+   "pin": true,
+   "tam": "1920x800"
+  },
+  {
+   "id": "re/kade-cabina-frontal",
+   "archivo": "img/re/kade-cabina-frontal.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=tMCPLeDlkio",
+   "fuente": "fotograma del tráiler oficial doblado (Star Wars Latinoamérica)",
+   "pin": true,
+   "tam": "1920x800"
+  },
+  {
+   "id": "re/kade-cabina-grito",
+   "archivo": "img/re/kade-cabina-grito.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=tMCPLeDlkio",
+   "fuente": "fotograma del tráiler oficial doblado (Star Wars Latinoamérica)",
+   "pin": true,
+   "tam": "1920x800"
+  },
+  {
+   "id": "re/kade-mirada",
+   "archivo": "img/re/kade-mirada.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=tMCPLeDlkio",
+   "fuente": "fotograma del tráiler oficial doblado (Star Wars Latinoamérica)",
+   "pin": true,
+   "tam": "1920x800"
+  },
+  {
+   "id": "re/rone-cara",
+   "archivo": "img/re/rone-cara.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=tMCPLeDlkio",
+   "fuente": "fotograma del tráiler oficial doblado (Star Wars Latinoamérica)",
+   "pin": true,
+   "tam": "1920x800"
+  },
+  {
+   "id": "re/sable-gastado",
+   "archivo": "img/re/sable-gastado.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=tMCPLeDlkio",
+   "fuente": "fotograma del tráiler oficial doblado (Star Wars Latinoamérica)",
+   "pin": true,
+   "tam": "1920x800"
+  },
+  {
+   "id": "re/sable-rojo",
+   "archivo": "img/re/sable-rojo.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=tMCPLeDlkio",
+   "fuente": "fotograma del tráiler oficial doblado (Star Wars Latinoamérica)",
+   "pin": true,
+   "tam": "1920x800"
+  },
+  {
+   "id": "re/simbolo-imperial",
+   "archivo": "img/re/simbolo-imperial.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=tMCPLeDlkio",
+   "fuente": "fotograma del tráiler oficial doblado (Star Wars Latinoamérica)",
+   "pin": true,
+   "tam": "1920x800"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "teaser-doblado",
+   "url": "https://www.youtube.com/watch?v=tMCPLeDlkio"
+  },
+  {
+   "id": "teaser-original",
+   "url": "https://www.youtube.com/watch?v=-2--8j4JRcI"
+  },
+  {
+   "id": "celebration-japon",
+   "url": "https://www.youtube.com/watch?v=zqS-QXVgP9Q"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "clip-mama-me-mando",
+   "fuente": "teaser-doblado",
+   "inicio": 38.0,
+   "fin": 46.0,
+   "tipo": "voz",
+   "zoom": -1.35,
+   "nota": "Rone: «¿Kade Auberon? Mi mamá me pidió que te buscara.» Kade: «Siete palabras que ningún hombre quiere oír.»"
+  },
+  {
+   "id": "clip-persecucion",
+   "fuente": "teaser-doblado",
+   "inicio": 9.0,
+   "fin": 16.0,
+   "tipo": "voz",
+   "zoom": -1.35,
+   "nota": "Persecución en el valle desde la cabina: «Síganme, amigos… Estuvo cerca.»"
+  },
+  {
+   "id": "clip-sable-rojo",
+   "fuente": "teaser-doblado",
+   "inicio": 74.3,
+   "fin": 82.0,
+   "tipo": "voz",
+   "zoom": -1.35,
+   "nota": "Cabina, símbolo imperial, Rone, Amy Adams, el sable rojo en el agua y explosión"
+  },
+  {
+   "id": "b-bosque-persecucion",
+   "fuente": "teaser-doblado",
+   "inicio": 7.1,
+   "fin": 8.65,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "naves entre montañas y bosque",
+   "vel": 0.65
+  },
+  {
+   "id": "b-cabina-bosque",
+   "fuente": "teaser-doblado",
+   "inicio": 9.66,
+   "fin": 10.86,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "vista desde la cabina en el valle",
+   "vel": 0.5
+  },
+  {
+   "id": "b-valle",
+   "fuente": "teaser-doblado",
+   "inicio": 10.92,
+   "fin": 14.3,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "persecución en el valle"
+  },
+  {
+   "id": "b-kade-primer-plano",
+   "fuente": "teaser-doblado",
+   "inicio": 14.38,
+   "fin": 15.03,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Gosling primer plano en la cabina",
+   "vel": 0.3
+  },
+  {
+   "id": "b-explosion-valle",
+   "fuente": "teaser-doblado",
+   "inicio": 17.16,
+   "fin": 17.48,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "explosión en el valle",
+   "vel": 0.3
+  },
+  {
+   "id": "b-kade-cabina",
+   "fuente": "teaser-doblado",
+   "inicio": 17.62,
+   "fin": 18.5,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Gosling pilotando, plano frontal",
+   "vel": 0.28
+  },
+  {
+   "id": "b-kade-cabina-2",
+   "fuente": "teaser-doblado",
+   "inicio": 20.13,
+   "fin": 21.28,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Gosling en la cabina, tensión",
+   "vel": 0.3
+  },
+  {
+   "id": "b-propulsor",
+   "fuente": "teaser-doblado",
+   "inicio": 21.7,
+   "fin": 22.54,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "nave roja rasante",
+   "vel": 0.35
+  },
+  {
+   "id": "b-nave-noche",
+   "fuente": "teaser-doblado",
+   "inicio": 24.42,
+   "fin": 25.8,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "nave sobre ciudad de noche",
+   "vel": 0.57
+  },
+  {
+   "id": "b-derk",
+   "fuente": "teaser-doblado",
+   "inicio": 27.63,
+   "fin": 28.46,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "el cantinero alienígena (Bautista)",
+   "vel": 0.35
+  },
+  {
+   "id": "b-batalla-fuego",
+   "fuente": "teaser-doblado",
+   "inicio": 31.6,
+   "fin": 32.8,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "batalla con fuego",
+   "vel": 0.5
+  },
+  {
+   "id": "b-kade-explosion",
+   "fuente": "teaser-doblado",
+   "inicio": 32.85,
+   "fin": 33.26,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Kade ante una explosión",
+   "vel": 0.3
+  },
+  {
+   "id": "b-explosion-nave",
+   "fuente": "teaser-doblado",
+   "inicio": 33.3,
+   "fin": 33.93,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "explosión de nave",
+   "vel": 0.3
+  },
+  {
+   "id": "b-kade-capucha",
+   "fuente": "teaser-doblado",
+   "inicio": 33.97,
+   "fin": 34.72,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Kade con capucha",
+   "vel": 0.31
+  },
+  {
+   "id": "b-cantina",
+   "fuente": "teaser-doblado",
+   "inicio": 35.3,
+   "fin": 37.5,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Kade en la cantina",
+   "vel": 0.92
+  },
+  {
+   "id": "b-amy-adams",
+   "fuente": "teaser-doblado",
+   "inicio": 40.0,
+   "fin": 40.88,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Amy Adams primer plano",
+   "vel": 0.37
+  },
+  {
+   "id": "b-rone",
+   "fuente": "teaser-doblado",
+   "inicio": 40.93,
+   "fin": 42.18,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Rone primer plano",
+   "vel": 0.52
+  },
+  {
+   "id": "b-kade-rone-cantina",
+   "fuente": "teaser-doblado",
+   "inicio": 42.23,
+   "fin": 45.68,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Kade y Rone frente a frente"
+  },
+  {
+   "id": "b-lago-nave",
+   "fuente": "teaser-doblado",
+   "inicio": 52.78,
+   "fin": 53.6,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "vehículo rasante sobre el agua",
+   "vel": 0.34
+  },
+  {
+   "id": "b-speeder",
+   "fuente": "teaser-doblado",
+   "inicio": 53.66,
+   "fin": 55.6,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "persecución sobre el agua",
+   "vel": 0.81
+  },
+  {
+   "id": "b-hiperespacio",
+   "fuente": "teaser-doblado",
+   "inicio": 55.66,
+   "fin": 56.16,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "salto a hiperespacio",
+   "vel": 0.3
+  },
+  {
+   "id": "b-planeta",
+   "fuente": "teaser-doblado",
+   "inicio": 56.6,
+   "fin": 57.65,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "nave frente a un planeta",
+   "vel": 0.44
+  },
+  {
+   "id": "b-kade-nave-interior",
+   "fuente": "teaser-doblado",
+   "inicio": 57.7,
+   "fin": 58.7,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Kade dentro de su nave",
+   "vel": 0.42
+  },
+  {
+   "id": "b-sable-gastado",
+   "fuente": "teaser-doblado",
+   "inicio": 58.75,
+   "fin": 59.82,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "el sable gastado sobre el asiento",
+   "vel": 0.45
+  },
+  {
+   "id": "b-kade-rone-nave",
+   "fuente": "teaser-doblado",
+   "inicio": 59.87,
+   "fin": 60.6,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Rone y Kade sentados",
+   "vel": 0.3
+  },
+  {
+   "id": "b-kade-mirada",
+   "fuente": "teaser-doblado",
+   "inicio": 60.66,
+   "fin": 62.03,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Kade primer plano, mirada",
+   "vel": 0.57
+  },
+  {
+   "id": "b-villanos",
+   "fuente": "teaser-doblado",
+   "inicio": 62.08,
+   "fin": 64.16,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "villanos (Matt Smith)",
+   "vel": 0.87
+  },
+  {
+   "id": "b-nave-verde",
+   "fuente": "teaser-doblado",
+   "inicio": 64.21,
+   "fin": 65.2,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "nave con luces verdes",
+   "vel": 0.41
+  },
+  {
+   "id": "b-hangar",
+   "fuente": "teaser-doblado",
+   "inicio": 68.96,
+   "fin": 69.83,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "hangar con droides",
+   "vel": 0.36
+  },
+  {
+   "id": "b-explosion-pelea",
+   "fuente": "teaser-doblado",
+   "inicio": 69.88,
+   "fin": 70.38,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "explosión, gente saltando",
+   "vel": 0.3
+  },
+  {
+   "id": "b-droides",
+   "fuente": "teaser-doblado",
+   "inicio": 70.42,
+   "fin": 71.25,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "droides rojos",
+   "vel": 0.35
+  },
+  {
+   "id": "b-villana",
+   "fuente": "teaser-doblado",
+   "inicio": 71.3,
+   "fin": 72.5,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "villana con sombrero",
+   "vel": 0.5
+  },
+  {
+   "id": "b-rone-hangar",
+   "fuente": "teaser-doblado",
+   "inicio": 72.55,
+   "fin": 73.2,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Rone en el hangar",
+   "vel": 0.3
+  },
+  {
+   "id": "b-pasillo",
+   "fuente": "teaser-doblado",
+   "inicio": 73.26,
+   "fin": 73.76,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Kade en pasillo blanco",
+   "vel": 0.3
+  },
+  {
+   "id": "b-kade-cabina-noche",
+   "fuente": "teaser-doblado",
+   "inicio": 74.97,
+   "fin": 76.1,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Kade en la cabina oscura",
+   "vel": 0.47
+  },
+  {
+   "id": "b-simbolo-imperial",
+   "fuente": "teaser-doblado",
+   "inicio": 76.14,
+   "fin": 76.84,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "símbolo imperial rojo en la cabina",
+   "vel": 0.3
+  },
+  {
+   "id": "b-cabina-roja",
+   "fuente": "teaser-doblado",
+   "inicio": 76.9,
+   "fin": 78.42,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "cabina roja del G-17 Reaper",
+   "vel": 0.63
+  },
+  {
+   "id": "b-rone-abrazo",
+   "fuente": "teaser-doblado",
+   "inicio": 78.47,
+   "fin": 79.22,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Rone abrazado, asustado",
+   "vel": 0.31
+  },
+  {
+   "id": "b-amy-arma",
+   "fuente": "teaser-doblado",
+   "inicio": 79.27,
+   "fin": 79.88,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Amy Adams grita",
+   "vel": 0.3
+  },
+  {
+   "id": "b-sable-rojo",
+   "fuente": "teaser-doblado",
+   "inicio": 79.97,
+   "fin": 80.77,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "sable rojo en el agua",
+   "vel": 0.33
+  },
+  {
+   "id": "b-explosion",
+   "fuente": "teaser-doblado",
+   "inicio": 81.44,
+   "fin": 81.94,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "explosión",
+   "vel": 0.3
+  },
+  {
+   "id": "b-cabina-final",
+   "fuente": "teaser-doblado",
+   "inicio": 82.06,
+   "fin": 84.3,
+   "tipo": "broll",
+   "zoom": -1.35,
+   "nota": "Gosling en la cabina, final",
+   "vel": 0.93
+  },
+  {
+   "id": "b-gosling-gorra",
+   "fuente": "celebration-japon",
+   "inicio": 372,
+   "fin": 382,
+   "tipo": "broll",
+   "zoom": 1.3,
+   "nota": "Gosling con gorra «Never tell me the odds» en Celebration Japón"
+  },
+  {
+   "id": "b-gosling-hablando",
+   "fuente": "celebration-japon",
+   "inicio": 536,
+   "fin": 543,
+   "tipo": "broll",
+   "zoom": 1.3,
+   "nota": "Gosling hablando en Celebration Japón"
+  },
+  {
+   "id": "b-levy",
+   "fuente": "celebration-japon",
+   "inicio": 255,
+   "fin": 268,
+   "tipo": "broll",
+   "zoom": 1.3,
+   "nota": "Shawn Levy en Celebration Japón"
+  },
+  {
+   "id": "b-celebration-publico",
+   "fuente": "celebration-japon",
+   "inicio": 212,
+   "fin": 226,
+   "tipo": "broll",
+   "zoom": -1.45,
+   "nota": "público de Celebration Japón con sables"
+  }
+ ]
+}

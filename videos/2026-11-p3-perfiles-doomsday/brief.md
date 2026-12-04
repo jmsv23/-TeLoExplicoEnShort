@@ -15,7 +15,7 @@
 3. **Poderes:** los 2-3 que más se reconocen, con rótulo de pantalla.
 4. **Debilidad:** una sola.
 5. **En Doomsday:** lo que ya se vio (CONFIRMADO) o lo que se cree (TEORÍA).
-6. **Cierre:** «¿Quién más va a estar? Te los explico por equipo» → lleva al largo del grupo.
+6. **Cierre:** «¿En qué tier quedó? Está en el ranking del canal» → video relacionado: el ranking (`2026-12-personajes-doomsday-ranking-de-poder`). Cambió el 4-dic-2026.
 
 Recurso visual fijo del estilo comic: una **ficha de personaje** con barras de poder, la debilidad y el sello. Si se repite en todos los shorts, la serie se reconoce y se arma más rápido.
 

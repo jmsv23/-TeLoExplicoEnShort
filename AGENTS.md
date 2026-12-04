@@ -25,7 +25,8 @@ Para rehacer una sola fase de un video que ya existe, usa su skill directamente:
 Cada regla vive en **un solo lugar**. Un video solo escribe lo que lo hace distinto.
 
 - **Base del canal** (`base/`)
-  - `canal/LINEA-EDITORIAL.md`: nicho, tono y reglas de viralidad.
+  - `canal/LINEA-EDITORIAL.md`: nicho, tono, secciones del canal y reglas de viralidad.
+  - `canal/series/`: la fórmula, la inspiración y los datos de cada sección fija (por ejemplo, `ranking-de-poder.md`). Un video de una sección lleva `"serie": "<slug>"` en video.json y sigue esa ficha.
   - `guion/REGLAS.md`: formato del guion y cómo se escribe para TTS.
   - `publicacion/`: títulos, descripción, tags, miniaturas y plantilla de PUBLICACION.md.
   - `pronunciacion.json`: cómo dice el TTS los nombres propios.
@@ -58,4 +59,9 @@ Una **pieza** es cada render que sale de un video: `largo` (16:9) o `short-NN` (
 - **HyperFrames** desde la terminal del agente: `rtk proxy npx hyperframes …`, porque rtk rompe el `npx hyperframes` sin proxy. El motor ya lo llama sin rtk.
 - **Revisar video a 1 fps como máximo** (`./tl hoja`, `./tl assets hoja`): ahorra tokens. Para mapear fuentes largas usa la skill `gemini-video-map`.
 - **Sellos de veracidad:** CONFIRMADO / TEORÍA / FILTRACIÓN / LECTURA. Nunca presentes un rumor como hecho. El sello sale de `investigacion/fuentes.md` y se usa igual en el guion y en pantalla.
+- **Cierre y crédito de producción (desde el 2-dic-2026):** todo video lleva «Te Lo Explico en Short · Producido por Horizonte Studio».
+  - Cada largo cierra con la **pantalla final del canal** (`base/canal/pantalla-final/`, 10 s): zona para el video recomendado y la suscripción (se colocan encima en Studio como elementos de pantalla final), la voz del narrador («¿Te gustó? Suscríbete para no perderte lo que viene. Y aquí te dejo otro video que te va a encantar.») y, discreto abajo, «Producido por horizonte.studio · enlace en la descripción». `./tl render` la pega sola; `"creditos": false` en la pieza la quita. Si cambias `index.html`, se vuelve a renderizar.
+  - Los shorts **no** llevan tarjeta (cortaría el bucle y su posible viralidad): `./tl render` les pone solo un texto chico arriba al centro, «Te Lo Explico en Short · Producido por Horizonte Studio», todo el video.
+  - Cada descripción, largo y short, lleva `https://horizonte.studio` (reglas en `base/publicacion/REGLAS.md`; el QA lo exige).
+  - La marca (logos, fondos, sting, tono) vive en `~/projects/personal/video-generation-agency/brand/`.
 - **Origen del proyecto:** los videos de noviembre 2026 se migraron desde `~/projects/personal/content-creator/explicando/`. Esa carpeta es el archivo original: solo se lee, nunca se edita.

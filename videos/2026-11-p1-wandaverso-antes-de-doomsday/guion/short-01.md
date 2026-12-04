@@ -6,7 +6,7 @@ direccion: "Narrador de cómics para Shorts: arranque seco y grave desde la prim
 > Una idea: Doom no rescató a Wanda, quiere su poder. Cierra en bucle con la primera frase.
 
 ## hook · HOOK
-Doom no rescató a Wanda. Vino a robarle algo.
+Todos daban a Wanda por muerta. Y Doom la despertó. ¿Para qué?
 [clip: short-01-c01]
 
 ## uno · UNO

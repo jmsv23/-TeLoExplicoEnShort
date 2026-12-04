@@ -1,0 +1,152 @@
+{
+ "titulo": "Star Wars: Starfighter rompió el récord: ¿Ryan Gosling es un Skywalker?",
+ "fecha": "2026-12-03",
+ "formato": "largo+serie",
+ "estilo": "hiperespacio",
+ "voz": "narrador-comics",
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo",
+   "partes": 3
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "record-trailer"
+  },
+  {
+   "id": "short-02",
+   "tipo": "short",
+   "slug": "cade-skywalker"
+  },
+  {
+   "id": "short-03",
+   "tipo": "short",
+   "slug": "kade-vs-han-solo"
+  }
+ ],
+ "musica": {
+  "tema": "hiperespacio-tema-principal.wav",
+  "fondo": "hiperespacio-tema-fondo.wav",
+  "largo": {
+   "fondo_desde": "record",
+   "fondo_offset": -1.5,
+   "tema_entra": "tras_primer_clip",
+   "tema_desde": 0.0,
+   "gain_tema": -12,
+   "gain_fondo": -15,
+   "gain_cierre": -14.5
+  },
+  "short": {
+   "tema_desde": 60.0,
+   "gain": -12,
+   "fade_in": 0.6,
+   "fade_out": 2.5
+  }
+ },
+ "pronunciacion": [
+  [
+   "Kade",
+   "Kéid"
+  ],
+  [
+   "Cade",
+   "Kéid"
+  ],
+  [
+   "Auberon",
+   "Óberon"
+  ],
+  [
+   "Kaneen",
+   "Kanín"
+  ],
+  [
+   "Rone",
+   "Róun"
+  ],
+  [
+   "Reaper",
+   "Ríper"
+  ],
+  [
+   "Starfighter",
+   "Starfáiter"
+  ],
+  [
+   "Shawn Levy",
+   "Shon Lívai"
+  ],
+  [
+   "Levy",
+   "Lívai"
+  ],
+  [
+   "Jonathan Tropper",
+   "Yónatan Tróper"
+  ],
+  [
+   "The Last Jedi",
+   "De Last Yedái"
+  ],
+  [
+   "The Mandalorian and Grogu",
+   "De Mandalórian and Grógu"
+  ],
+  [
+   "Exegol",
+   "Éxegol"
+  ],
+  [
+   "Legacy",
+   "Légasi"
+  ],
+  [
+   "John Ostrander",
+   "Yon Óstrander"
+  ],
+  [
+   "Jan Duursema",
+   "Yan Dúrsema"
+  ],
+  [
+   "Thrawn",
+   "Zron"
+  ],
+  [
+   "Project Hail Mary",
+   "Próyect Jeil Méri"
+  ],
+  [
+   "Deadpool",
+   "Dédpul"
+  ],
+  [
+   "en X",
+   "en equis"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "largo": "hecho",
+   "short-01": "hecho",
+   "short-02": "hecho",
+   "short-03": "hecho"
+  },
+  "montaje": {
+   "largo": "hecho",
+   "short-01": "hecho",
+   "short-02": "hecho",
+   "short-03": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {}
+}

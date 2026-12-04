@@ -8,7 +8,7 @@ Formato de cada short, en unos 50 s:
 - su debilidad;
 - y qué hace en Doomsday, con el sello que corresponda.
 
-Cada uno cierra llevando al largo de su grupo (p5-p9).
+Cada uno cierra con «¿En qué tier quedó?» y lleva al ranking, `videos/2026-12-personajes-doomsday-ranking-de-poder`, con el video relacionado. Cambió el 4-dic-2026: los largos por grupo (p5–p9) se cancelaron. La columna «Largo de su grupo» queda solo como referencia de su investigación.
 
 **No están aquí** Doom, Wanda y Loki, porque su short va en p2, p1 y p4.
 

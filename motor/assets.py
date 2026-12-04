@@ -3,7 +3,7 @@
 manifest.json
   imagenes:      [{id, archivo: "img/<id>.<ext>", url, pagina, fuente, pin}]
   fuentes_video: [{id, url}]                         → assets/video/<id>.mp4 (yt-dlp)
-  cortes:        [{id, fuente, inicio, fin, tipo: voz|voz-alt|broll, zoom?, bloque?, nota?}] → assets/video/cortes/<id>.mp4
+  cortes:        [{id, fuente, inicio, fin, tipo: voz|voz-alt|broll, zoom?, vel?, bloque?, nota?}] → assets/video/cortes/<id>.mp4
 pin=true marca lo que no se puede volver a bajar (sin URL directa o fuente que puede desaparecer): ./tl assets respaldar.
 """
 import json
@@ -124,14 +124,20 @@ def cortar_uno(v, c):
         vf.append(f"crop=iw/{z}:ih/{z}:(iw-iw/{z})/2:(ih-ih/{z})/2")
     if zoom > 1:  # centrado en x, pegado arriba: saca subtítulos quemados abajo
         vf.append(f"crop=iw/{zoom}:ih/{zoom}:(iw-iw/{zoom})/2:0")
+    vel = float(c.get("vel") or 1.0)  # < 1: cámara lenta (solo b-roll mudo; alarga tomas muy cortas del tráiler)
+    if vel != 1.0:
+        vf.append(f"setpts=PTS/{vel}")
     vf += ["scale=1920:1080:force_original_aspect_ratio=increase", "crop=1920:1080", "fps=30", "setsar=1"]
     voz = c.get("tipo", "voz").startswith("voz")
+    if vel != 1.0 and voz:
+        die(f"{c['id']}: «vel» solo vale para b-roll (una escena con voz no se puede ralentizar)")
     cmd = ["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{c['inicio']}", "-to", f"{c['fin']}", "-i", str(src),
            "-vf", ",".join(vf), "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p"]
     cmd += (["-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000"] if voz
-            else ["-c:a", "aac", "-b:a", "160k", "-ar", "48000"])
+            else (["-an"] if vel != 1.0 else ["-c:a", "aac", "-b:a", "160k", "-ar", "48000"]))
     subprocess.run(cmd + [str(out)], check=True)
-    print(f"  ✓ {c['id']} ({c['fin'] - c['inicio']:.1f} s, {c.get('tipo', 'voz')})")
+    extra = f", ×{vel:g} → {(c['fin'] - c['inicio']) / vel:.1f} s" if vel != 1.0 else ""
+    print(f"  ✓ {c['id']} ({c['fin'] - c['inicio']:.1f} s, {c.get('tipo', 'voz')}{extra})")
 
 
 def cortar(v, ids=None, force=False):

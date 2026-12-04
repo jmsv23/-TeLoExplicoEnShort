@@ -65,7 +65,7 @@
       ]
      ]
     ],
-    "dias": 16,
+    "dias": 17,
     "placa": [
      "^$",
      "",
@@ -96,7 +96,7 @@
       ]
      ]
     ],
-    "dias": 16,
+    "dias": 17,
     "placa": [
      "^$",
      "",
@@ -170,8 +170,12 @@
    "short-01": "hecho",
    "short-02": "hecho"
   },
-  "montaje": null,
-  "entrega": null,
+  "montaje": {
+   "largo": "hecho",
+   "short-01": "hecho",
+   "short-02": "hecho"
+  },
+  "entrega": "hecho",
   "publicado": null
  },
  "youtube": {}

@@ -493,6 +493,16 @@
    "fuente": "fotograma oficial Marvel: mom-trailer @ 02:00.6",
    "pin": true,
    "tam": "1920x804"
+  },
+  {
+   "id": "wv-familia-final",
+   "archivo": "img/wv-familia-final.jpg",
+   "url": "https://cdn.mos.cms.futurecdn.net/FXPW4JYs4pTCphJgXRELfj.jpg",
+   "pagina": "",
+   "fuente": "GamesRadar/Total Film (futurecdn) · WandaVision ep. 9",
+   "pin": true,
+   "tam": "2479x1395",
+   "nota": "Wanda, Visión, Billy y Tommy juntos en la calle (final de WandaVision). Gancho v2 del short-02."
   }
  ],
  "fuentes_video": [
@@ -558,6 +568,11 @@
    "url": null,
    "nota": "derivado: vq-poscreditos 0-27 s con delogo=x=1665:y=40:w=240:h=120 (quita marca de agua)",
    "pin": true
+  },
+  {
+   "id": "wv-gemelos-compilado",
+   "url": "https://www.youtube.com/watch?v=AoVygy9BFz4",
+   "nota": "compilado de fans de los gemelos en WandaVision (1080p). Bajado el 1-dic como opción de arranque para el short-02; no se usó."
   }
  ],
  "cortes": [

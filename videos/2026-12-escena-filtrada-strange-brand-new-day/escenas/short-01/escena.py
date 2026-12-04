@@ -1,0 +1,37 @@
+from esc_short_01._k import tag, still, FULLV, BOX
+
+
+def build(S):
+    s = S.scene(S.t0, bg="rojo", enter="whip")
+    still(s, "bnd", "bnd-poster-collider", (90, 420, 900, 1120), s.start + 0.02, kb=S.peek("Strange rompe"), frm="B", pos="50% 30%")
+    tag(s, "F", s.start + 0.1)
+    t = S.w("post-créditos filtrada")
+    s.text("pc", "ESCENA FILTRADA", "ttl", "amarillo", 540, 1640, t, size=110, rot=-4, misreg=True)
+    t = S.w("del reestreno")
+    s.sello("re", "REESTRENO", 820, 300, t, color="heroe", rot=-8, size=60)
+
+    s = S.scene(S.w("Strange rompe"), bg="multi", enter="cut", color="multi")
+    still(s, "sc", "strange-mom-closeup", FULLV, s.start + 0.02, kb=S.peek("Alguien"), pos="50% 40%", scale=1.12)
+    t = S.w("le dice a Wong")
+    s.text("ww", "A WONG:", "kw", "papel", 540, 1300, t, size=70, rot=-3)
+    t = S.w("se está colapsando")
+    s.text("co", "«EL MULTIVERSO<br>SE COLAPSA»", "ttl", "amarillo", 540, 1500, t - 0.5, size=100, rot=-4, misreg=True)
+
+    s = S.scene(S.w("Alguien"), bg="doom", enter="ink", color="doom")
+    still(s, "dm", "doom-salon-verde", FULLV, s.start + 0.02, kb=S.peek("Banner"), pos="50% 50%", scale=1.12)
+    t = S.w("detener las incursiones")
+    s.text("ca", "¡LOS ESTÁ CAZANDO!", "ttl", "amarillo", 540, 1450, s.start + 0.05, size=100, rot=-4, misreg=True)
+    s.cinta("in", "INCURSIONES", color="doom", top=1600, rot=-4, at=t, left=-60)
+    t = S.w("Banner")
+    s.out("ca", t - 0.05)
+    s.out("in", t - 0.05)
+    s.out("dm", t + 0.45)
+    still(s, "hk", "hulk-ruffalo", (0, 0, 1080, 960), t, frm="L", pos="50% 40%", label="BANNER · HULK")
+    still(s, "cm", "capitana-marvel-the-marvels", (0, 940, 1080, 880), t + 0.25, frm="R", pos="50% 30%", label="CAPITANA MARVEL")
+    s.sello("c1", "CAPTURADO", 760, 760, t + 0.2, color="rojo", rot=-8, size=70)
+    s.sfx("stamp", t + 0.2, -4)
+    t = S.w("Capitana Marvel")
+    s.sello("c2", "CAPTURADA", 760, 1640, t + 0.2, color="rojo", rot=-8, size=70)
+    s.sfx("stamp", t + 0.2, -4)
+    t = S.w("el siguiente")
+    s.text("sg", "¿Y STRANGE?", "ttl", "amarillo", 540, 960, t - 0.3, size=150, rot=-5, misreg=True, zoom=True)

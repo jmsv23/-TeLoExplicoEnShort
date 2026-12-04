@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+  @font-face { font-family: Anton; src: url(assets/Anton.ttf); }
+  @font-face { font-family: Brico; src: url(assets/BricolageGrotesque.ttf); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #F3E9D8; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #F3E9D8; }
+  .bg { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(14px); }
+  .velo { position: absolute; inset: 0; background: rgba(243, 233, 216, .72); }
+  .titulo { position: absolute; left: 0; right: 0; top: 96px; text-align: center; font-family: Anton; font-size: 96px;
+            line-height: 1; color: #141414; letter-spacing: .01em; }
+  .titulo b { color: #E3262B; font-weight: 400; }
+  /* Zonas de los elementos de pantalla final de YouTube (se colocan encima en Studio) */
+  .vid { position: absolute; left: 150px; top: 290px; width: 880px; height: 495px; border: 10px solid #141414;
+         background: #141414; box-shadow: 14px 14px 0 #E3262B; }
+  .vid span { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center;
+              font-family: Anton; font-size: 64px; color: #F3E9D8; letter-spacing: .02em; }
+  .sub { position: absolute; left: 1250px; top: 300px; width: 420px; height: 420px; border-radius: 50%; overflow: hidden;
+         border: 10px solid #141414; box-shadow: 12px 12px 0 #E3262B; background: #F3E9D8; }
+  .sub img { width: 100%; height: 100%; object-fit: cover; }
+  .sublbl { position: absolute; left: 1250px; width: 420px; top: 750px; text-align: center; font-family: Anton; font-size: 58px;
+            color: #141414; }
+  .sublbl small { display: block; font-family: Brico; font-weight: 600; font-size: 30px; color: #E3262B; margin-top: 6px; }
+  /* Crédito de producción: discreto */
+  .prod { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; align-items: center; justify-content: center;
+          gap: 16px; font-family: Brico; font-weight: 500; font-size: 26px; color: #3a3a36; }
+  .prod img { height: 40px; }
+</style>
+</head>
+<body>
+<!-- Pantalla final del canal (regla del 2-dic-2026). 10 s con la voz del narrador invitando a suscribirse y a ver otro video, para los elementos de pantalla final de YouTube:
+     video recomendado (zona izquierda) y suscripción (círculo con el logo). Crédito discreto de Horizonte Studio abajo.
+     El motor la pega al final de cada largo (motor/render.py → pantalla_final). -->
+<div id="root" data-composition-id="main" data-start="0" data-duration="10.0" data-width="1920" data-height="1080">
+  <img class="bg" src="assets/portada.png" />
+  <div class="velo"></div>
+  <div class="titulo" id="tit">¿QUIERES MÁS? <b>MIRA ESTO</b></div>
+  <div class="vid" id="vid"><span>▶ VIDEO RECOMENDADO</span></div>
+  <div class="sub" id="sub"><img src="assets/perfil.png" /></div>
+  <div class="sublbl" id="sublbl">SUSCRÍBETE<small>@TeLoExplicoEnShort</small></div>
+  <div class="prod" id="prod">Producido por <img src="assets/lockup-recto-light.svg" /> · enlace en la descripción</div>
+  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="10.0" data-track-index="2" data-volume="0.22"></audio>
+  <!-- «¿Te gustó? Suscríbete para no perderte lo que viene. Y aquí te dejo otro video que te va a encantar.» (narrador-comics) -->
+  <audio id="voz" class="clip" src="assets/voz-cierre.wav" data-start="0.6" data-duration="5.8" data-track-index="3" data-volume="1"></audio>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#tit", { autoAlpha: 0, y: -24 }, { autoAlpha: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.1)
+    .fromTo("#vid", { autoAlpha: 0, x: -60 }, { autoAlpha: 1, x: 0, duration: 0.55, ease: "back.out(1.5)" }, 0.3)
+    .fromTo("#sub", { autoAlpha: 0, scale: 0.85 }, { autoAlpha: 1, scale: 1, duration: 0.55, ease: "back.out(1.6)" }, 0.45)
+    .fromTo("#sublbl", { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.4 }, 0.7)
+    .fromTo("#prod", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.6 }, 1.0)
+    .fromTo(".bg", { scale: 1.0 }, { scale: 1.04, duration: 10.0, ease: "none" }, 0)
+    .to("#root", { autoAlpha: 1, duration: 0.01 }, 9.99);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

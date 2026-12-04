@@ -26,7 +26,11 @@ Esta es la base del canal. Cada video llena `entrega/PUBLICACION.md` a partir de
 2. 👇 La pregunta de debate (la misma del video) y «Te leo en los comentarios».
 3. Capítulos con los tiempos reales del render. Salen de `build/timeline-largo.json`: el inicio de cada sección y su título del guion.
 4. Datos y fuentes: cada dato clave con su fuente y fecha. Si hay fragmentos de películas o juegos, agrega: «Fragmentos usados con fines de comentario y análisis».
-5. Exactamente 3 hashtags.
+5. **Crédito de producción, siempre** (regla del 2-dic-2026), justo antes de los hashtags:
+   `Te Lo Explico en Short · Producido por Horizonte Studio → https://horizonte.studio`
+   El largo cierra con la pantalla final del canal (`base/canal/pantalla-final/`), que dice «enlace en la descripción»: este es ese enlace.
+   En Studio, coloca los elementos de pantalla final sobre sus zonas en los últimos 10 s: **video** (el siguiente de la serie o el más visto) sobre el recuadro negro y **suscribirse** sobre el círculo del logo.
+6. Exactamente 3 hashtags.
 
 ## Tags
 
@@ -39,7 +43,7 @@ La pregunta de debate en otra versión, con una opción polémica («¿será Cra
 ## Short
 
 - **Portada:** `portada-short-NN.png`. Se sube como miniatura; en móvil se elige el fotograma más parecido.
-- **Descripción:** 1-2 líneas, la pregunta y 3 hashtags.
+- **Descripción:** 1-2 líneas, la pregunta, el crédito `Producido por Horizonte Studio → https://horizonte.studio` y 3 hashtags. Al Short **no** se le pega la pantalla final (cortaría el bucle y su viralidad): en pantalla lleva solo un texto chico arriba al centro, que pone `./tl render`.
 - **Video relacionado:** siempre el largo del mismo tema. Si es una serie sin largo, el Short siguiente o anterior de la serie. Es el único puente al largo, porque la voz ya no lo menciona.
 - **Comentario fijado:** la pregunta de debate y el enlace al largo.
 - **Ritmo de publicación:** de 1 a 3 Shorts al día, con al menos 3 h entre uno y otro. Nunca en ráfaga: los 9-10 Shorts que se subieron en una misma hora en noviembre de 2026 compitieron entre ellos por el primer grupo de espectadores.

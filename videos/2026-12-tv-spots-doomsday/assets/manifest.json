@@ -1,0 +1,206 @@
+{
+ "imagenes": [
+  {
+   "id": "a-tobey",
+   "archivo": "img/a-tobey.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-doomsday-trailer-filtrado",
+   "pin": true
+  },
+  {
+   "id": "a-johnny-evans",
+   "archivo": "img/a-johnny-evans.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "a-spider3",
+   "archivo": "img/a-spider3.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "a-wolverine",
+   "archivo": "img/a-wolverine.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "doomsday-logo",
+   "archivo": "img/doomsday-logo.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "a-thor",
+   "archivo": "img/a-thor.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "a-magneto",
+   "archivo": "img/a-magneto.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "a-ciclope",
+   "archivo": "img/a-ciclope.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "a-gambit",
+   "archivo": "img/a-gambit.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "a-cap",
+   "archivo": "img/a-cap.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "doom-detiene-stormbreaker",
+   "archivo": "img/doom-detiene-stormbreaker.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma del primer tráiler (10.6 s) · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "doom-mascara",
+   "archivo": "img/doom-mascara.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma del primer tráiler (12.0 s) · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "steve-odinforce",
+   "archivo": "img/steve-odinforce.jpg",
+   "url": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/dbdf25bb-de88-405d-9d32-1e846f52c7b8/Steve+Rogers+Unleashes+the+Odinforce+in+New+AVENGERS-+DOOMSDAY+TV+Spot.jpg",
+   "pagina": "https://geektyrant.com/news/steve-rogers-unleashes-the-odinforce-in-new-avengers-doomsday-tv-spot",
+   "fuente": "GeekTyrant (fotograma del spot)",
+   "pin": true,
+   "tam": "1920x1080"
+  },
+  {
+   "id": "ref-deadpool-wolverine",
+   "archivo": "img/ref/deadpool.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "still de Deadpool & Wolverine · reusado de explicando/camino-a-doomsday/long-form/avengers-doomsday-trailer-final",
+   "pin": true
+  },
+  {
+   "id": "ref-logo-doomsday",
+   "archivo": "img/ref/logo.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "logo oficial Avengers: Doomsday · reusado de explicando/camino-a-doomsday/long-form",
+   "pin": true
+  },
+  {
+   "id": "bnd-poster",
+   "archivo": "img/bnd-poster.jpg",
+   "url": "https://static.wikia.nocookie.net/marveldatabase/images/6/61/Spider-Man_Brand_New_Day_poster_015.jpg/revision/latest?cb=20260727010425",
+   "pagina": "https://marvel.fandom.com/wiki/Spider-Man:_Brand_New_Day",
+   "fuente": "Marvel Database (póster oficial)",
+   "pin": true,
+   "tam": "2025x3000"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "spot-tgv",
+   "url": "https://www.youtube.com/watch?v=DzgorMtx38c",
+   "nota": "spot oficial 15 s Magneto vs Doom (TGV Cinemas, 26-nov)"
+  },
+  {
+   "id": "spot-steve-vuela",
+   "url": "https://www.youtube.com/watch?v=tWV0YhUjvjg",
+   "nota": "spot Steve en Latveria con Mjolnir, tumba, vuelo (ONE Media, 27-nov)"
+  },
+  {
+   "id": "spot-steve-b",
+   "url": "https://www.youtube.com/watch?v=wwMZiEEWPsE",
+   "nota": "spot Steve Rogers (resubida, 37 s)"
+  },
+  {
+   "id": "spot-centinelas",
+   "url": "https://www.youtube.com/watch?v=0cczh_o09iI",
+   "nota": "spot oficial Thor y Cíclope vs Centinelas (GSC Cinemas)"
+  },
+  {
+   "id": "spot-trono",
+   "url": "https://www.youtube.com/watch?v=D7uu22_LIQU",
+   "nota": "spot Steve y Thor confrontan a Doom en el trono"
+  },
+  {
+   "id": "spot-jp-30",
+   "url": "https://www.youtube.com/watch?v=IRhdfl7p6d0",
+   "nota": "spot oficial Marvel Japón «Story» 30 s (rayos dorados)"
+  },
+  {
+   "id": "spot-jp-legacy",
+   "url": "https://www.youtube.com/watch?v=bHv1iYDBLP8",
+   "nota": "spot oficial Marvel Japón «Legacy» 15 s"
+  },
+  {
+   "id": "trailer-final",
+   "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "nota": "tráiler final oficial (Marvel Entertainment)"
+  },
+  {
+   "id": "spot-fuego",
+   "url": "https://www.youtube.com/watch?v=TcnTgxfCQF0",
+   "nota": "spot «so, what do you do?» (resubida con subtítulos en inglés/turco)"
+  },
+  {
+   "id": "spot-marvel-31",
+   "url": "https://www.youtube.com/watch?v=UfNu7pcR0e8",
+   "nota": "spot oficial Marvel Entertainment 31 s, limpio"
+  },
+  {
+   "id": "dyw-trailer",
+   "url": "https://www.youtube.com/watch?v=73_1biulkYk",
+   "nota": "Deadpool & Wolverine tráiler oficial (Marvel)"
+  },
+  {
+   "id": "lat-ninos",
+   "url": "https://www.youtube.com/watch?v=I1MhkgYhVWA",
+   "nota": "Thor: Love and Thunder (2022), Thor comparte su poder con los niños (111-122 s)"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "spot-dolor",
+   "fuente": "spot-tgv",
+   "inicio": 0.9,
+   "fin": 5.2,
+   "tipo": "voz",
+   "nota": "«He is pain. He is extinction.» (Magneto)"
+  }
+ ]
+}

@@ -35,6 +35,21 @@ Parte de `base/publicacion/PUBLICACION.template.md`, aplica las reglas y el over
 
 Se completa cuando `./tl qa <video>` termina sin errores y `entrega/` tiene cada pieza, cada miniatura y PUBLICACION.md.
 
+## 4. Versión de TikTok de los shorts
+
+**Pregunta siempre** al usuario si quiere la versión de TikTok de los shorts. Nunca la hagas por tu cuenta ni la des por hecha.
+
+Si dice que sí, es el mismo short final con el badge del canal (logo de YouTube y «@teloexplicoenshort · Míralo completo en YouTube») arriba a la izquierda:
+
+```bash
+ffmpeg -y -i entrega/<short>.mp4 -i ../../base/canal/identidad/tiktok-badge.png \
+  -filter_complex "[0:v][1:v]overlay=30:150:format=auto,format=yuv420p" \
+  -c:v libx264 -preset slow -crf 20 -r 30 -c:a copy -movflags +faststart entrega/<short>-tiktok.mp4
+```
+
+- Revisa un fotograma: el badge no debe tapar el sello ni ningún texto.
+- En PUBLICACION.md agrega una sección `## TikTok` con el texto del video (hashtags y «el video completo está en YouTube: @teloexplicoenshort»), el comentario fijado y la fecha. TikTok no deja poner enlaces en el texto, así que el enlace va en la bio.
+
 ## Después de publicar
 
 El usuario pasa las URLs → `./tl publicado <video> <pieza> <url>` por cada pieza. Cuando todas están, el video queda `publicado` y entra a `./tl limpiar --todos-publicados`.

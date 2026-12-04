@@ -1,0 +1,22 @@
+[
+ {
+  "id": "miniatura-A",
+  "pieza": "largo",
+  "html": "miniaturas/a-confirman-todo.html"
+ },
+ {
+  "id": "miniatura-B",
+  "pieza": "largo",
+  "html": "miniaturas/b-tumba.html"
+ },
+ {
+  "id": "miniatura-C",
+  "pieza": "largo",
+  "html": "miniaturas/c-es-personal.html"
+ },
+ {
+  "id": "portada-short-01",
+  "pieza": "short-01",
+  "html": "miniaturas/portada-01.html"
+ }
+]

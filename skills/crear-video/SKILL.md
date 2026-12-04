@@ -53,6 +53,7 @@ Muestra la hoja a 1 fps de cada pieza y las miniaturas juntas. Da las rutas de l
 
 1. `./tl render <video>` en calidad final.
 2. Skill `entrega`: QA sin errores, `./tl entrega <video>` y `entrega/` completa.
+3. Si el video tiene shorts, pregunta si quiere la versión de TikTok (skill `entrega`, sección 4).
 
 Se completa cuando `entrega/` tiene cada pieza, las miniaturas y PUBLICACION.md, y `./tl qa` termina sin errores.
 

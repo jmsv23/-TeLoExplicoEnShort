@@ -1,0 +1,998 @@
+[
+  {
+    "query": "cade skywalker",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 19
+  },
+  {
+    "query": "han solo vs",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 17
+  },
+  {
+    "query": "ryan gosling momentos graciosos",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 17
+  },
+  {
+    "query": "kade zaida",
+    "seed": "kade auberon",
+    "bestPosition": 0,
+    "hits": 16
+  },
+  {
+    "query": "kadi kein",
+    "seed": "kade auberon",
+    "bestPosition": 0,
+    "hits": 16
+  },
+  {
+    "query": "cade skywalker historia",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 15
+  },
+  {
+    "query": "han solo vs vader",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 12
+  },
+  {
+    "query": "nueva película star wars",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 9
+  },
+  {
+    "query": "ryan gosling mejores escenas",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 9
+  },
+  {
+    "query": "star wars cade skywalker",
+    "seed": "cade skywalker",
+    "bestPosition": 2,
+    "hits": 8
+  },
+  {
+    "query": "han solo 2",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 7
+  },
+  {
+    "query": "ryan gosling star wars",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 6
+  },
+  {
+    "query": "nueva película de star wars",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 5
+  },
+  {
+    "query": "kadeho alicia",
+    "seed": "kade auberon",
+    "bestPosition": 1,
+    "hits": 5
+  },
+  {
+    "query": "han solo gameplay",
+    "seed": "han solo vs",
+    "bestPosition": 5,
+    "hits": 5
+  },
+  {
+    "query": "cade skywalker vs darth krayt",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 4
+  },
+  {
+    "query": "han solo 4k",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 4
+  },
+  {
+    "query": "cade skywalker and mara jade",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "cade skywalker vs darth caedus",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "cómo se llama la nueva película de star wars",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "han solo vs greedo español latino",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "nueva película de star wars 2026",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "ryan gosling star wars announcement",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "ryan gosling star wars celebration",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "ryan gosling star wars d23",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "ryan gosling star wars interview",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "ryan gosling star wars movie trailer",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 3
+  },
+  {
+    "query": "cade skywalker vs darth talon",
+    "seed": "cade skywalker",
+    "bestPosition": 1,
+    "hits": 3
+  },
+  {
+    "query": "cade skywalker vs darth vader",
+    "seed": "cade skywalker",
+    "bestPosition": 1,
+    "hits": 3
+  },
+  {
+    "query": "han solo vs darth vader battlefront 2",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 3
+  },
+  {
+    "query": "ryan gosling beso escenario",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 1,
+    "hits": 3
+  },
+  {
+    "query": "ryan gosling star wars movie",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 1,
+    "hits": 3
+  },
+  {
+    "query": "han solo vs darth maul",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 3
+  },
+  {
+    "query": "ryan gosling canta",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 2,
+    "hits": 3
+  },
+  {
+    "query": "cade skywalker and darth talon",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "cade skywalker edit",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "cade skywalker meets darth vader",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "cade skywalker ryan gosling",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "cade skywalker vs",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs boba fett",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs darth vader",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs greedo",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs greedo original",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs indiana jones",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs jango fett",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs jar jar binks",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs kylo ren",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "han solo y chewbacca",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "película de star wars completa en español",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "película de star wars en español",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "trailer de la nueva película de star wars",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 2
+  },
+  {
+    "query": "cade skywalker amv",
+    "seed": "cade skywalker",
+    "bestPosition": 1,
+    "hits": 2
+  },
+  {
+    "query": "han solo battlefront 2 heroes vs villains",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs captain kirk",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs cassian andor",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 2
+  },
+  {
+    "query": "ryan gosling joven",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 1,
+    "hits": 2
+  },
+  {
+    "query": "ryan gosling star wars trailer",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 1,
+    "hits": 2
+  },
+  {
+    "query": "cade skywalker vs luke skywalker",
+    "seed": "cade skywalker",
+    "bestPosition": 2,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs ben solo",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs greedo who shot first",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 2
+  },
+  {
+    "query": "nueva película de star wars 2025",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 2,
+    "hits": 2
+  },
+  {
+    "query": "starkiller vs han solo and chewbacca",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 2
+  },
+  {
+    "query": "cade skywalker vs anakin skywalker",
+    "seed": "cade skywalker",
+    "bestPosition": 3,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs cad bane",
+    "seed": "han solo vs",
+    "bestPosition": 3,
+    "hits": 2
+  },
+  {
+    "query": "ryan gosling star wars starfighter",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 3,
+    "hits": 2
+  },
+  {
+    "query": "han solo vs darth vader battlefront",
+    "seed": "han solo vs",
+    "bestPosition": 4,
+    "hits": 2
+  },
+  {
+    "query": "ryan gosling star wars teaser",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 8,
+    "hits": 2
+  },
+  {
+    "query": "cade skywalker battlefront 2",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "cade skywalker darth talon",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "cade skywalker full story",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "cade skywalker lightsaber",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "han solo se le aparece a kylo ren",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs anakin skywalker",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs mandalorian",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs red hulk",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "han solo y leia",
+    "seed": "han solo vs",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "kade auberon",
+    "seed": "kade auberon",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "kay richards",
+    "seed": "kade auberon",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "la nueva película de star wars",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "mejor forma de ver star wars",
+    "seed": "star wars despues de",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "mejor pelicula de star wars",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "mejores escenas de ryan gosling",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "new star wars ryan gosling",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "película de star wars animada",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "porque luke skywalker desaparece",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "porque sera galy galiano",
+    "seed": "kade auberon",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "que contiene el sildenafil",
+    "seed": "kade auberon",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "que pasa si se te cae un colmillo",
+    "seed": "cade skywalker",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "que pasaria si star wars",
+    "seed": "star wars despues de",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "ryan gosling niño",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "ryan gosling on star wars",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "ryan gosling sierra 6",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "ryan gosling star wars jacket",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "star wars en 2 minutos",
+    "seed": "star wars despues de",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "star wars llegada de las naves",
+    "seed": "star wars despues de",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "star wars secuelas descanonizadas",
+    "seed": "star wars despues de",
+    "bestPosition": 0,
+    "hits": 1
+  },
+  {
+    "query": "cade skywalker explained",
+    "seed": "cade skywalker",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "cade skywalker lore",
+    "seed": "cade skywalker",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "como debieron ser las secuelas de star wars",
+    "seed": "star wars despues de",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "darth talon and cade skywalker kiss",
+    "seed": "cade skywalker",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "esnou vs han solo",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "han solo aparece",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs beckett",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs mentor",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "han solo y leia se besan",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "han. solo",
+    "seed": "han solo vs",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "kade auberon star wars",
+    "seed": "kade auberon",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "película de star wars 2026",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "película de star wars completa",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "pelicula de star wars en español completa",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "porque anakin era el elegido",
+    "seed": "cade skywalker",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "que es anhidrosis",
+    "seed": "kade auberon",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "ryan gosling bailando de niño",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "ryan gosling in star wars",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "star wars dibujo animado",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "star wars en 1 minuto",
+    "seed": "star wars despues de",
+    "bestPosition": 1,
+    "hits": 1
+  },
+  {
+    "query": "cade skywalker ai",
+    "seed": "cade skywalker",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "han solo and jabba",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "han solo heroes vs villains",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs greedo lego",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "han solo y chubaca",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "han solo y leia theme",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "kada padme noc",
+    "seed": "kade auberon",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "kade chan",
+    "seed": "kade auberon",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "kade konrad",
+    "seed": "kade auberon",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "kaden kevo",
+    "seed": "kade auberon",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "kadena edh",
+    "seed": "kade auberon",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "kylo vs han solo",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "new star wars movie ryan gosling",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "película de star wars completa en español latino",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "que pasa si no tenemos luna",
+    "seed": "cade skywalker",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "ryan gosling stare",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "star wars en un minuto",
+    "seed": "star wars despues de",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "star wars han solo resumen",
+    "seed": "han solo vs",
+    "bestPosition": 2,
+    "hits": 1
+  },
+  {
+    "query": "anakin vs han solo",
+    "seed": "han solo vs",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs dryden vos",
+    "seed": "han solo vs",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "han solo y chewbacca se conocen",
+    "seed": "han solo vs",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "han solo y luke",
+    "seed": "han solo vs",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "kaden hablemos",
+    "seed": "kade auberon",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "kady lang",
+    "seed": "kade auberon",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "kermit vs han solo",
+    "seed": "han solo vs",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "película de star wars",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "primera película de star wars completa en español",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "ryan gosling 1992",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 3,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs gang",
+    "seed": "han solo vs",
+    "bestPosition": 4,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs tobias beckett",
+    "seed": "han solo vs",
+    "bestPosition": 4,
+    "hits": 1
+  },
+  {
+    "query": "han solo y chewbacca estamos en casa español",
+    "seed": "han solo vs",
+    "bestPosition": 4,
+    "hits": 1
+  },
+  {
+    "query": "han solo y leia te amo lo se",
+    "seed": "han solo vs",
+    "bestPosition": 4,
+    "hits": 1
+  },
+  {
+    "query": "pelicula de star wars 1 en español completa",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 4,
+    "hits": 1
+  },
+  {
+    "query": "han solo falcon",
+    "seed": "han solo vs",
+    "bestPosition": 5,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs stormtroopers",
+    "seed": "han solo vs",
+    "bestPosition": 5,
+    "hits": 1
+  },
+  {
+    "query": "han solo y leia momentos",
+    "seed": "han solo vs",
+    "bestPosition": 5,
+    "hits": 1
+  },
+  {
+    "query": "ryan gosling mariachi",
+    "seed": "ryan gosling star wars",
+    "bestPosition": 5,
+    "hits": 1
+  },
+  {
+    "query": "star wars han solo vs darth vader",
+    "seed": "han solo vs",
+    "bestPosition": 5,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs general grievous",
+    "seed": "han solo vs",
+    "bestPosition": 6,
+    "hits": 1
+  },
+  {
+    "query": "han solo y leia se reencuentran",
+    "seed": "han solo vs",
+    "bestPosition": 6,
+    "hits": 1
+  },
+  {
+    "query": "pelicula de star wars 3 en español completa",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 6,
+    "hits": 1
+  },
+  {
+    "query": "star wars battlefront han solo vs darth vader",
+    "seed": "han solo vs",
+    "bestPosition": 6,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs greedo scene",
+    "seed": "han solo vs",
+    "bestPosition": 7,
+    "hits": 1
+  },
+  {
+    "query": "han solo vs luke skywalker",
+    "seed": "han solo vs",
+    "bestPosition": 7,
+    "hits": 1
+  },
+  {
+    "query": "battlefront 2 han solo vs vader",
+    "seed": "han solo vs",
+    "bestPosition": 8,
+    "hits": 1
+  },
+  {
+    "query": "han solo y la princesa leia te amo",
+    "seed": "han solo vs",
+    "bestPosition": 8,
+    "hits": 1
+  },
+  {
+    "query": "pelicula de star wars 2 en español completa",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 8,
+    "hits": 1
+  },
+  {
+    "query": "star wars cade skywalker vs",
+    "seed": "cade skywalker",
+    "bestPosition": 8,
+    "hits": 1
+  },
+  {
+    "query": "han solo y la princesa leia",
+    "seed": "han solo vs",
+    "bestPosition": 9,
+    "hits": 1
+  },
+  {
+    "query": "pelicula de star wars 9 en español completa",
+    "seed": "nueva pelicula de star wars",
+    "bestPosition": 9,
+    "hits": 1
+  }
+]

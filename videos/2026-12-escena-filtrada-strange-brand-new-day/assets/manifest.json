@@ -1,0 +1,361 @@
+{
+ "imagenes": [
+  {
+   "id": "strange-mom-oficial",
+   "archivo": "img/strange-mom-oficial.jpg",
+   "url": "https://cdn.marvel.com/content/2x/kta4640_comp_v194.1090.webp",
+   "pagina": "https://www.marvel.com",
+   "fuente": "marvel.com",
+   "pin": false,
+   "tam": "1634x832"
+  },
+  {
+   "id": "strange-mom-closeup",
+   "archivo": "img/strange-mom-closeup.jpg",
+   "url": "https://cdn.mos.cms.futurecdn.net/WaRG8bmXXhXDtVkZDYf6R5.jpg",
+   "pagina": "https://www.cinemablend.com",
+   "fuente": "cinemablend",
+   "pin": false,
+   "tam": "1280x720"
+  },
+  {
+   "id": "wong-mom-closeup",
+   "archivo": "img/wong-mom-closeup.jpg",
+   "url": "https://cdn.mos.cms.futurecdn.net/rrgaZqt6sQyVXkGbszE3N8.png",
+   "pagina": "https://www.cinemablend.com",
+   "fuente": "cinemablend",
+   "pin": false,
+   "tam": "1280x720"
+  },
+  {
+   "id": "capitana-marvel-the-marvels",
+   "archivo": "img/capitana-marvel-the-marvels.jpg",
+   "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/11/captain_marvel_the_marvels_movie.jpg?q=49&fit=contain&w=2200&h=1100&dpr=2",
+   "pagina": "https://www.cbr.com",
+   "fuente": "cbr",
+   "pin": false,
+   "tam": "2200x1100"
+  },
+  {
+   "id": "banner-ruffalo",
+   "archivo": "img/banner-ruffalo.jpg",
+   "url": "https://cdn.marvel.com/content/2x/bruce.webp",
+   "pagina": "https://www.marvel.com",
+   "fuente": "marvel.com",
+   "pin": false,
+   "tam": "2000x1055"
+  },
+  {
+   "id": "hulk-ruffalo",
+   "archivo": "img/hulk-ruffalo.jpg",
+   "url": "https://images.thedirect.com/media/article_full/ruffalohulks.jpg",
+   "pagina": "https://thedirect.com",
+   "fuente": "thedirect",
+   "pin": false,
+   "tam": "1280x720"
+  },
+  {
+   "id": "doom-doomsday-disney",
+   "archivo": "img/doom-doomsday-disney.jpg",
+   "url": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengersdoomsday_dr_doom_6cc246af.jpeg?region=0,0,1300,730",
+   "pagina": "https://movies.disney.com",
+   "fuente": "disney",
+   "pin": false,
+   "tam": "1300x730"
+  },
+  {
+   "id": "bnd-spidey",
+   "archivo": "img/bnd-spidey.jpg",
+   "url": "https://images.bauerhosting.com/empire/2026/07/spider-man-brand-new-day-2-1.jpg?auto=format&w=2560&q=80",
+   "pagina": "https://www.empireonline.com",
+   "fuente": "empire",
+   "pin": false,
+   "tam": "2560x1440"
+  },
+  {
+   "id": "bnd-imdb",
+   "archivo": "img/bnd-imdb.jpg",
+   "url": "https://m.media-amazon.com/images/M/MV5BODE1MjMyYmUtNWU4YS00ZDY3LTkzNWItMzcyNDUwOTkzNDljXkEyXkFqcGc@.jpg",
+   "pagina": "https://www.imdb.com",
+   "fuente": "imdb",
+   "pin": false,
+   "tam": "2398x1349"
+  },
+  {
+   "id": "bnd-poster-collider",
+   "archivo": "img/bnd-poster-collider.jpg",
+   "url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/brandnewday_screenx_exclusive_goldprism_4x5_preview.jpg?q=49&fit=contain&w=1350&h=1688&dpr=2",
+   "pagina": "https://collider.com",
+   "fuente": "collider",
+   "pin": false,
+   "tam": "1350x1688"
+  },
+  {
+   "id": "visionquest-wanda-revive",
+   "archivo": "img/visionquest-wanda-revive.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-p1-wandaverso-antes-de-doomsday (VisionQuest, escena poscréditos)",
+   "pin": true,
+   "tam": "2000x1125"
+  },
+  {
+   "id": "doom-salon-verde",
+   "archivo": "img/doom-salon-verde.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial (Marvel Entertainment) 1:24",
+   "pin": true
+  },
+  {
+   "id": "doom-brujas",
+   "archivo": "img/doom-brujas.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial 1:26",
+   "pin": true
+  },
+  {
+   "id": "doom-centinelas",
+   "archivo": "img/doom-centinelas.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial 2:18",
+   "pin": true
+  },
+  {
+   "id": "doom-mascara-azul",
+   "archivo": "img/doom-mascara-azul.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial 1:39",
+   "pin": true
+  },
+  {
+   "id": "doom-fuego-verde",
+   "archivo": "img/doom-fuego-verde.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial 2:16",
+   "pin": true
+  },
+  {
+   "id": "doom-ojos-verdes",
+   "archivo": "img/doom-ojos-verdes.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=DzgorMtx38c",
+   "fuente": "fotograma de spot oficial Magneto vs Doom 0:08",
+   "pin": true
+  },
+  {
+   "id": "dimension-espejo",
+   "archivo": "img/dimension-espejo.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "escudos-juntos",
+   "archivo": "img/escudos-juntos.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "espejo-magia",
+   "archivo": "img/espejo-magia.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "explosion-verde",
+   "archivo": "img/explosion-verde.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "latveria-portal",
+   "archivo": "img/latveria-portal.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "luz-verde",
+   "archivo": "img/luz-verde.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "sotano-dos",
+   "archivo": "img/sotano-dos.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "strange-agitado",
+   "archivo": "img/strange-agitado.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "strange-lista",
+   "archivo": "img/strange-lista.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "strange-no-contra",
+   "archivo": "img/strange-no-contra.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "strange-rompe-espejo",
+   "archivo": "img/strange-rompe-espejo.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "v-escudos-juntos",
+   "archivo": "img/v-escudos-juntos.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "941x1672"
+  },
+  {
+   "id": "v-espejo-magia",
+   "archivo": "img/v-espejo-magia.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1024x1536"
+  },
+  {
+   "id": "v-explosion-verde",
+   "archivo": "img/v-explosion-verde.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1024x1536"
+  },
+  {
+   "id": "v-strange-lista",
+   "archivo": "img/v-strange-lista.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1024x1536"
+  },
+  {
+   "id": "v-strange-rompe-espejo",
+   "archivo": "img/v-strange-rompe-espejo.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1024x1536"
+  },
+  {
+   "id": "v-wong-escudos",
+   "archivo": "img/v-wong-escudos.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1024x1536"
+  },
+  {
+   "id": "wong-escudos",
+   "archivo": "img/wong-escudos.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "wong-santuario",
+   "archivo": "img/wong-santuario.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "wong-sospecha",
+   "archivo": "img/wong-sospecha.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales)",
+   "pin": true,
+   "tam": "1672x941"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "spot-tgv",
+   "url": "https://www.youtube.com/watch?v=DzgorMtx38c",
+   "nota": "spot oficial 15 s Magneto vs Doom (TGV Cinemas, 26-nov); reusado de 2026-11-magneto-vs-doom"
+  },
+  {
+   "id": "mom-clea",
+   "url": "https://www.youtube.com/watch?v=TvSIxHWctZI",
+   "nota": "Doctor Strange in the Multiverse of Madness (2022), escena post-créditos con Clea (clip IMAX)"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "doomsday-magia-verde",
+   "fuente": "spot-tgv",
+   "inicio": 6.1,
+   "fin": 10.9,
+   "tipo": "voz",
+   "nota": "«I am Doom»: energía verde de Doom (spot oficial)"
+  },
+  {
+   "id": "mom-postcreditos",
+   "fuente": "mom-clea",
+   "inicio": 28.0,
+   "fin": 36.0,
+   "tipo": "voz",
+   "nota": "Multiverse of Madness post-créditos: Strange se pone el traje y sigue a Clea por el portal (tercer ojo)"
+  }
+ ]
+}

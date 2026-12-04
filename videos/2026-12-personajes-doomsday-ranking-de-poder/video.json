@@ -1,0 +1,32 @@
+{
+ "titulo": "Todos los Personajes de Avengers: Doomsday, del Más Débil al Más PODEROSO",
+ "fecha": "2026-12-04",
+ "formato": "largo+short",
+ "estilo": "comic",
+ "voz": null,
+ "serie": "ranking-de-poder",
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo"
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": null
+  }
+ ],
+ "musica": {},
+ "pronunciacion": [],
+ "estado": {
+  "investigacion": null,
+  "brief": null,
+  "guion": null,
+  "assets": null,
+  "voz": null,
+  "montaje": null,
+  "entrega": null,
+  "publicado": null
+ },
+ "youtube": {}
+}

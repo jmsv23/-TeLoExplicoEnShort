@@ -1,0 +1,71 @@
+"""¿QUÉ SIGNIFICA?: el verde es Doom (LECTURA + clip oficial), por qué faltan Hulk y Marvel (LECTURA), para qué los quiere (TEORÍA), Latveria (FILTRACIÓN, 1 fuente)."""
+from esc_largo._k import tag, still, full, clipsc, REC
+
+
+def build(S):
+    s = S.scene(S.t0, bg="papel", enter="pageflip")
+    t = S.w("lo que significa")
+    s.text("qs", "¿QUÉ SIGNIFICA?", "ttl", "rojo", 960, 260, t, size=190, rot=-4, misreg=True, zoom=True)
+    t = S.w("el nombre de Doom")
+    s.text("nn", "NADIE DICE «DOOM»", "kw", "tinta", 960, 560, t - 0.4, size=96, rot=-3)
+    t = S.w("Ni una vez")
+    s.sello("nv", "NI UNA VEZ", 960, 800, t, color="rojo", rot=-8, size=100)
+
+    s = S.scene(S.w("Pero esa magia verde"), bg="doom", enter="ink", color="doom")
+    still(s, "dd", "doom-doomsday-disney", (110, 70, 1700, 940), s.start + 0.02, kb=S.clip(0)["start"], scale=1.12, label="AVENGERS: DOOMSDAY")
+    t = S.w("la misma")
+    s.text("lm", "LA MISMA MAGIA", "ttl", "amarillo", 960, 900, t, size=140, rot=-4, misreg=True)
+
+    s, c = clipsc(S, 0, bg="doom", cap="SPOT OFICIAL DE DOOMSDAY", cap_at=0.3, tag_txt="SPOT OFICIAL")
+    tag(s, "C", c["start"] + 0.3)
+
+    s = S.scene(c["end"], bg="doom", enter="cut", color="doom")
+    still(s, "ds", "doom-ojos-verdes", (110, 70, 1700, 940), s.start + 0.02, kb=S.peek("Segundo"), scale=1.12, label="SPOT OFICIAL")
+    tag(s, "C", s.start + 0.2)
+    t = S.w("muy antigua y oscura")
+    s.globo("ma", "«UNA MAGIA MUY OSCURA Y ANTIGUA» · LOS RUSSO", 140, 120, 1100, 200, t - 0.6, size=50)
+    t = S.w("por lectura nuestra")
+    tag(s, "L", t)
+    t = S.w("detrás de las incursiones")
+    s.text("ed", "¿EL CULPABLE? DOOM", "ttl", "amarillo", 960, 900, t, size=130, rot=-4, misreg=True, zoom=True)
+
+    s = S.scene(S.w("Segundo"), bg="heroe", enter="whip")
+    tag(s, "L", s.start + 0.2)
+    t = s.start + 0.15
+    s.img("h1", "hulk-ruffalo.jpg", 160, 220, 740, 480, t, frm="L", rot=-3, label="HULK")
+    s.img("h2", "capitana-marvel-the-marvels.jpg", 1020, 220, 740, 480, t + 0.2, frm="R", rot=3, label="CAPITANA MARVEL", pos="50% 30%")
+    s.text("sg2", "SEGUNDO", "ttl", "amarillo", 960, 120, s.start + 0.1, size=90, rot=-3)
+    t = S.w("casi no aparecen")
+    s.text("na", "¿FUERA DE LOS TRÁILERS?", "kw", "amarillo", 960, 830, t, size=86, rot=-3)
+    t = S.w("ya los tiene")
+    s.sello("cap1", "CAPTURADO", 530, 460, t, color="rojo", rot=-10, size=80)
+    s.sello("cap2", "CAPTURADA", 1390, 460, t + 0.2, color="rojo", rot=8, size=80)
+    s.sfx("stamp", t, -4)
+    t = S.w("no confirmación")
+    s.sello("nc", "LECTURA, NO CONFIRMACIÓN", 960, 980, t - 0.5, color="tinta", rot=-3, size=54)
+
+    s = S.scene(S.w("Tercero"), bg="multi", enter="halftone", color="multi")
+    full(s, "dco", "doom-brujas", s.start + 0.02, S.peek("Y la pista"), scale=1.12, label="TRÁILER OFICIAL")
+    t = S.w("entramos en teoría")
+    tag(s, "T", t)
+    t = S.w("robarles el poder")
+    s.text("rp", "¿ROBARLES EL PODER?", "kw", "amarillo", 520, 860, t, size=80, rot=-3)
+    t = S.w("como rehenes")
+    s.text("re", "¿REHENES?", "kw", "papel", 1450, 860, t, size=90, rot=3)
+
+    s = S.scene(S.w("Y la pista"), bg="doom", enter="ink", color="doom")
+    still(s, "vq", "visionquest-wanda-revive", (110, 70, 1700, 940), s.start + 0.02, kb=S.peek("Y un detalle"), scale=1.12, label="VISIONQUEST")
+    tag(s, "C", s.start + 0.2)
+    t = S.w("tu poder será mío")
+    s.text("pm", "«TU PODER SERÁ MÍO»", "ttl", "amarillo", 960, 880, t - 0.3, size=130, rot=-4, misreg=True, zoom=True)
+    s.sfx("braam", t, -6)
+    t = S.w("una pieza enorme")
+    s.img("sp", "strange-mom-closeup.jpg", 1300, 140, 480, 320, t - 0.6, frm="R", rot=4, label="¿LA SIGUIENTE PIEZA?")
+
+    s = S.scene(S.w("Y un detalle"), bg="doom", enter="whip", color="doom")
+    full(s, "lp", "latveria-portal", s.start + 0.02, S.t1, scale=1.14, label=REC)
+    tag(s, "F", s.start + 0.2)
+    t = S.w("hacia Latveria")
+    s.text("la", "¿LATVERIA?", "ttl", "amarillo", 960, 880, t, size=170, rot=-5, misreg=True)
+    t = S.w("esa fuente")
+    s.sello("uf", "UNA SOLA FUENTE", 1500, 220, t, color="rojo", rot=-8, size=70)
