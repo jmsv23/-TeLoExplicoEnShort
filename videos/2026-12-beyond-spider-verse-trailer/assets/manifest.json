@@ -1,0 +1,1036 @@
+{
+ "imagenes": [],
+ "fuentes_video": [
+  {
+   "id": "trailer",
+   "url": "https://www.youtube.com/watch?v=mhqmZsCiAEA"
+  },
+  {
+   "id": "trailer-lat",
+   "url": "https://www.youtube.com/watch?v=H50ZVIQJ3TQ"
+  },
+  {
+   "id": "across-final",
+   "url": "https://www.youtube.com/watch?v=DpWY67KAqsg"
+  },
+  {
+   "id": "across-gwen",
+   "url": "https://www.youtube.com/watch?v=3EhI1HgzxPo"
+  },
+  {
+   "id": "across-papa",
+   "url": "https://www.youtube.com/watch?v=X3w__srFO28"
+  },
+  {
+   "id": "into-arana",
+   "url": "https://www.youtube.com/watch?v=cYbbRDISwKM"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "trato",
+   "fuente": "trailer-lat",
+   "inicio": 0.0,
+   "fin": 8.22,
+   "tipo": "voz",
+   "nota": "Miguel: se suponía que eras uno de nosotros… si me ayudas a encontrarlo"
+  },
+  {
+   "id": "trato-corto",
+   "fuente": "trailer-lat",
+   "inicio": 3.45,
+   "fin": 8.25,
+   "tipo": "voz",
+   "nota": "te puedo dar lo que él te quitó, si me ayudas a encontrarlo"
+  },
+  {
+   "id": "promesa",
+   "fuente": "trailer-lat",
+   "inicio": 19.45,
+   "fin": 26.55,
+   "tipo": "voz",
+   "nota": "Jeff: prometí que tú tendrías una historia diferente"
+  },
+  {
+   "id": "morales",
+   "fuente": "trailer-lat",
+   "inicio": 66.35,
+   "fin": 74.2,
+   "tipo": "voz",
+   "nota": "¿Morales?"
+  },
+  {
+   "id": "heroes",
+   "fuente": "trailer-lat",
+   "inicio": 110.45,
+   "fin": 116.95,
+   "tipo": "voz",
+   "nota": "lo que hacen los héroes es morir"
+  },
+  {
+   "id": "gwen",
+   "fuente": "trailer-lat",
+   "inicio": 96.3,
+   "fin": 105.02,
+   "tipo": "voz",
+   "nota": "¿eso es lo que soy? como tú dijiste, esto nunca termina bien"
+  },
+  {
+   "id": "familia",
+   "fuente": "trailer-lat",
+   "inicio": 149.0,
+   "fin": 155.38,
+   "tipo": "voz",
+   "nota": "eres un héroe / es de familia"
+  },
+  {
+   "id": "bebe",
+   "fuente": "trailer",
+   "inicio": 2.2,
+   "fin": 4.46,
+   "tipo": "broll",
+   "nota": "Miles recién nacido con sus papás"
+  },
+  {
+   "id": "abrazo-atardecer",
+   "fuente": "trailer",
+   "inicio": 4.55,
+   "fin": 5.84,
+   "tipo": "broll",
+   "nota": "Miles y Jeff frente con frente, atardecer"
+  },
+  {
+   "id": "nino-rie",
+   "fuente": "trailer",
+   "inicio": 5.93,
+   "fin": 8.17,
+   "tipo": "broll",
+   "nota": "Miles niño riendo, Jeff detrás"
+  },
+  {
+   "id": "familia-escalera",
+   "fuente": "trailer",
+   "inicio": 8.26,
+   "fin": 9.72,
+   "tipo": "broll",
+   "nota": "Jeff, Rio y Miles niño en la escalera"
+  },
+  {
+   "id": "nino-cara",
+   "fuente": "trailer",
+   "inicio": 9.8,
+   "fin": 11.26,
+   "tipo": "broll",
+   "nota": "primer plano de Miles niño"
+  },
+  {
+   "id": "papa-ojos",
+   "fuente": "trailer",
+   "inicio": 11.35,
+   "fin": 14.35,
+   "tipo": "broll",
+   "nota": "ojos y lentes de Jeff, muy cerca"
+  },
+  {
+   "id": "miles-ojos",
+   "fuente": "trailer",
+   "inicio": 14.43,
+   "fin": 19.48,
+   "tipo": "broll",
+   "nota": "cara de Miles con la mano de su papá"
+  },
+  {
+   "id": "abrazo-puente",
+   "fuente": "trailer",
+   "inicio": 19.57,
+   "fin": 21.2,
+   "tipo": "broll",
+   "nota": "Jeff y Miles se separan, atardecer"
+  },
+  {
+   "id": "miguel-portales",
+   "fuente": "trailer",
+   "inicio": 26.28,
+   "fin": 27.19,
+   "tipo": "broll",
+   "nota": "Miguel de espaldas ante portales"
+  },
+  {
+   "id": "tinta-mancha",
+   "fuente": "trailer",
+   "inicio": 27.36,
+   "fin": 27.64,
+   "tipo": "broll",
+   "vel": 0.3,
+   "nota": "TINTA: la Mancha abre hoyos"
+  },
+  {
+   "id": "tinta-edificio",
+   "fuente": "trailer",
+   "inicio": 27.97,
+   "fin": 28.3,
+   "tipo": "broll",
+   "vel": 0.3,
+   "nota": "TINTA: edificio que se cae y gorra de policía"
+  },
+  {
+   "id": "tinta-policia",
+   "fuente": "trailer",
+   "inicio": 28.5,
+   "fin": 29.5,
+   "tipo": "broll",
+   "vel": 0.5,
+   "nota": "TINTA: policía corre hacia el niño de rojo"
+  },
+  {
+   "id": "tinta-jeff",
+   "fuente": "trailer",
+   "inicio": 29.56,
+   "fin": 29.88,
+   "tipo": "broll",
+   "vel": 0.25,
+   "nota": "TINTA: cara de Jeff"
+  },
+  {
+   "id": "miguel-hija",
+   "fuente": "trailer",
+   "inicio": 30.4,
+   "fin": 31.15,
+   "tipo": "broll",
+   "vel": 0.4,
+   "nota": "Miguel con su hija, todo se deshace"
+  },
+  {
+   "id": "miguel-pierde",
+   "fuente": "trailer",
+   "inicio": 31.3,
+   "fin": 32.25,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "la hija se deshace en sus brazos"
+  },
+  {
+   "id": "miguel-vacio",
+   "fuente": "trailer",
+   "inicio": 32.33,
+   "fin": 35.1,
+   "tipo": "broll",
+   "nota": "Miguel solo, con las manos vacías"
+  },
+  {
+   "id": "mural-vuelo",
+   "fuente": "trailer",
+   "inicio": 36.04,
+   "fin": 36.95,
+   "tipo": "broll",
+   "vel": 0.4,
+   "nota": "Merodeador vuela frente al mural de Jeff"
+  },
+  {
+   "id": "miles-azotea",
+   "fuente": "trailer",
+   "inicio": 37.75,
+   "fin": 38.6,
+   "tipo": "broll",
+   "nota": "Miles asustado en la azotea",
+   "vel": 0.6
+  },
+  {
+   "id": "gwen-cabeza",
+   "fuente": "trailer",
+   "inicio": 39.55,
+   "fin": 41.0,
+   "tipo": "broll",
+   "nota": "Gwen de cabeza en el cuarto de Miles"
+  },
+  {
+   "id": "glitch",
+   "fuente": "trailer",
+   "inicio": 45.7,
+   "fin": 46.4,
+   "tipo": "broll",
+   "vel": 0.35,
+   "nota": "Miles atado visto desde arriba, con glitch"
+  },
+  {
+   "id": "termico",
+   "fuente": "trailer",
+   "inicio": 49.68,
+   "fin": 50.46,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "Miles en visión térmica"
+  },
+  {
+   "id": "ojo",
+   "fuente": "trailer",
+   "inicio": 50.55,
+   "fin": 51.88,
+   "tipo": "broll",
+   "nota": "ojo del Merodeador con el reflejo de Miles"
+  },
+  {
+   "id": "otro-cara",
+   "fuente": "trailer",
+   "inicio": 51.97,
+   "fin": 52.97,
+   "tipo": "broll",
+   "nota": "cara del otro Miles"
+  },
+  {
+   "id": "miles-atado",
+   "fuente": "trailer",
+   "inicio": 53.05,
+   "fin": 53.97,
+   "tipo": "broll",
+   "nota": "cara de Miles atado"
+  },
+  {
+   "id": "otro-habla",
+   "fuente": "trailer",
+   "inicio": 56.35,
+   "fin": 59.35,
+   "tipo": "broll",
+   "nota": "el otro Miles habla, cuello morado"
+  },
+  {
+   "id": "miles-habla",
+   "fuente": "trailer",
+   "inicio": 63.44,
+   "fin": 64.27,
+   "tipo": "broll",
+   "nota": "Miles contesta, atado",
+   "vel": 0.6
+  },
+  {
+   "id": "aaron-rojo",
+   "fuente": "trailer",
+   "inicio": 66.5,
+   "fin": 67.15,
+   "tipo": "broll",
+   "nota": "Aaron en luz roja",
+   "vel": 0.6
+  },
+  {
+   "id": "cadena",
+   "fuente": "trailer",
+   "inicio": 70.99,
+   "fin": 71.6,
+   "tipo": "broll",
+   "nota": "dedo eléctrico toca la cadena"
+  },
+  {
+   "id": "miles-confiado",
+   "fuente": "trailer",
+   "inicio": 72.0,
+   "fin": 73.9,
+   "tipo": "broll",
+   "nota": "Miles atado, confiado, luz roja"
+  },
+  {
+   "id": "descarga",
+   "fuente": "trailer",
+   "inicio": 75.2,
+   "fin": 76.1,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "Miles descarga rayos, el otro y Aaron a los lados"
+  },
+  {
+   "id": "descarga-2",
+   "fuente": "trailer",
+   "inicio": 76.2,
+   "fin": 76.71,
+   "tipo": "broll",
+   "vel": 0.4,
+   "nota": "Miles brillando en rayos"
+  },
+  {
+   "id": "punk-espalda",
+   "fuente": "trailer",
+   "inicio": 82.33,
+   "fin": 83.8,
+   "tipo": "broll",
+   "nota": "espalda con chamarra amarilla"
+  },
+  {
+   "id": "miles-gwen",
+   "fuente": "trailer",
+   "inicio": 83.88,
+   "fin": 85.54,
+   "tipo": "broll",
+   "nota": "Miles y Gwen lado a lado"
+  },
+  {
+   "id": "gwen-perfil",
+   "fuente": "trailer",
+   "inicio": 86.9,
+   "fin": 87.55,
+   "tipo": "broll",
+   "vel": 0.5,
+   "nota": "Gwen de perfil"
+  },
+  {
+   "id": "gwen-mano",
+   "fuente": "trailer",
+   "inicio": 87.63,
+   "fin": 88.76,
+   "tipo": "broll",
+   "nota": "la mano de Gwen"
+  },
+  {
+   "id": "miles-serio",
+   "fuente": "trailer",
+   "inicio": 88.84,
+   "fin": 89.88,
+   "tipo": "broll",
+   "nota": "Miles serio, chamarra amarilla"
+  },
+  {
+   "id": "vacio-salto",
+   "fuente": "trailer",
+   "inicio": 89.97,
+   "fin": 90.88,
+   "tipo": "broll",
+   "vel": 0.5,
+   "nota": "Gwen se lanza al vacío negro"
+  },
+  {
+   "id": "vacio-emblema",
+   "fuente": "trailer",
+   "inicio": 91.09,
+   "fin": 91.88,
+   "tipo": "broll",
+   "vel": 0.4,
+   "nota": "Gwen jala el emblema rojo"
+  },
+  {
+   "id": "vacio-derrite",
+   "fuente": "trailer",
+   "inicio": 91.97,
+   "fin": 92.92,
+   "tipo": "broll",
+   "vel": 0.4,
+   "nota": "Gwen y Miles se derriten"
+  },
+  {
+   "id": "vacio-hilo",
+   "fuente": "trailer",
+   "inicio": 93.01,
+   "fin": 94.09,
+   "tipo": "broll",
+   "vel": 0.5,
+   "nota": "la telaraña queda suelta"
+  },
+  {
+   "id": "gwen-mira",
+   "fuente": "trailer",
+   "inicio": 94.18,
+   "fin": 95.05,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "Gwen triste mira a cámara"
+  },
+  {
+   "id": "jeff-puente",
+   "fuente": "trailer",
+   "inicio": 97.01,
+   "fin": 97.93,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "Jeff capitán en el puente"
+  },
+  {
+   "id": "mancha",
+   "fuente": "trailer",
+   "inicio": 98.3,
+   "fin": 99.26,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "la Mancha"
+  },
+  {
+   "id": "aaron-tumba",
+   "fuente": "trailer",
+   "inicio": 104.7,
+   "fin": 105.5,
+   "tipo": "broll",
+   "vel": 0.5,
+   "nota": "Aaron ante la tumba"
+  },
+  {
+   "id": "tumba",
+   "fuente": "trailer",
+   "inicio": 105.61,
+   "fin": 106.31,
+   "tipo": "broll",
+   "vel": 0.35,
+   "nota": "lápida de Jefferson Morales"
+  },
+  {
+   "id": "otro-carro",
+   "fuente": "trailer",
+   "inicio": 106.44,
+   "fin": 107.73,
+   "tipo": "broll",
+   "nota": "Merodeador en el carro"
+  },
+  {
+   "id": "otro-abrazo",
+   "fuente": "trailer",
+   "inicio": 107.82,
+   "fin": 108.77,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "abrazo familiar"
+  },
+  {
+   "id": "foto-familia",
+   "fuente": "trailer",
+   "inicio": 108.86,
+   "fin": 109.77,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "foto de la familia Morales"
+  },
+  {
+   "id": "jeff-capitan",
+   "fuente": "trailer",
+   "inicio": 109.86,
+   "fin": 110.98,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "Jeff con uniforme de gala"
+  },
+  {
+   "id": "ceremonia",
+   "fuente": "trailer",
+   "inicio": 111.82,
+   "fin": 112.44,
+   "tipo": "broll",
+   "vel": 0.5,
+   "nota": "ceremonia de policía"
+  },
+  {
+   "id": "equipo-peter",
+   "fuente": "trailer",
+   "inicio": 112.53,
+   "fin": 113.1,
+   "tipo": "broll",
+   "vel": 0.5,
+   "nota": "Peter B. Parker, Noir detrás"
+  },
+  {
+   "id": "equipo-gwen",
+   "fuente": "trailer",
+   "inicio": 113.32,
+   "fin": 113.6,
+   "tipo": "broll",
+   "vel": 0.2,
+   "nota": "robot de Peni y Gwen"
+  },
+  {
+   "id": "equipo-ham",
+   "fuente": "trailer",
+   "inicio": 113.78,
+   "fin": 114.02,
+   "tipo": "broll",
+   "vel": 0.2,
+   "nota": "Spider-Ham"
+  },
+  {
+   "id": "equipo-miles",
+   "fuente": "trailer",
+   "inicio": 114.62,
+   "fin": 115.75,
+   "tipo": "broll",
+   "vel": 0.5,
+   "nota": "Miles al frente del equipo"
+  },
+  {
+   "id": "otro-mama",
+   "fuente": "trailer",
+   "inicio": 121.29,
+   "fin": 121.9,
+   "tipo": "broll",
+   "vel": 0.5,
+   "nota": "el otro Miles y su mamá, frente a frente"
+  },
+  {
+   "id": "rio-cara",
+   "fuente": "trailer",
+   "inicio": 123.25,
+   "fin": 124.2,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "mamá (Rio) en primer plano"
+  },
+  {
+   "id": "azotea-ciudad",
+   "fuente": "trailer",
+   "inicio": 125.3,
+   "fin": 126.75,
+   "tipo": "broll",
+   "nota": "Merodeador ante la ciudad"
+  },
+  {
+   "id": "azotea-trato",
+   "fuente": "trailer",
+   "inicio": 126.84,
+   "fin": 127.46,
+   "tipo": "broll",
+   "vel": 0.35,
+   "nota": "Miguel y el otro Miles en la azotea"
+  },
+  {
+   "id": "merodeador-corre",
+   "fuente": "trailer",
+   "inicio": 127.93,
+   "fin": 129.0,
+   "tipo": "broll",
+   "nota": "Merodeador corre por el aire"
+  },
+  {
+   "id": "columpio",
+   "fuente": "trailer",
+   "inicio": 129.13,
+   "fin": 130.25,
+   "tipo": "broll",
+   "nota": "Spider-Man se columpia"
+  },
+  {
+   "id": "fisk",
+   "fuente": "trailer",
+   "inicio": 130.34,
+   "fin": 132.17,
+   "tipo": "broll",
+   "nota": "anuncio de FISK"
+  },
+  {
+   "id": "otro-nuca",
+   "fuente": "trailer",
+   "inicio": 132.26,
+   "fin": 133.05,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "el otro Miles de espaldas"
+  },
+  {
+   "id": "miguel-cara",
+   "fuente": "trailer",
+   "inicio": 133.13,
+   "fin": 134.3,
+   "tipo": "broll",
+   "nota": "primer plano de Miguel",
+   "vel": 0.6
+  },
+  {
+   "id": "arana-a",
+   "fuente": "trailer",
+   "inicio": 134.38,
+   "fin": 134.56,
+   "tipo": "broll",
+   "vel": 0.15,
+   "nota": "secuencia araña A"
+  },
+  {
+   "id": "arana-b",
+   "fuente": "trailer",
+   "inicio": 134.63,
+   "fin": 134.98,
+   "tipo": "broll",
+   "vel": 0.2,
+   "nota": "secuencia araña B"
+  },
+  {
+   "id": "arana-c",
+   "fuente": "trailer",
+   "inicio": 135.07,
+   "fin": 135.28,
+   "tipo": "broll",
+   "vel": 0.15,
+   "nota": "secuencia araña C"
+  },
+  {
+   "id": "arana-d",
+   "fuente": "trailer",
+   "inicio": 135.36,
+   "fin": 135.525,
+   "tipo": "broll",
+   "vel": 0.15,
+   "nota": "secuencia araña D"
+  },
+  {
+   "id": "otro-piensa",
+   "fuente": "trailer",
+   "inicio": 136.0,
+   "fin": 137.8,
+   "tipo": "broll",
+   "nota": "el otro Miles piensa el trato"
+  },
+  {
+   "id": "dos-miles",
+   "fuente": "trailer",
+   "inicio": 139.95,
+   "fin": 140.85,
+   "tipo": "broll",
+   "nota": "los dos Miles frente a frente, mural al fondo",
+   "vel": 0.5
+  },
+  {
+   "id": "otro-parado",
+   "fuente": "trailer",
+   "inicio": 142.23,
+   "fin": 143.43,
+   "tipo": "broll",
+   "nota": "el otro Miles de pie"
+  },
+  {
+   "id": "miles-perfil",
+   "fuente": "trailer",
+   "inicio": 143.52,
+   "fin": 145.6,
+   "tipo": "broll",
+   "nota": "Miles de perfil"
+  },
+  {
+   "id": "moto",
+   "fuente": "trailer",
+   "inicio": 146.49,
+   "fin": 147.52,
+   "tipo": "broll",
+   "nota": "moto contra telaraña"
+  },
+  {
+   "id": "pelea",
+   "fuente": "trailer",
+   "inicio": 147.65,
+   "fin": 148.65,
+   "tipo": "broll",
+   "nota": "Merodeador salta"
+  },
+  {
+   "id": "ataque",
+   "fuente": "trailer",
+   "inicio": 148.95,
+   "fin": 149.68,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "Merodeador ataca a Miles"
+  },
+  {
+   "id": "cocina",
+   "fuente": "trailer",
+   "inicio": 154.7,
+   "fin": 157.45,
+   "tipo": "broll",
+   "nota": "los dos Miles disimulan ante la mamá"
+  },
+  {
+   "id": "txt-fecha",
+   "fuente": "trailer",
+   "inicio": 158.6,
+   "fin": 159.7,
+   "tipo": "broll",
+   "nota": "JUNE 18 2027"
+  },
+  {
+   "id": "txt-fin",
+   "fuente": "trailer",
+   "inicio": 161.2,
+   "fin": 161.95,
+   "tipo": "broll",
+   "nota": "THE EPIC TRILOGY COMES TO AN END",
+   "vel": 0.5
+  },
+  {
+   "id": "txt-imax",
+   "fuente": "trailer",
+   "inicio": 162.5,
+   "fin": 164.1,
+   "tipo": "broll",
+   "nota": "FILMED FOR IMAX"
+  },
+  {
+   "id": "merodeador-mascara",
+   "fuente": "trailer-lat",
+   "inicio": 0.05,
+   "fin": 1.3,
+   "tipo": "broll",
+   "vel": 0.6,
+   "nota": "máscara del Merodeador de frente"
+  },
+  {
+   "id": "ax-arana",
+   "fuente": "across-final",
+   "inicio": 158.3,
+   "fin": 159.8,
+   "tipo": "broll",
+   "crop": [
+    250,
+    170,
+    1360,
+    765
+   ],
+   "nota": "araña en primer plano (Across)"
+  },
+  {
+   "id": "ax-maquina",
+   "fuente": "across-final",
+   "inicio": 170.2,
+   "fin": 170.8,
+   "tipo": "broll",
+   "crop": [
+    495,
+    200,
+    910,
+    512
+   ],
+   "nota": "máquina: Earth-42",
+   "vel": 0.6
+  },
+  {
+   "id": "ax-tierra42",
+   "fuente": "across-final",
+   "inicio": 201.4,
+   "fin": 203,
+   "tipo": "broll",
+   "crop": [
+    250,
+    170,
+    1360,
+    765
+   ],
+   "nota": "letrero EARTH 42"
+  },
+  {
+   "id": "ax-aaron",
+   "fuente": "across-final",
+   "inicio": 185.2,
+   "fin": 187.5,
+   "tipo": "broll",
+   "crop": [
+    250,
+    170,
+    1360,
+    765
+   ],
+   "nota": "Aaron vivo en la Tierra-42"
+  },
+  {
+   "id": "ax-mural",
+   "fuente": "across-final",
+   "inicio": 296.5,
+   "fin": 298.5,
+   "tipo": "broll",
+   "crop": [
+    250,
+    170,
+    1360,
+    765
+   ],
+   "nota": "mural REST IN POWER (Across)"
+  },
+  {
+   "id": "ax-atado",
+   "fuente": "across-final",
+   "inicio": 479,
+   "fin": 481.5,
+   "tipo": "broll",
+   "crop": [
+    250,
+    170,
+    1360,
+    765
+   ],
+   "nota": "Miles atado"
+  },
+  {
+   "id": "ax-otro",
+   "fuente": "across-final",
+   "inicio": 504.5,
+   "fin": 507,
+   "tipo": "broll",
+   "crop": [
+    250,
+    170,
+    1360,
+    765
+   ],
+   "nota": "el otro Miles se revela"
+  },
+  {
+   "id": "ax-frente",
+   "fuente": "across-final",
+   "inicio": 533,
+   "fin": 535.5,
+   "tipo": "broll",
+   "crop": [
+    250,
+    170,
+    1360,
+    765
+   ],
+   "nota": "los dos Miles cara a cara"
+  },
+  {
+   "id": "ag-juntos",
+   "fuente": "across-gwen",
+   "inicio": 151,
+   "fin": 154,
+   "tipo": "broll",
+   "crop": [
+    300,
+    139,
+    1420,
+    799
+   ],
+   "nota": "Miles y Gwen sentados de cabeza, de espaldas"
+  },
+  {
+   "id": "ag-gwen",
+   "fuente": "across-gwen",
+   "inicio": 115,
+   "fin": 117.5,
+   "tipo": "broll",
+   "crop": [
+    300,
+    139,
+    1420,
+    799
+   ],
+   "nota": "Gwen mira, atardecer"
+  },
+  {
+   "id": "ag-cerca",
+   "fuente": "across-gwen",
+   "inicio": 139,
+   "fin": 142,
+   "tipo": "broll",
+   "crop": [
+    300,
+    139,
+    1420,
+    799
+   ],
+   "nota": "Gwen y Miles muy cerca"
+  },
+  {
+   "id": "ap-papa",
+   "fuente": "across-papa",
+   "inicio": 195,
+   "fin": 197.5,
+   "tipo": "broll",
+   "crop": [
+    300,
+    139,
+    1420,
+    799
+   ],
+   "nota": "el papá de Gwen"
+  },
+  {
+   "id": "ap-abrazo",
+   "fuente": "across-papa",
+   "inicio": 211,
+   "fin": 214,
+   "tipo": "broll",
+   "crop": [
+    300,
+    139,
+    1420,
+    799
+   ],
+   "nota": "Gwen abraza a su papá"
+  },
+  {
+   "id": "in-arana",
+   "fuente": "into-arana",
+   "inicio": 85.4,
+   "fin": 87,
+   "tipo": "broll",
+   "nota": "araña radiactiva brillando (Into)"
+  },
+  {
+   "id": "in-picadura",
+   "fuente": "into-arana",
+   "inicio": 147,
+   "fin": 148.8,
+   "tipo": "broll",
+   "nota": "la picadura"
+  },
+  {
+   "id": "in-miles",
+   "fuente": "into-arana",
+   "inicio": 141.2,
+   "fin": 142.2,
+   "tipo": "broll",
+   "nota": "Miles antes de la picadura",
+   "vel": 0.6
+  },
+  {
+   "id": "mural-zoom",
+   "fuente": "trailer",
+   "tipo": "broll",
+   "inicio": 36.1,
+   "fin": 36.95,
+   "crop": [
+    400,
+    0,
+    1000,
+    562
+   ],
+   "vel": 0.35,
+   "nota": "Merodeador cruza el mural de Jeff, ampliado"
+  },
+  {
+   "id": "mural-2",
+   "fuente": "trailer",
+   "tipo": "broll",
+   "inicio": 140.3,
+   "fin": 140.85,
+   "crop": [
+    700,
+    280,
+    700,
+    394
+   ],
+   "vel": 0.3,
+   "nota": "mural de Jeff ampliado, atardecer rojo"
+  },
+  {
+   "id": "otro-habla-2",
+   "fuente": "trailer",
+   "tipo": "broll",
+   "inicio": 61.44,
+   "fin": 63.35,
+   "nota": "el otro Miles habla (2)"
+  },
+  {
+   "id": "miles-tunel",
+   "fuente": "trailer",
+   "tipo": "broll",
+   "inicio": 118.7,
+   "fin": 119.58,
+   "vel": 0.6,
+   "nota": "Miles solo en un túnel, cubierto de electricidad"
+  },
+  {
+   "id": "titulo",
+   "fuente": "trailer-lat",
+   "tipo": "broll",
+   "inicio": 8.7,
+   "fin": 9.9,
+   "nota": "título oficial en español"
+  },
+  {
+   "id": "merodeador-frente",
+   "fuente": "trailer-lat",
+   "tipo": "broll",
+   "inicio": 0.62,
+   "fin": 1.3,
+   "vel": 0.4,
+   "nota": "el Merodeador de frente desde el primer cuadro"
+  }
+ ]
+}

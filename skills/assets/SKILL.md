@@ -20,6 +20,13 @@ Sale del guion y del brief: por sección, qué imagen o clip necesita cada momen
    - El id va en minúsculas con guiones y dice qué se ve (`pattinson-batman-capucha`).
    - `--pin` si la URL puede desaparecer (CDN con token, redes sociales).
 
+### Recortes sin fondo (personajes)
+
+- **Fuente:** el personaje completo, con manos, capa y arma dentro de cuadro. Puede ser un póster de personaje o un fotograma de cuerpo entero. No uses un póster de grupo donde otro personaje lo tape.
+- **En el manifiesto:** `{"id": "<x>-recorte", "archivo": "img/<x>-recorte.png", "origen": "<id de la fuente>", "recorte": "hd", "caja": [x0,y0,x1,y1], "punto": [x,y]}`, en fracciones. El `punto` va en la cara. Si la niebla o los brillos confunden a SAM, usa `"sam": false`.
+- **Genera** con `./tl assets recortar <video> [ids]`. Usa el motor HD (BiRefNet + SAM) en el ejecutor remoto, con respaldo local; los detalles están en el README de la skill `remove-background`.
+- **Un aviso de borde** («toca el borde de la foto») significa que el personaje sale cortado: cambia la fuente. Mira cada PNG sobre gris antes de usarlo.
+
 ## 3. Clips
 
 1. Busca fuentes con `bx` (videos) y `videos-search`: tráilers oficiales, escenas, gameplay, entrevistas. Agrégalas a `fuentes_video` del manifiesto (`{"id", "url"}`) y bájalas con `./tl assets fetch <video>`.

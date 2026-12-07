@@ -1,0 +1,854 @@
+{
+ "fecha": "2026-12-07",
+ "ventana": "7d",
+ "resumen": "Hoy salió en línea el primer tráiler de Spider-Man: Beyond the Spider-Verse, y es el «Starfighter» de esta semana: franquicia top fuera de Doomsday, tráiler esperado durante tres años, debate (Miles contra Miles, ¿muere Gwen?) y en español solo hay un video de la semana contra 10 de 100k+ en inglés. Los datos del canal respaldan la fórmula: el largo de Starfighter va en 5.4k vistas con 67 vistas/h, la mejor velocidad de un largo del canal, mientras el largo de la escena post créditos de Brand New Day (tema saturado en español) se quedó en 416. Detrás vienen el «Dunesday» del 18 de diciembre (Villeneuve admite que pensó mover Dune 3; Doomsday sale sin IMAX y con récord de tracking), un Short barato de seguimiento de Starfighter (Gosling improvisó el gesto viral) y la filtración del nuevo Batman: Arkham de Rocksteady para 2028, con autocompletado fuerte y casi sin videos esta semana. The Game Awards (10-dic) ya se está saturando en español: mejor cubrir el anuncio que la previa.",
+ "historias": [
+  {
+   "id": "spiderverse-trailer",
+   "titular": "Sale el primer tráiler de Spider-Man: Beyond the Spider-Verse: Miles contra el Prowler (otro Miles) y estreno el 18 de junio de 2027",
+   "categoria": "cine",
+   "franquicia": "Spider-Man / Spider-Verse",
+   "fecha_original": "2026-12-07",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 97,
+   "confianza_razon": "Tráiler y fecha publicados por Marvel.com y Sony; lo cubren Rolling Stone, Polygon, IndieWire y Ars Technica.",
+   "urgencia": "inmediata",
+   "urgencia_razon": "Salió en línea hoy a las 3 a. m. y en español casi nadie lo ha explicado; las primeras 24-48 h de un tráiler son las que reparten las vistas.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 9,
+    "momentum": 10,
+    "oportunidad_tiempo": 10,
+    "curiosidad": 8,
+    "retencion": 8,
+    "originalidad": 7,
+    "credibilidad": 10,
+    "mercado": 9
+   },
+   "senales": [
+    "medido: «spider-verse 3 trailer» esta semana: 20 videos, solo 1 en español, 10 con 100k+ (top 9.9M y 6.5M, en inglés)",
+    "medido: autocompletado sugiere «spider verse 3», «spider man verse 3», «beyond the spider-verse pelicula completa»",
+    "medido: en el barrido, 7 medios en español y 15 menciones de «spider man» como tema caliente",
+    "medido: canal: el largo del tráiler de Starfighter (misma fórmula) va en 5,436 vistas a 67 vistas/h, la mejor velocidad de un largo del canal",
+    "cualitativo: GamesRadar reporta preocupación de los fans por Gwen tras un plano del tráiler"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Sony publicó en línea el primer tráiler completo de Beyond the Spider-Verse, que desde el 4 de diciembre solo se veía en cines con el reestreno extendido de Brand New Day. Confirma estreno el 18 de junio de 2027 y que es la primera película animada filmada para IMAX.",
+    "que_es_nuevo": "Primer vistazo real tras tres años de retrasos (iba a salir en marzo de 2024). Miles está atrapado en la Tierra-42 frente al Prowler, una versión de sí mismo que nunca fue Spider-Man, mientras Miguel O'Hara lo caza e intenta salvar a su padre.",
+    "por_que_importa": "Cierra la trilogía animada mejor valorada de Spider-Man y llega en un mes en el que todo el público de Marvel está mirando a Doomsday.",
+    "contexto": "Across the Spider-Verse (2023) terminó con Miles en la Tierra-42 y con el «evento canónico» de la muerte del capitán Davis. Lord y Miller dicen que es la más emocional de las tres, centrada en la familia de Miles.",
+    "confirmado": [
+     "Fecha: 18 de junio de 2027",
+     "Miles enfrenta al Prowler (Jharrel Jerome)",
+     "Primera película animada filmada para IMAX"
+    ],
+    "incierto": [
+     "El destino de Gwen (solo lectura de un plano)",
+     "Si Miles y el Prowler terminan aliados"
+    ],
+    "reaccion": "Elogios a la animación («cada cuadro parece tinta de novela gráfica») y alarma por un plano de Gwen.",
+    "interes_creciente": "El autocompletado ya sugiere «spider verse 3» y búsquedas de la película completa."
+   },
+   "contenido": {
+    "titulos": [
+     "Spider-Verse 3: el tráiler esconde a OTRO Miles Morales (y nadie lo explica)",
+     "Beyond the Spider-Verse: ¿por qué Miles pelea contra sí mismo?",
+     "El tráiler de Spider-Verse 3 tiene un plano que preocupa a todos: Gwen"
+    ],
+    "angulo": "Detalles que no viste + el evento canónico: el Prowler es el Miles que pudo ser, y la regla de la Sociedad Araña dice que Miles no debía existir. Conexión con el cómic: Miles G. Morales, el Prowler de la Tierra-616 en Spider-Men II.",
+    "hook": "En el tráiler de Spider-Verse 3, el villano más peligroso para Miles Morales… es Miles Morales.",
+    "formato": "ambos",
+    "duracion": "Short 35 s + largo 8-10 min",
+    "puntos": [
+     "Dónde quedó Miles en Across y qué es la Tierra-42",
+     "El Prowler: el Miles que nunca fue picado, y su origen en el cómic",
+     "Evento canónico: ¿el padre de Miles tiene que morir?",
+     "El plano de Gwen y por qué preocupa (LECTURA)",
+     "Tres años de retraso: por qué tardó tanto"
+    ],
+    "miniatura": "Fotograma oficial de Miles frente al Prowler, partido a la mitad, con «OTRO MILES» en 2 palabras e insignia circular de Gwen.",
+    "seguimiento": [
+     "Short: ¿Gwen muere en Spider-Verse 3?",
+     "Short: el padre de Miles y el evento canónico",
+     "Versus Miles vs Prowler: ¿quién gana?"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Marvel",
+     "autor": "Marvel.com",
+     "fecha": "2026-12-07",
+     "url": "https://www.marvel.com/articles/movies/spider-man-beyond-the-spider-verse-teaser-trailer-poster",
+     "tipo": "primaria",
+     "respalda": "tráiler oficial, estreno 18-jun-2027, primera animada filmada para IMAX"
+    },
+    {
+     "fuente": "Rolling Stone",
+     "autor": "",
+     "fecha": "2026-12-07",
+     "url": "https://rollingstone.com/tv-movies/tv-movie-news/spider-man-beyond-the-spider-verse-marvel-trailer-1235670741",
+     "tipo": "secundaria",
+     "respalda": "Miles busca salvar a su padre; tres años de retraso"
+    },
+    {
+     "fuente": "Polygon",
+     "autor": "",
+     "fecha": "2026-12-07",
+     "url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-trailer-release-date/",
+     "tipo": "secundaria",
+     "respalda": "iba a salir en marzo de 2024; Miles contra su gemelo malvado"
+    },
+    {
+     "fuente": "GamesRadar+",
+     "autor": "",
+     "fecha": "2026-12-07",
+     "url": "https://gamesradar.com/entertainment/marvel-movies/spider-verse-fans-are-very-worried-about-spider-gwen-after-one-shot-in-the-beyond-the-spider-verse-trailer",
+     "tipo": "secundaria",
+     "respalda": "preocupación de los fans por Gwen"
+    }
+   ],
+   "puntaje": 89,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "dunesday-doomsday-vs-dune",
+   "titular": "«Dunesday»: Villeneuve admite que pensó mover Dune 3 para no chocar con Avengers: Doomsday, que llega sin IMAX y con el mejor tracking de la historia",
+   "categoria": "cine",
+   "franquicia": "Avengers / Dune",
+   "fecha_original": "2026-12-05",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 85,
+   "confianza_razon": "Las declaraciones de Villeneuve (TIME, vía Variety) y el bloqueo de IMAX están confirmados; las cifras de 270-280 M son tracking de NRG reportado por Deadline, y las de 400 M son de un tracker independiente.",
+   "urgencia": "proxima",
+   "urgencia_razon": "Se juega el 18 de diciembre; el video rinde entre ahora y el fin de semana del estreno.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 7,
+    "momentum": 7,
+    "oportunidad_tiempo": 8,
+    "curiosidad": 8,
+    "retencion": 8,
+    "originalidad": 7,
+    "credibilidad": 8,
+    "mercado": 8
+   },
+   "senales": [
+    "medido: «doomsday vs dune taquilla» esta semana: 4 videos en español, ninguno con 100k+",
+    "medido: autocompletado de «doomsday vs dune» no completa con Dune; dominan «doomsday vs superman latino» y «doomsday versus»",
+    "cualitativo: el término «Dunesday» aparece en Variety, Digital Spy y medios de taquilla como el nuevo «Barbenheimer»",
+    "cualitativo: Jason Momoa pidió ver Dune («esto es un Picasso»), echando leña al debate"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Villeneuve dijo que se sintió «profundamente decepcionado» cuando Doomsday cayó en su misma fecha y que consideró moverse, pero el acuerdo con IMAX lo impidió. Dune 3 tiene todas las pantallas IMAX de EE. UU. por tres semanas, así que Doomsday estrena en «Infinity Vision» de Disney.",
+    "que_es_nuevo": "La confesión de Villeneuve y la cifra de tracking de NRG para Doomsday (270 M, luego 280 M), la más alta que esa firma ha registrado.",
+    "por_que_importa": "Es el choque de taquilla del año y tiene conflicto humano: el director contra el estudio más grande, el formato premium en disputa y actores tomando partido.",
+    "contexto": "Dune 3 tenía la fecha primero; Doomsday llegó al 18 de diciembre tras retrasarse desde mayo. En Barbenheimer (2023) la relación fue 2:1; hoy se proyecta casi 4:1 a favor de Doomsday.",
+    "confirmado": [
+     "Ambas estrenan el 18-dic en EE. UU.",
+     "Dune 3 bloquea IMAX tres semanas",
+     "Villeneuve consideró mover la fecha"
+    ],
+    "incierto": [
+     "Cifra final del fin de semana (los trackers van de 280 a 425 M)"
+    ],
+    "reaccion": "Debate de «a cuál vas primero» y críticas a Disney por quitarle el formato a Dune en la conversación.",
+    "interes_creciente": "La taquilla de Doomsday sube en cada actualización de tracking."
+   },
+   "contenido": {
+    "titulos": [
+     "Doomsday vs Dune 3: el director de Dune quiso HUIR del 18 de diciembre",
+     "Avengers: Doomsday se quedó SIN IMAX (y la culpa es de Dune)",
+     "Dunesday: ¿Doomsday puede romper el récord de Endgame sin IMAX?"
+    ],
+    "angulo": "Versus de taquilla con polémica: por qué Doomsday no tiene IMAX, qué dijo Villeneuve y si puede romper el récord de Endgame (357 M). Predicción marcada como TEORÍA.",
+    "hook": "El 18 de diciembre, Avengers: Doomsday va a estrenar sin una sola pantalla IMAX en Estados Unidos. Y el culpable se llama Dune.",
+    "formato": "ambos",
+    "duracion": "Short 35 s + largo 7-9 min",
+    "puntos": [
+     "Cómo terminaron en la misma fecha",
+     "El bloqueo de IMAX y qué es Infinity Vision",
+     "Lo que dijo Villeneuve (y Momoa)",
+     "Tracking: 280 M vs 75 M, y el récord de Endgame",
+     "Pregunta de debate: ¿cuál ves primero?"
+    ],
+    "miniatura": "Doom y Paul Atreides cara a cara, con «SIN IMAX» y el logo de IMAX tachado.",
+    "seguimiento": [
+     "Short con la taquilla real del fin de semana (21-dic)",
+     "Short: reseñas de Dune 3 el 9-dic"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Variety",
+     "autor": "",
+     "fecha": "2026-12-05",
+     "url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-release-date-avengers-doomsday-1236966578/",
+     "tipo": "secundaria",
+     "respalda": "Villeneuve consideró mover la fecha; el acuerdo con IMAX lo impidió"
+    },
+    {
+     "fuente": "RedShark News",
+     "autor": "",
+     "fecha": "2026-12-05",
+     "url": "https://www.redsharknews.com/what-the-hell-is-disney-s-infinity-vision-and-why-does-imax-care",
+     "tipo": "secundaria",
+     "respalda": "Dune 3 bloquea IMAX tres semanas; Doomsday sale en Infinity Vision"
+    },
+    {
+     "fuente": "Yahoo! (vía Deadline)",
+     "autor": "",
+     "fecha": "2026-12-04",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-opening-box-office-050633039.html",
+     "tipo": "secundaria",
+     "respalda": "tracking de NRG: 280 M, antes 270 M"
+    },
+    {
+     "fuente": "Digital Spy",
+     "autor": "",
+     "fecha": "2026-12-06",
+     "url": "https://www.digitalspy.com/movies/a74622695/dune-3-stars-release-date-clash/",
+     "tipo": "secundaria",
+     "respalda": "Momoa: «esto es un Picasso»"
+    }
+   ],
+   "puntaje": 76,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "corenswet-futuro-dc",
+   "titular": "David Corenswet sobre su futuro como Superman tras la salida de Gunn: «soy el último en enterarme»; Lanterns temporada 2 en duda",
+   "categoria": "cine",
+   "franquicia": "DC / Superman",
+   "fecha_original": "2026-12-06",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 85,
+   "confianza_razon": "Declaraciones de Corenswet a THR, replicadas por TheWrap y /Film; lo de Lanterns es lectura de ScreenRant, sin decisión oficial.",
+   "urgencia": "alta",
+   "urgencia_razon": "Declaraciones de las últimas 24 h y primer gran tema de la era Latcham.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 7,
+    "momentum": 8,
+    "oportunidad_tiempo": 7,
+    "curiosidad": 7,
+    "retencion": 6,
+    "originalidad": 6,
+    "credibilidad": 8,
+    "mercado": 8
+   },
+   "senales": [
+    "medido: «superman corenswet dc» esta semana: 20 videos, solo 1 en español, 2 con 100k+",
+    "medido: barrido: «david corenswet» en 12 medios y «james gunn» en 12",
+    "medido: autocompletado «dc studios noticias», «dc studios 2026»"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Corenswet dijo que no sabe si seguirá como Superman después de Man of Tomorrow y que «aceptará humildemente el llamado». En ScreenRant adelantó que Lex y Superman se alían contra Brainiac.",
+    "que_es_nuevo": "La primera reacción del protagonista al cambio de mando y la duda pública sobre Lanterns.",
+    "por_que_importa": "El DCU de Gunn queda en manos de Latcham con Man of Tomorrow (9-jul-2027) como única certeza; Supergirl fracasó en taquilla (126 M).",
+    "contexto": "Gunn y Safran salieron como directivos el 1-dic (ya reportado en gunn-sale-dc).",
+    "confirmado": [
+     "Man of Tomorrow, 9-jul-2027",
+     "Corenswet no sabe su futuro"
+    ],
+    "incierto": [
+     "Lanterns temporada 2",
+     "Si Latcham mantiene el plan de Gunn"
+    ],
+    "reaccion": "Fans preocupados por un nuevo reinicio de DC.",
+    "interes_creciente": "Tema estable de la semana."
+   },
+   "contenido": {
+    "titulos": [
+     "Superman podría quedarse SIN Corenswet: «soy el último en enterarme»",
+     "¿DC se reinicia OTRA VEZ? Lo que dijo Corenswet",
+     "Superman y Lex Luthor serán ALIADOS en Man of Tomorrow"
+    ],
+    "angulo": "Short de seguimiento: la frase de Corenswet + la alianza con Lex contra Brainiac.",
+    "hook": "El actor de Superman acaba de decir que no sabe si seguirá siendo Superman.",
+    "formato": "short",
+    "duracion": "Short 35 s",
+    "puntos": [
+     "La frase de Corenswet",
+     "Qué cambió con Latcham",
+     "Lex y Superman contra Brainiac"
+    ],
+    "miniatura": "Corenswet de Superman con «¿EL ÚLTIMO?».",
+    "seguimiento": [
+     "Primeras decisiones de Latcham",
+     "Lanterns T2"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "The Hollywood Reporter",
+     "autor": "",
+     "fecha": "2026-12-06",
+     "url": "https://hollywoodreporter.com/movies/movie-news/david-corenswet-future-superman-james-gunn-dc-studios-exit-1236770383",
+     "tipo": "primaria",
+     "respalda": "Corenswet: «soy el último en enterarme»"
+    },
+    {
+     "fuente": "TheWrap",
+     "autor": "",
+     "fecha": "2026-12-06",
+     "url": "https://thewrap.com/creative-content/movies/david-corenswet-superman-future-dc-studios-james-gunn",
+     "tipo": "secundaria",
+     "respalda": "Man of Tomorrow 9-jul-2027"
+    },
+    {
+     "fuente": "ScreenRant",
+     "autor": "",
+     "fecha": "2026-12-07",
+     "url": "https://screenrant.com/superman-man-of-tomorrow-lex-luthor-dcu-role-david-corenswet",
+     "tipo": "secundaria",
+     "respalda": "Lex y Superman aliados contra Brainiac"
+    }
+   ],
+   "puntaje": 72,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "arkham-rocksteady-2028",
+   "titular": "Rocksteady prepara un nuevo Batman: Arkham para 2028 con jugabilidad tipo Arkham Knight, según un filtrador con historial",
+   "categoria": "videojuegos",
+   "franquicia": "Batman: Arkham",
+   "fecha_original": "2026-12-06",
+   "clasificacion": "FILTRACION_CREIBLE",
+   "confianza": 60,
+   "confianza_razon": "Zay (Lego Game News) acertó con Lego Batman: Legacy of the Dark Knight; Bloomberg ya había reportado en 2025 que Rocksteady trabajaba en un Batman para un jugador. La fecha 2028 solo la da Zay.",
+   "urgencia": "oportuna",
+   "urgencia_razon": "Pegado a The Game Awards (10-dic): si se anuncia ahí, el video sube; si no, sigue vigente como filtración.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 6,
+    "oportunidad_tiempo": 6,
+    "curiosidad": 8,
+    "retencion": 7,
+    "originalidad": 7,
+    "credibilidad": 5,
+    "mercado": 9
+   },
+   "senales": [
+    "medido: autocompletado: «nuevo batman arkham» (8 apariciones), «nuevo batman juego», «nuevo juego de batman arkham»",
+    "medido: «nuevo batman arkham 2028» esta semana: 1 video en español con 25 vistas; histórico con 7 videos de 100k+",
+    "cualitativo: cobertura en GameRant, TheGamer, PSU y MP1st en 48 h"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Zay afirma que Rocksteady empezó el nuevo Arkham a inicios de 2025, que se juega como Arkham Knight y que apunta a 2028; añade que WB Montreal hace un juego de Superman.",
+    "que_es_nuevo": "Primera ventana de lanzamiento y primer detalle de jugabilidad.",
+    "por_que_importa": "Es el regreso de Rocksteady tras el fracaso de Suicide Squad: Kill the Justice League, y Arkham Knight cumple más de una década.",
+    "contexto": "Jason Schreier (Bloomberg) reportó en 2025 que Rocksteady volvía a un Batman para un jugador.",
+    "confirmado": [
+     "Bloomberg: Rocksteady trabaja en un Batman para un jugador (2025)"
+    ],
+    "incierto": [
+     "Año 2028",
+     "Si es secuela, precuela o reinicio",
+     "Juego de Superman de WB Montreal"
+    ],
+    "reaccion": "Entusiasmo con cautela por el antecedente de Suicide Squad.",
+    "interes_creciente": "Autocompletado fuerte para «nuevo batman arkham»."
+   },
+   "contenido": {
+    "titulos": [
+     "Nuevo Batman Arkham en 2028: lo que se filtró de Rocksteady",
+     "Rocksteady VUELVE a Batman tras el desastre de Suicide Squad",
+     "¿Arkham 4? El nuevo juego de Batman se juega como Arkham Knight"
+    ],
+    "angulo": "Todo lo que sabemos + historia de la saga: de Asylum al fracaso de Suicide Squad y el regreso. Sello FILTRACIÓN en todo lo de 2028.",
+    "hook": "Rocksteady, el estudio que hizo Arkham Knight, vuelve a Batman. Y según una filtración, ya tiene año.",
+    "formato": "ambos",
+    "duracion": "Short 30 s + largo 8 min",
+    "puntos": [
+     "Qué dice la filtración y quién es Zay",
+     "Qué ya había confirmado Bloomberg",
+     "Por qué Rocksteady necesita este juego",
+     "¿Secuela o reinicio? (TEORÍA)",
+     "Superman de WB Montreal"
+    ],
+    "miniatura": "Batman de Arkham Knight con «2028» grande e insignia FILTRACIÓN.",
+    "seguimiento": [
+     "Si aparece en The Game Awards: Short de anuncio en 2 h"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "TheGamer",
+     "autor": "",
+     "fecha": "2026-12-06",
+     "url": "https://thegamer.com/rocksteady-new-arkham-game-targeting-2028-release-date",
+     "tipo": "secundaria",
+     "respalda": "Zay: 2028; Bloomberg en 2025"
+    },
+    {
+     "fuente": "PlayStation Universe",
+     "autor": "",
+     "fecha": "2026-12-07",
+     "url": "https://www.psu.com/news/rocksteadys-new-batman-arkham-title-is-reportedly-targeting-a-2028-release-window/",
+     "tipo": "secundaria",
+     "respalda": "historial de Zay con Lego Batman"
+    },
+    {
+     "fuente": "MP1st",
+     "autor": "",
+     "fecha": "2026-12-06",
+     "url": "https://mp1st.com/news/rocksteady-batman-game-2028-wb-montreal-superman-game",
+     "tipo": "secundaria",
+     "respalda": "juego de Superman en WB Montreal"
+    }
+   ],
+   "puntaje": 71,
+   "sello": "FILTRACIÓN"
+  },
+  {
+   "id": "starfighter-gosling-improvisa",
+   "titular": "Shawn Levy revela que Ryan Gosling improvisó el gesto viral del tráiler de Star Wars: Starfighter",
+   "categoria": "cine",
+   "franquicia": "Star Wars",
+   "fecha_original": "2026-12-04",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 90,
+   "confianza_razon": "Lo dice el director en entrevista con Variety; ScreenRant lo replica.",
+   "urgencia": "oportuna",
+   "urgencia_razon": "El tráiler sigue en conversación; un Short esta semana alimenta el largo de Starfighter, que es el que mejor va del canal.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 7,
+    "momentum": 6,
+    "oportunidad_tiempo": 6,
+    "curiosidad": 7,
+    "retencion": 5,
+    "originalidad": 6,
+    "credibilidad": 9,
+    "mercado": 10
+   },
+   "senales": [
+    "medido: «starfighter gosling improvisó»: 0 videos en YouTube",
+    "medido: autocompletado de «star wars starfighter» con 11 apariciones («star wars starfighter español»)",
+    "medido: canal: el largo de Starfighter va en 5,436 vistas a 67 vistas/h; el Short de Cade Skywalker en 1,231"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Levy contó a Variety que Gosling improvisó muchos momentos, incluido el gesto que se volvió viral en el teaser.",
+    "que_es_nuevo": "Confirmación de que no estaba en el guion y de que Levy sigue las teorías de los fans.",
+    "por_que_importa": "Es el momento más compartido del tráiler más visto de Lucasfilm.",
+    "contexto": "Teaser con 126 M de vistas en 24 h (radar 2026-12-03). The Direct nota que Starfighter recupera los sables de luz que no salieron en The Mandalorian & Grogu.",
+    "confirmado": [
+     "Gosling improvisó varias escenas",
+     "Levy: «la historia va primero por el personaje»"
+    ],
+    "incierto": [
+     "Quién es el personaje del sable rojo"
+    ],
+    "reaccion": "Memes del gesto; debate sobre si el tono «Gosling» encaja en Star Wars.",
+    "interes_creciente": "Sostenido por el récord del teaser."
+   },
+   "contenido": {
+    "titulos": [
+     "Ryan Gosling IMPROVISÓ el momento más viral de Star Wars",
+     "Lo que Gosling hizo en Starfighter NO estaba en el guion",
+     "El gesto de Gosling en Star Wars fue idea suya (y Levy lo dejó)"
+    ],
+    "angulo": "Short de seguimiento que remata con el sable rojo y manda al largo de Starfighter.",
+    "hook": "El momento más compartido del tráiler de Star Wars no estaba en el guion: Ryan Gosling lo inventó.",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "El gesto viral",
+     "Levy: Gosling improvisó",
+     "El sable rojo como bucle abierto → largo"
+    ],
+    "miniatura": "Portada con Gosling en el fotograma del gesto y «NO ESTABA EN EL GUION».",
+    "seguimiento": [
+     "Segundo tráiler de Starfighter (2027)"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Variety",
+     "autor": "",
+     "fecha": "2026-12-04",
+     "url": "https://variety.com/2026/film/news/shawn-levy-ryan-gosling-improvisation-star-wars-starfighter-1236965848/",
+     "tipo": "primaria",
+     "respalda": "Levy: Gosling improvisó el gesto viral"
+    },
+    {
+     "fuente": "ScreenRant",
+     "autor": "",
+     "fecha": "2026-12-06",
+     "url": "https://screenrant.com/ryan-gosling-star-wars-starfighter-trailer-viral-moment-shawn-levy-response/",
+     "tipo": "secundaria",
+     "respalda": "el momento viral no estaba en el guion"
+    },
+    {
+     "fuente": "The Direct",
+     "autor": "",
+     "fecha": "2026-12-07",
+     "url": "https://thedirect.com/article/ryan-gosling-star-wars-movie-lightsaber-streak-mandalorian-grogu",
+     "tipo": "secundaria",
+     "respalda": "Starfighter recupera los sables de luz"
+    }
+   ],
+   "puntaje": 70,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "feige-ia-doomsday",
+   "titular": "Kevin Feige: Marvel «no ha usado IA todavía» y no tiene interés en guiones ni actuaciones generadas",
+   "categoria": "cine",
+   "franquicia": "MCU",
+   "fecha_original": "2026-12-07",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 90,
+   "confianza_razon": "Entrevista internacional de Feige citada por TheWrap, GamesRadar y TheGamer.",
+   "urgencia": "alta",
+   "urgencia_razon": "Polémica del día a 11 días de Doomsday.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 6,
+    "momentum": 8,
+    "oportunidad_tiempo": 7,
+    "curiosidad": 7,
+    "retencion": 4,
+    "originalidad": 5,
+    "credibilidad": 9,
+    "mercado": 9
+   },
+   "senales": [
+    "medido: «feige inteligencia artificial doomsday»: 1 video en la semana, 0 en español",
+    "cualitativo: el «todavía» de Feige y la polémica previa por arte conceptual de Brand New Day alimentan la discusión"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Feige dijo que Marvel no ha usado IA en sus películas «todavía» y que no le interesan guiones ni actuaciones generadas, aunque no descarta herramientas.",
+    "que_es_nuevo": "Primera postura pública de Feige; la palabra «todavía» es la que encendió el debate.",
+    "por_que_importa": "La IA es la polémica más grande de Hollywood y Marvel ya fue acusado por Secret Invasion y arte de Brand New Day.",
+    "contexto": "Créditos con IA en Secret Invasion (2023).",
+    "confirmado": [
+     "Declaración de Feige"
+    ],
+    "incierto": [
+     "Qué herramientas sí usaría"
+    ],
+    "reaccion": "Escepticismo por el «yet».",
+    "interes_creciente": "Alto en redes, bajo en búsqueda."
+   },
+   "contenido": {
+    "titulos": [
+     "Marvel NO usó IA en Doomsday… «todavía»",
+     "Feige rompió el silencio sobre la IA en Marvel",
+     "¿Doomsday tiene IA? Esto dijo Kevin Feige"
+    ],
+    "angulo": "Polémica explicada en un Short, con la palabra «todavía» como gancho.",
+    "hook": "Kevin Feige dice que Marvel no ha usado inteligencia artificial en sus películas. Pero fíjate en la última palabra.",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "La frase",
+     "El «todavía»",
+     "Antecedentes: Secret Invasion"
+    ],
+    "miniatura": "Feige con «TODAVÍA» subrayado.",
+    "seguimiento": []
+   },
+   "evidencia": [
+    {
+     "fuente": "TheWrap",
+     "autor": "",
+     "fecha": "2026-12-07",
+     "url": "https://thewrap.com/creative-content/movies/marvel-ai-use-kevin-feige-no-interest-interview",
+     "tipo": "secundaria",
+     "respalda": "«We have not used AI yet in Marvel films»"
+    },
+    {
+     "fuente": "GamesRadar+",
+     "autor": "",
+     "fecha": "2026-12-07",
+     "url": "https://gamesradar.com/entertainment/marvel-movies/kevin-feige-says-marvel-has-no-interest-in-ai-generated-scripts-or-performances-but-is-open-to-using-creative-tools-that-can-advance-the-artform",
+     "tipo": "secundaria",
+     "respalda": "abierto a herramientas creativas"
+    }
+   ],
+   "puntaje": 68,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "tga-2026-ghostlights",
+   "titular": "The Game Awards 2026 (10-dic): Witcher 4 confirmado y la filtración de «Ghostlights», el supuesto sucesor de Elden Ring",
+   "categoria": "videojuegos",
+   "franquicia": "The Game Awards / FromSoftware / The Witcher",
+   "fecha_original": "2026-12-03",
+   "clasificacion": "RUMOR",
+   "confianza": 45,
+   "confianza_razon": "Witcher 4 está casi confirmado por CDPR y Keighley; Ghostlights sale de un solo filtrador chino en Bilibili.",
+   "urgencia": "proxima",
+   "urgencia_razon": "El show es el 10 de diciembre; la previa ya está saturada, el valor está en la reacción a los anuncios.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 7,
+    "oportunidad_tiempo": 9,
+    "curiosidad": 7,
+    "retencion": 7,
+    "originalidad": 4,
+    "credibilidad": 4,
+    "mercado": 4
+   },
+   "senales": [
+    "medido: «game awards 2026 filtraciones» esta semana: 11 videos en español, 5 con 100k+ (saturado)",
+    "medido: autocompletado «game awards 2026 announcements»"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Keighley publicó el tráiler promocional; CDPR respondió con un GIF de Ciri. Un filtrador afirma que FromSoftware revelará Ghostlights, mezcla de Elden Ring y Armored Core.",
+    "que_es_nuevo": "Ghostlights y la confirmación indirecta de Witcher 4.",
+    "por_que_importa": "La noche de anuncios más grande del año en videojuegos.",
+    "contexto": "Iron Man de EA también suena (radar 2026-11-30, iron-man-ea-tga).",
+    "confirmado": [
+     "TGA el 10-dic",
+     "Algo de Witcher en el show"
+    ],
+    "incierto": [
+     "Ghostlights",
+     "Iron Man de EA"
+    ],
+    "reaccion": "Expectativa alta.",
+    "interes_creciente": "Sube hasta el 10."
+   },
+   "contenido": {
+    "titulos": [
+     "Game Awards 2026: lo que SÍ va a salir (y lo que es puro rumor)",
+     "¿El nuevo Elden Ring en los Game Awards? La filtración de Ghostlights",
+     "Witcher 4 vuelve a los Game Awards: qué esperar"
+    ],
+    "angulo": "No competir en la previa; Shorts de reacción a los 2-3 anuncios grandes la noche del 10.",
+    "hook": "FromSoftware tendría listo un juego nuevo, y lo mostraría este jueves.",
+    "formato": "short",
+    "duracion": "2-3 Shorts de 30 s la noche del show",
+    "puntos": [
+     "Anuncio",
+     "Qué significa",
+     "Fecha"
+    ],
+    "miniatura": "Portadas con la imagen oficial del anuncio.",
+    "seguimiento": [
+     "Resumen de anuncios del 11-dic"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "VICE",
+     "autor": "",
+     "fecha": "2026-12-03",
+     "url": "https://vice.com/en/article/fromsoftware-ghostlights-game-awards-rumor",
+     "tipo": "secundaria",
+     "respalda": "filtración de Ghostlights"
+    },
+    {
+     "fuente": "KeenGamer",
+     "autor": "",
+     "fecha": "2026-12-04",
+     "url": "https://www.keengamer.com/articles/news/the-witcher-4-confirmed-to-be-at-the-game-awards/",
+     "tipo": "secundaria",
+     "respalda": "CDPR responde al teaser de Keighley"
+    },
+    {
+     "fuente": "Insider Gaming",
+     "autor": "",
+     "fecha": "2026-12-05",
+     "url": "https://insider-gaming.com/all-confirmed-rumored-games-for-the-game-awards-2026/",
+     "tipo": "secundaria",
+     "respalda": "lista de confirmados y rumores"
+    }
+   ],
+   "puntaje": 65,
+   "sello": "FILTRACIÓN"
+  },
+  {
+   "id": "brand-new-day-extendida",
+   "titular": "El reestreno extendido de Spider-Man: Brand New Day agrega 15 escenas, una de Doomsday que revela qué pasó con Strange, Wong y Captain Marvel",
+   "categoria": "cine",
+   "franquicia": "MCU / Spider-Man",
+   "fecha_original": "2026-12-04",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 90,
+   "confianza_razon": "Variety, /Film y ScreenRant describen las escenas del reestreno en cines.",
+   "urgencia": "oportuna",
+   "urgencia_razon": "Válido hasta el estreno de Doomsday, pero ya saturado.",
+   "spoiler": true,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 6,
+    "oportunidad_tiempo": 6,
+    "curiosidad": 7,
+    "retencion": 7,
+    "originalidad": 3,
+    "credibilidad": 9,
+    "mercado": 2
+   },
+   "senales": [
+    "medido: «spider man brand new day escenas nuevas» esta semana: 12 videos en español, 9 con 100k+ (saturado)",
+    "medido: autocompletado fuerte: «escenas eliminadas», «escenas post creditos», «escenas filtradas»",
+    "medido: canal: el largo de la escena post créditos de Brand New Day se quedó en 416 vistas (4.5/h)"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Sony reestrenó Brand New Day con 15 escenas nuevas, incluida una que conecta con Doomsday y otra donde Metzger experimenta con Jean Grey.",
+    "que_es_nuevo": "Escenas de Strange, Wong y Captain Marvel, y Jean Grey de Sadie Sink.",
+    "por_que_importa": "Marvel usa reestrenos como «DLC» antes de Doomsday.",
+    "contexto": "El canal ya tiene la escena filtrada de Strange y el largo de la post créditos.",
+    "confirmado": [
+     "Reestreno con escenas nuevas"
+    ],
+    "incierto": [],
+    "reaccion": "Mucha demanda, mucha oferta.",
+    "interes_creciente": "Estable."
+   },
+   "contenido": {
+    "titulos": [
+     "Brand New Day: las 15 escenas NUEVAS y la que conecta con Doomsday",
+     "Jean Grey ya está en el MCU: la escena nueva de Brand New Day",
+     "Qué le pasó a Strange, Wong y Captain Marvel antes de Doomsday"
+    ],
+    "angulo": "Solo un Short sobre Jean Grey (lo menos cubierto), apuntando al largo de la escena de Strange.",
+    "hook": "Jean Grey ya apareció en el MCU, y casi nadie la vio.",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "La escena",
+     "Metzger",
+     "Qué anticipa para los X-Men"
+    ],
+    "miniatura": "Sadie Sink con «JEAN GREY».",
+    "seguimiento": []
+   },
+   "evidencia": [
+    {
+     "fuente": "Variety",
+     "autor": "",
+     "fecha": "2026-12-04",
+     "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605/",
+     "tipo": "secundaria",
+     "respalda": "escenas de Doom, Strange y Jean Grey"
+    },
+    {
+     "fuente": "/Film",
+     "autor": "",
+     "fecha": "2026-12-04",
+     "url": "https://www.slashfilm.com/2334077/avengers-doomsday-scene-what-happened-doctor-strange-wong-captain-marvel/",
+     "tipo": "secundaria",
+     "respalda": "destino de Strange, Wong y Captain Marvel"
+    },
+    {
+     "fuente": "MovieWeb",
+     "autor": "",
+     "fecha": "2026-12-04",
+     "url": "https://movieweb.com/spider-man-brand-new-day-extended-new-scenes/",
+     "tipo": "secundaria",
+     "respalda": "15 escenas nuevas"
+    }
+   ],
+   "puntaje": 62,
+   "sello": "CONFIRMADO"
+  }
+ ],
+ "recomendaciones": {
+  "publicar_ya": {
+   "id": "spiderverse-trailer",
+   "porque": "Repite exactamente la fórmula de Starfighter (tráiler récord de franquicia top, fuera de Doomsday, con teoría y conexión al cómic) y el hueco en español es aún mayor: 1 video en la semana contra 10 de 100k+ en inglés. Salió hoy: hay que publicar en 24 h."
+  },
+  "largo": {
+   "id": "dunesday-doomsday-vs-dune",
+   "porque": "Versus con polémica real (Villeneuve contra la fecha, Doomsday sin IMAX, Momoa tomando partido), poco cubierto en español y con fecha fija: rinde del 9 al 21 de diciembre y empuja todo el catálogo de Doomsday."
+  },
+  "short": {
+   "id": "starfighter-gosling-improvisa",
+   "porque": "Cero competencia y alimenta el largo de Starfighter, el que mejor va del canal (67 vistas/h)."
+  },
+  "vigilar": {
+   "id": "tga-2026-ghostlights",
+   "porque": "La previa está saturada; dejar listos 2-3 Shorts de reacción para la noche del 10 (Arkham, Ghostlights, Iron Man de EA)."
+  },
+  "evergreen": {
+   "id": "arkham-rocksteady-2028",
+   "porque": "Autocompletado fuerte para «nuevo batman arkham» y casi nada esta semana; la historia de la saga Arkham sirve aunque el anuncio tarde."
+  }
+ },
+ "watchlist": [
+  {
+   "item": "Reseñas de Dune: Parte 3 (embargo)",
+   "tipo": "evento",
+   "fecha": "2026-12-09",
+   "nota": "Short con calificación; enlaza con el largo Dunesday"
+  },
+  {
+   "item": "The Game Awards 2026: Ghostlights, Witcher 4, Iron Man de EA, ¿Batman Arkham?",
+   "tipo": "evento",
+   "fecha": "2026-12-10",
+   "nota": "Shorts de reacción en 2 h"
+  },
+  {
+   "item": "Taquilla del fin de semana de Doomsday y Dune 3",
+   "tipo": "estreno",
+   "fecha": "2026-12-21",
+   "nota": "Short con el número real vs tracking (280-425 M)"
+  },
+  {
+   "item": "Lanterns temporada 2: decisión de Latcham",
+   "tipo": "anuncio",
+   "fecha": "",
+   "nota": "Solo especulación de ScreenRant por ahora"
+  },
+  {
+   "item": "Nuevo Batman: Arkham de Rocksteady (2028)",
+   "tipo": "rumor",
+   "fecha": "",
+   "nota": "Solo Zay; Bloomberg confirmó el proyecto en 2025"
+  }
+ ],
+ "descartadas": [
+  {
+   "titular": "Manchester United: protestas y derrotas (r/soccer, 11k pts)",
+   "razon": "Fuera del nicho (deportes)"
+  },
+  {
+   "titular": "Hunger Games: Sunrise on the Reaping lidera la taquilla por tercera semana",
+   "razon": "Nota de taquilla sin ángulo; franquicia fuera del núcleo del canal"
+  },
+  {
+   "titular": "Descripción del metraje de Doomsday en la CCXP (12 años después de Endgame, pista de Loki, Cíclope)",
+   "razon": "Spoilers de una línea ya muy cubierta por el canal; mejor guardarlo para el análisis post estreno"
+  },
+  {
+   "titular": "Marvel nombra a Broussard y Schwartz codirectores de cine",
+   "razon": "Nota corporativa sin gancho para el público"
+  },
+  {
+   "titular": "Road House 2 (Gyllenhaal) tráiler",
+   "razon": "Fuera del nicho de cultura pop/franquicias del canal"
+  },
+  {
+   "titular": "Highlander de Henry Cavill para 2028",
+   "razon": "Solo fecha reportada; ya cubrimos a Cavill con Voltron"
+  },
+  {
+   "titular": "Película live action de Critical Role",
+   "razon": "Franquicia de nicho para el público en español"
+  },
+  {
+   "titular": "GTA 6: Rockstar explica por qué los NPC están tan enojados",
+   "razon": "Curiosidad menor; la línea GTA ya tiene muchos Shorts en el canal"
+  }
+ ],
+ "limites": [
+  "Google Trends no consultado (presupuesto)",
+  "El portal no trae retención por video en el contexto; se usó velocidad de vistas",
+  "No se midió la cifra de vistas del tráiler de Spider-Verse en 24 h (Sony no la ha publicado)",
+  "Los hilos de Reddit del barrido están dominados por fútbol; la comunidad de cine salió poco"
+ ]
+}

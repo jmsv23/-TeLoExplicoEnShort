@@ -48,10 +48,11 @@ class Assets:
     def _bn(self, bn):
         return getattr(self.E, "BN_DEFAULT", False) if bn is None else bn
 
-    def img(self, name, bn=None):
-        bn = self._bn(bn)
-        key = f"img/{name}{'-bn' if bn else ''}.jpg"
-        self.used[key] = ("img", name, bn)
+    def img(self, name, bn=None, alfa=False):
+        """alfa=True: recorte PNG con transparencia (skill remove-background); se copia sin pasar a JPG."""
+        bn = False if alfa else self._bn(bn)
+        key = f"img/{name}{'-bn' if bn else ''}.{'png' if alfa else 'jpg'}"
+        self.used[key] = ("png" if alfa else "img", name, bn)
         return "assets/" + key
 
     def vid(self, name, bn=False):
@@ -64,7 +65,7 @@ class Assets:
         for key, (kind, name, bn) in self.used.items():
             out = self.hf / "assets" / key
             out.parent.mkdir(parents=True, exist_ok=True)
-            if kind == "img":
+            if kind in ("img", "png"):
                 src = next((p for p in sorted(self.v.a_img.glob(f"{name}.*")) if p.suffix.lower() in
                             (".jpg", ".jpeg", ".png", ".webp", ".avif")), None)
             else:
@@ -75,7 +76,9 @@ class Assets:
                 continue
             if out.exists() and out.stat().st_mtime > src.stat().st_mtime:
                 continue
-            if kind == "img":
+            if kind == "png":
+                ff("-i", src, "-vf", "scale='min(1800,iw)':-2,format=rgba", out)
+            elif kind == "img":
                 ff("-i", src, "-vf", E.IMG_VF(bn), "-q:v", "3", out)
             else:
                 # Congela el último fotograma 12 s más: si el plano dura más que el clip, HyperFrames sigue leyendo

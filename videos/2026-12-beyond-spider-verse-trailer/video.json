@@ -1,0 +1,186 @@
+{
+ "titulo": "Beyond the Spider-Verse: el tráiler explicado",
+ "fecha": "2026-12-07",
+ "formato": "largo+short",
+ "estilo": "comic",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo",
+   "comic": {
+    "partes": [
+     [
+      "p1",
+      [
+       "hook",
+       "contexto",
+       "d1"
+      ]
+     ],
+     [
+      "p2",
+      [
+       "d2",
+       "d3"
+      ]
+     ],
+     [
+      "p3",
+      [
+       "d4",
+       "debate"
+      ]
+     ],
+     [
+      "p4",
+      [
+       "d5",
+       "d6"
+      ]
+     ],
+     [
+      "p5",
+      [
+       "d7",
+       "fecha",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": null,
+    "placa": [
+     "d(\\d+)",
+     "DETALLE",
+     7
+    ]
+   },
+   "partes": true,
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "trato-otro-miles",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "short"
+      ]
+     ]
+    ],
+    "dias": null,
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.3
+   },
+   "clip_lufs": -21
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "contexto": "misterio",
+   "d1": "bonus",
+   "d2": "doom",
+   "d3": "misterio",
+   "d4": "accion",
+   "debate": "hook",
+   "d5": "misterio",
+   "d6": "accion",
+   "d7": "doom",
+   "fecha": "bonus",
+   "cierre": "hook",
+   "short": "accion"
+  }
+ },
+ "pronunciacion": [
+  [
+   "Miles",
+   "Máils"
+  ],
+  [
+   "Spider-Verse",
+   "Spáider Vers"
+  ],
+  [
+   "Gwen Stacy",
+   "Güen Stéisi"
+  ],
+  [
+   "Gwen",
+   "Güen"
+  ],
+  [
+   "O'Hara",
+   "Ojára"
+  ],
+  [
+   "Jefferson",
+   "Yéferson"
+  ],
+  [
+   "Jeff",
+   "Yef"
+  ],
+  [
+   "Aaron",
+   "Áaron"
+  ],
+  [
+   "Spider-Man Noir",
+   "Spáiderman Nuár"
+  ],
+  [
+   "Peni Parker",
+   "Péni Párker"
+  ],
+  [
+   "Peter B. Parker",
+   "Píter Bi Párker"
+  ],
+  [
+   "Spider-Ham",
+   "Spáider Jam"
+  ],
+  [
+   "Deadline",
+   "Dédlain"
+  ],
+  [
+   "IMAX",
+   "Áimax"
+  ],
+  [
+   "glitch",
+   "glich"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "largo": "hecho",
+   "short-01": "hecho"
+  },
+  "montaje": {
+   "largo": "hecho",
+   "short-01": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {}
+}

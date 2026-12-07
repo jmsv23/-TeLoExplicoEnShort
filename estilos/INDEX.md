@@ -9,4 +9,5 @@ Se elige un estilo por video (`video.json → "estilo"`). Para crear uno nuevo, 
 | `portada` | Portada | rankings de personas, celebridades, alfombra roja · revista clara, rojo de acento | narrador-comics | ![](portada/preview.jpg) |
 | `leonida` | Leonida sunset | videojuegos, comparativas por épocas, listas de datos · atardecer y Pricedown | narrador-comics | ![](leonida/preview.jpg) |
 | `facecam` | Facecam Leonida | top de momentos de streamers o clips de gameplay con sonido | narrador-comics | ![](facecam/preview.jpg) |
+| `ranking` | Ranking | **solo la sección «Ranking de poder»**: catálogos de personajes del más débil al más poderoso (Marvel, DC, Dragon Ball) · papel claro, recortes sin fondo en columnas, tablero S–D, fichas con barras de poder, sellos | narrador-comics | ![](ranking/preview.jpg) |
 | `hiperespacio` | Hiperespacio | ciencia ficción y ópera espacial (Star Wars, Dune, Voltron…) · variante espacial de Esmoquin: estrellas, HUD, salto a hiperespacio, ámbar | narrador-comics | ![](hiperespacio/preview.jpg) |

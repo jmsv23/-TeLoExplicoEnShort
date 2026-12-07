@@ -1,1 +1,5 @@
-[]
+[
+ {"id": "miniatura-A", "pieza": "largo", "html": "miniaturas/catalogo-A.html"},
+ {"id": "miniatura-B", "pieza": "largo", "html": "miniaturas/doom-B.html"},
+ {"id": "portada-short-01", "pieza": "short-01", "html": "miniaturas/portada-short-01.html"}
+]

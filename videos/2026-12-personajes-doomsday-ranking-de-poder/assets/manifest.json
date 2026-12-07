@@ -1,5 +1,909 @@
 {
- "imagenes": [],
- "fuentes_video": [],
- "cortes": []
+ "imagenes": [
+  {
+   "id": "ant-man-recorte",
+   "archivo": "img/ant-man-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/red-guardian-and-ant-man-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "antorcha-recorte",
+   "archivo": "img/antorcha-recorte.png",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/04/the-fantastic-four-first-steps-11.jpg?q=49&fit=contain&w=3192&h=1596&dpr=2",
+   "pagina": null,
+   "fuente": "static0.srcdn.com (still)",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "attuma-recorte",
+   "archivo": "img/attuma-recorte.png",
+   "url": "https://m.media-amazon.com/images/M/MV5BMjc2NWM5YmYtZWY2Ny00MzY0LTlhMjktNmIxMDQ5ZmQzM2ZlXkEyXkFqcGc@.jpg",
+   "pagina": null,
+   "fuente": "m.media-amazon.com (still)",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "bestia-recorte",
+   "archivo": "img/bestia-recorte.png",
+   "url": "https://www.thepopverse.com/_next/image?url=https://media.thepopverse.com/media/kelsey-grammer-as-beast-yh3hkpdu2ntetfyvdm1n15jf4i.jpg&w=1280&q=75",
+   "pagina": null,
+   "fuente": "www.thepopverse.com (still)",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "bucky-recorte",
+   "archivo": "img/bucky-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/bucky-and-shang-chi-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "cassie-recorte",
+   "archivo": "img/cassie-recorte.png",
+   "url": "https://m.media-amazon.com/images/M/MV5BMDNmM2Y3NzctYjY4Ny00YWVjLWJiZTMtNjBiNzIwMDA3YWYwXkEyXkFqcGc@.jpg",
+   "pagina": null,
+   "fuente": "m.media-amazon.com (still)",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "ciclope-recorte",
+   "archivo": "img/ciclope-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/captain-america-and-cyclops-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "doom-recorte",
+   "archivo": "img/doom-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "origen": "doom-poster",
+   "recorte": "hd",
+   "caja": [
+    0.05,
+    0,
+    0.97,
+    0.7
+   ],
+   "punto": [
+    0.5,
+    0.1
+   ]
+  },
+  {
+   "id": "gambito-recorte",
+   "archivo": "img/gambito-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/gambit-and-yelena-belova-in-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "ghost-recorte",
+   "archivo": "img/ghost-recorte.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusado de videos anteriores del canal",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "kate-recorte",
+   "archivo": "img/kate-recorte.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusado de videos anteriores del canal",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "la-cosa-recorte",
+   "archivo": "img/la-cosa-recorte.png",
+   "url": "https://static.the-independent.com/2025/07/22/17/Film_Review_-_The_Fantastic_Four__First_Steps_27163.jpg",
+   "pagina": "https://www.the-independent.com/arts-entertainment/films/news/fantastic-four-first-steps-ebon-moss-bachrach-fascists-b2799345.html",
+   "fuente": "Marvel Studios (Los 4 Fantásticos: Primeros pasos, fotograma) vía The Independent",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "loki-recorte",
+   "archivo": "img/loki-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/mystique-and-loki-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "magneto-recorte",
+   "archivo": "img/magneto-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/magneto-and-shuri-black-panther-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "mbaku-recorte",
+   "archivo": "img/mbaku-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/m-baku-and-nightcrawler-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "mobius-recorte",
+   "archivo": "img/mobius-recorte.png",
+   "url": "https://cdn.mos.cms.futurecdn.net/S2pQpjPgq2caetCoLiL3u9.png",
+   "pagina": null,
+   "fuente": "cdn.mos.cms.futurecdn.net (still)",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "mystique-recorte",
+   "archivo": "img/mystique-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/mystique-and-loki-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "namor-recorte",
+   "archivo": "img/namor-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/invisible-woman-and-namor-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "origen": "poster-sue-namor",
+   "recorte": "hd",
+   "caja": [
+    0.42,
+    0.03,
+    0.98,
+    0.48
+   ],
+   "punto": [
+    0.69,
+    0.1
+   ]
+  },
+  {
+   "id": "namora-recorte",
+   "archivo": "img/namora-recorte.png",
+   "url": "https://images.squarespace-cdn.com/content/v1/63754c0cb429fe0cfa2bc2b8/6a92e18d-a8a4-45c7-834c-dec05d0614df/Mabel-Cadena-as-Namora-in-Black-Panther-Wakanda-Forever-The-Mujerista-2.jpg",
+   "pagina": null,
+   "fuente": "images.squarespace-cdn.com (still)",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "nightcrawler-recorte",
+   "archivo": "img/nightcrawler-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/m-baku-and-nightcrawler-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "origen": "poster-mbaku-nightcrawler",
+   "recorte": "hd",
+   "caja": [
+    0.37,
+    0.21,
+    0.8,
+    0.86
+   ],
+   "punto": [
+    0.62,
+    0.3
+   ]
+  },
+  {
+   "id": "peggy-recorte",
+   "archivo": "img/peggy-recorte.png",
+   "url": "https://m.media-amazon.com/images/M/MV5BZDU3YjRhMDktNDQ1YS00YWM3LWI1ZDMtYzRmMDdmZmQzNTMyXkEyXkFqcGc@.jpg",
+   "pagina": null,
+   "fuente": "m.media-amazon.com (still)",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "red-guardian-recorte",
+   "archivo": "img/red-guardian-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/red-guardian-and-ant-man-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "origen": "poster-redguardian-antman",
+   "recorte": "hd",
+   "caja": [
+    0.12,
+    0.35,
+    0.62,
+    0.82
+   ],
+   "sam": false
+  },
+  {
+   "id": "reed-recorte",
+   "archivo": "img/reed-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/professor-x-and-mr-fantastic-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "sam-recorte",
+   "archivo": "img/sam-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/captain-america-and-cyclops-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "sentry-recorte",
+   "archivo": "img/sentry-recorte.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusado de videos anteriores del canal",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "shang-chi-recorte",
+   "archivo": "img/shang-chi-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/bucky-and-shang-chi-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "shuri-recorte",
+   "archivo": "img/shuri-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/magneto-and-shuri-black-panther-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "steve-recorte",
+   "archivo": "img/steve-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/thor-and-steve-rogers-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "strange-recorte",
+   "archivo": "img/strange-recorte.png",
+   "url": "https://m.media-amazon.com/images/M/MV5BODI3OTQyMzMtMTk4MS00YjM3LWFjZjctNjBkNzExMDBmMjIxXkEyXkFqcGc@.jpg",
+   "pagina": null,
+   "fuente": "m.media-amazon.com (still)",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "sue-recorte",
+   "archivo": "img/sue-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/invisible-woman-and-namor-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "origen": "poster-sue-namor",
+   "recorte": "hd",
+   "caja": [
+    0.05,
+    0.25,
+    0.62,
+    0.95
+   ],
+   "punto": [
+    0.3,
+    0.37
+   ]
+  },
+  {
+   "id": "thor-recorte",
+   "archivo": "img/thor-recorte.png",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-looking-surprised-in-avengers-doomsday.jpg",
+   "pagina": "https://screenrant.com/",
+   "fuente": "Tráiler de Avengers: Doomsday vía Screen Rant",
+   "pin": true,
+   "origen": "thor-sorprendido",
+   "recorte": "hd",
+   "caja": [
+    0.2,
+    0,
+    0.85,
+    1
+   ],
+   "sam": false
+  },
+  {
+   "id": "torres-recorte",
+   "archivo": "img/torres-recorte.png",
+   "url": "https://www.mensjournal.com/.image/MjE1NDMyMTUwNzA1NTE0MDAz/roc-14386_r.jpg?profile=w2560&x=50&y=50",
+   "pagina": "https://www.mensjournal.com/entertainment/danny-ramirez-interview-captain-america-doomsday",
+   "fuente": "Marvel Studios (Capitán América: Un nuevo mundo, foto oficial) vía Men's Journal",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "us-agent-recorte",
+   "archivo": "img/us-agent-recorte.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusado de videos anteriores del canal",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "wong-recorte",
+   "archivo": "img/wong-recorte.png",
+   "url": "https://m.media-amazon.com/images/M/MV5BMzEwZjQyZWQtZDQ2Mi00N2VhLThiOTktN2VlZTZiZjFiYzU4XkEyXkFqcGc@.jpg",
+   "pagina": "https://www.imdb.com/title/tt9419884/characters/nm0938950/",
+   "fuente": "Marvel Studios (Doctor Strange en el multiverso de la locura, foto oficial) vía IMDb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "xavier-recorte",
+   "archivo": "img/xavier-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/professor-x-and-mr-fantastic-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "recorte_manual": true
+  },
+  {
+   "id": "yelena-recorte",
+   "archivo": "img/yelena-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/gambit-and-yelena-belova-in-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "origen": "poster-gambito-yelena",
+   "recorte": "hd",
+   "caja": [
+    0.38,
+    0.4,
+    1,
+    0.92
+   ],
+   "sam": false
+  },
+  {
+   "id": "reed-franklin",
+   "archivo": "img/reed-franklin.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "steve-mjolnir-trailer",
+   "archivo": "img/steve-mjolnir-trailer.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "shuri-mbaku",
+   "archivo": "img/shuri-mbaku.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "gambito-trailer",
+   "archivo": "img/gambito-trailer.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "johnny-ben",
+   "archivo": "img/johnny-ben.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "wong-santuario",
+   "archivo": "img/wong-santuario.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "generada con Codex image_gen (recreación de la escena; referencias: fotogramas de la filtración solo para composición + fotos oficiales) · reusado de 2026-12-escena-filtrada-strange-brand-new-day",
+   "pin": true,
+   "tam": "1672x941"
+  },
+  {
+   "id": "rayo-ciclope",
+   "archivo": "img/rayo-ciclope.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "cyclops-sam",
+   "archivo": "img/cyclops-sam.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "shang-chi-anillos",
+   "archivo": "img/shang-chi-anillos.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "namor-wakanda",
+   "archivo": "img/namor-wakanda.jpg",
+   "url": "https://ew.com/thmb/r9ByxB-LctqJ7suYdHrz2jsEUsU=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc()/Namor-Wakanda-Forever-01-112822-2a9172d02dbd4ba2ae8c5940114076fa.jpg",
+   "pagina": "https://ew.com/movies/tenoch-huerta-namor-bulge-black-panther-wakanda-forever/",
+   "fuente": "ew.com · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": false,
+   "tam": "2000x1333"
+  },
+  {
+   "id": "sue-vs-galactus",
+   "archivo": "img/sue-vs-galactus.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/10/adobe-express-file-61.jpg?q=49&fit=crop&w=825&dpr=2",
+   "pagina": "https://screenrant.com/fantastic-four-first-steps-galactus-harsh-reality/",
+   "fuente": "screenrant.com · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": false,
+   "tam": "1650x825"
+  },
+  {
+   "id": "magneto-dofp-centinelas",
+   "archivo": "img/magneto-dofp-centinelas.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/04/president-revealing-sentinels-in-1973-in-x-men-days-of-future-past.jpg?q=49&fit=contain&w=1400&h=700&dpr=2",
+   "pagina": "https://screenrant.com/x-men-sentinels-movies-tv-shows-explained/",
+   "fuente": "screenrant.com · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": false,
+   "tam": "1400x700"
+  },
+  {
+   "id": "xavier",
+   "archivo": "img/xavier.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "strange-oficial",
+   "archivo": "img/strange-oficial.jpg",
+   "url": "https://cdn.marvel.com/content/2x/kta4640_comp_v194.1090.webp",
+   "pagina": "https://www.marvel.com",
+   "fuente": "marvel.com · reusado de 2026-12-escena-filtrada-strange-brand-new-day",
+   "pin": false,
+   "tam": "1634x832"
+  },
+  {
+   "id": "wanda-visionquest",
+   "archivo": "img/wanda-visionquest.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "reusada de 2026-11-p1-wandaverso-antes-de-doomsday (VisionQuest, escena poscréditos) · reusado de 2026-12-escena-filtrada-strange-brand-new-day",
+   "pin": true,
+   "tam": "2000x1125"
+  },
+  {
+   "id": "hulk-ruffalo",
+   "archivo": "img/hulk-ruffalo.jpg",
+   "url": "https://images.thedirect.com/media/article_full/ruffalohulks.jpg",
+   "pagina": "https://thedirect.com",
+   "fuente": "thedirect · reusado de 2026-12-escena-filtrada-strange-brand-new-day",
+   "pin": false,
+   "tam": "1280x720"
+  },
+  {
+   "id": "thor-stormbreaker-thanos",
+   "archivo": "img/thor-stormbreaker-thanos.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2023/12/gone-for-the-head-cropped.jpg",
+   "pagina": "https://screenrant.com/thor-avengers-infinity-war-story-complaints-beginning-op-ed/",
+   "fuente": "screenrant.com · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": false,
+   "tam": "1500x750"
+  },
+  {
+   "id": "thor-dorado",
+   "archivo": "img/thor-dorado.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "doom-detiene-stormbreaker",
+   "archivo": "img/doom-detiene-stormbreaker.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma del primer tráiler (10.6 s) · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "sentry-vacio",
+   "archivo": "img/sentry-vacio.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/02/sentry-floating-outside-avengers-tower-in-thunderbolts_.jpg?q=49&fit=contain&w=3200&h=1600&dpr=2",
+   "pagina": "https://screenrant.com/thunderbolts-characters-what-saw-in-void-explained/",
+   "fuente": "screenrant.com · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": false,
+   "tam": "3200x1600"
+  },
+  {
+   "id": "sentry-thunderbolts",
+   "archivo": "img/sentry-thunderbolts.jpg",
+   "url": "https://i.pinimg.com/originals/d9/d6/18/d9d61869ab9794f9e4772378aa284448.jpg",
+   "pagina": "https://www.pinterest.com/ideas/bob-reynolds-sentry/945099432879/",
+   "fuente": "pinterest.com · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true,
+   "tam": "2661x2661"
+  },
+  {
+   "id": "incursion",
+   "archivo": "img/incursion.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "loki-trono",
+   "archivo": "img/loki-trono.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2023/11/loki-sits-on-throne-at-end-of-multiverse-in-season-2-finale.jpg?q=50&fit=contain&w=1400",
+   "pagina": "https://screenrant.com",
+   "fuente": "screenrant.com · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": false,
+   "tam": "1400x700"
+  },
+  {
+   "id": "loki-trailer",
+   "archivo": "img/loki-trailer.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "doom-centinelas",
+   "archivo": "img/doom-centinelas.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial 2:18 · reusado de 2026-12-escena-filtrada-strange-brand-new-day",
+   "pin": true
+  },
+  {
+   "id": "doom-ejercito",
+   "archivo": "img/doom-ejercito.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "doom-comic-clasico",
+   "archivo": "img/doom-comic-clasico.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday",
+   "pin": true
+  },
+  {
+   "id": "kate-trailer",
+   "archivo": "img/kate-trailer.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "mystique-trailer",
+   "archivo": "img/mystique-trailer.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "steve-barba",
+   "archivo": "img/steve-barba.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-analisis-trailer-final-doomsday",
+   "pin": true
+  },
+  {
+   "id": "doom-mascara",
+   "archivo": "img/doom-mascara.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma del primer tráiler (12.0 s) · reusado de 2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "comic-siege-sentry-ares",
+   "archivo": "img/comic-siege-sentry-ares.jpg",
+   "url": "https://i.pinimg.com/originals/37/57/b3/3757b34b657f83b1c5e67ad017808d5a.jpg",
+   "pagina": "https://www.pinterest.com/pin/ares-vs-sentry-art-by-olivier-coipel",
+   "fuente": "Marvel Comics, Siege #2 (2010), arte de Olivier Coipel",
+   "pin": true,
+   "tam": "1265x1920"
+  },
+  {
+   "id": "comic-xmen-25",
+   "archivo": "img/comic-xmen-25.jpg",
+   "url": "https://i.ebayimg.com/images/g/uRsAAOSw42FnJroj/s-l1600.jpg",
+   "pagina": "https://www.ebay.com/",
+   "fuente": "Marvel Comics, X-Men #25 (1993), portada",
+   "pin": true,
+   "tam": "1123x1600"
+  },
+  {
+   "id": "comic-secret-wars-dios-emperador",
+   "archivo": "img/comic-secret-wars-dios-emperador.jpg",
+   "url": "https://pim-pro-com.s3.us-east-2.amazonaws.com/products/2/bscan_6abffdbf305081.36989104.jpg",
+   "pagina": "https://pim-pro-com.s3.us-east-2.amazonaws.com/",
+   "fuente": "Marvel Comics, Secret Wars #5 (2015), portada de Alex Ross",
+   "pin": true,
+   "tam": "702x1080"
+  },
+  {
+   "id": "comic-rey-de-las-runas",
+   "archivo": "img/comic-rey-de-las-runas.jpg",
+   "url": "https://comicbook.com/wp-content/uploads/sites/4/2025/07/Rune-King-Thor.jpg?w=1024",
+   "pagina": "https://comicbook.com/",
+   "fuente": "Marvel Comics, Thor (2004), Rey de las Runas vía ComicBook",
+   "pin": true,
+   "tam": "1024x576"
+  },
+  {
+   "id": "comic-avx-namor-wakanda",
+   "archivo": "img/comic-avx-namor-wakanda.jpg",
+   "url": "https://comicnewbies.com/wp-content/uploads/2015/02/phoenix-five-namor-destroys-wakanda-3.jpg",
+   "pagina": "https://comicnewbies.com/",
+   "fuente": "Marvel Comics, Avengers vs. X-Men (2012), Namor Fénix inunda Wakanda",
+   "pin": true,
+   "tam": "1272x1950"
+  },
+  {
+   "id": "doom-poster",
+   "archivo": "img/doom-poster.jpg",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "tam": "1086x1609"
+  },
+  {
+   "id": "loki-dios-historias",
+   "archivo": "img/loki-dios-historias.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2023/11/loki-god-of-stories-yggdrasil-multiversal-world-tree-loki-season-2-episode-6.jpg?q=49&fit=crop&w=825&dpr=2",
+   "pagina": "https://screenrant.com/loki-season-2-ending-explained/",
+   "fuente": "Loki T2 (Marvel/Disney+) vía Screen Rant",
+   "pin": true,
+   "tam": "1650x825"
+  },
+  {
+   "id": "loki-tva",
+   "archivo": "img/loki-tva.jpg",
+   "url": "https://ew.com/thmb/4Ez27qTZvIQFf4P6ZXDOA_zW1K4=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/Loki-Season-2-111023-1-46afee5625b6460fb5a9239c4e4167c8.jpg",
+   "pagina": "https://ew.com/tv/loki-season-2-finale-explained/",
+   "fuente": "Loki T2 (Marvel/Disney+) vía EW",
+   "pin": true,
+   "tam": "2000x1000"
+  },
+  {
+   "id": "sam-capitan",
+   "archivo": "img/sam-capitan.jpg",
+   "url": "https://m.media-amazon.com/images/M/MV5BYjdmOTRhMTctYmE2Ni00MDEwLThjMjUtOTAwNTI0Y2JmNGVkXkEyXkFqcGdeQXZ3ZXNsZXk@.jpg",
+   "pagina": "https://www.imdb.com/title/tt14513804/",
+   "fuente": "Captain America: Brave New World (Marvel) vía IMDb",
+   "pin": true,
+   "tam": "1291x726"
+  },
+  {
+   "id": "steve-peggy-baile",
+   "archivo": "img/steve-peggy-baile.jpg",
+   "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/steve-rogers-peggy-carter-avengers-endgame-1.jpg?w=1600&h=900&fit=crop",
+   "pagina": "https://www.murphysmultiverse.com/loki-endgame-steve-peggy-dance-explained/",
+   "fuente": "Avengers: Endgame (Marvel) vía CBR",
+   "pin": true,
+   "tam": "1600x900"
+  },
+  {
+   "id": "poster-sue-namor",
+   "archivo": "img/poster-sue-namor.jpg",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/invisible-woman-and-namor-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "tam": "1086x1609"
+  },
+  {
+   "id": "poster-mbaku-nightcrawler",
+   "archivo": "img/poster-mbaku-nightcrawler.jpg",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/m-baku-and-nightcrawler-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "tam": "1086x1609"
+  },
+  {
+   "id": "poster-redguardian-antman",
+   "archivo": "img/poster-redguardian-antman.jpg",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/red-guardian-and-ant-man-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "tam": "1086x1609"
+  },
+  {
+   "id": "poster-gambito-yelena",
+   "archivo": "img/poster-gambito-yelena.jpg",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/gambit-and-yelena-belova-in-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb",
+   "pin": true,
+   "tam": "1086x1609"
+  },
+  {
+   "id": "thor-sorprendido",
+   "archivo": "img/thor-sorprendido.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/thor-looking-surprised-in-avengers-doomsday.jpg",
+   "pagina": "https://screenrant.com/avengers-doomsday-thor-chris-hemsworth-mcu-problem/",
+   "fuente": "Tráiler de Avengers: Doomsday vía Screen Rant",
+   "pin": true,
+   "tam": "1920x1080"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "gma-doom-thor",
+   "url": "https://www.youtube.com/watch?v=Nbk56e-RyXk",
+   "nota": "clip oficial GMA 4-dic-2026 (resubida SuperNest)"
+  },
+  {
+   "id": "gma-doom-thor-b",
+   "url": "https://www.youtube.com/watch?v=KxGWJTenyak",
+   "nota": "mismo clip, resubida Cristoprime (sub. quemados?)"
+  },
+  {
+   "id": "endgame-mjolnir",
+   "url": "https://www.youtube.com/watch?v=5v0ZA47ZL8Y",
+   "nota": "Marvel Entertainment, clip oficial"
+  },
+  {
+   "id": "iw-cabeza",
+   "url": "https://www.youtube.com/watch?v=ocIqBALhehk",
+   "nota": "Infinity War, Thor vs Thanos"
+  },
+  {
+   "id": "strange-dormammu",
+   "url": "https://www.youtube.com/watch?v=DCrFkaZL254",
+   "nota": "Marvel Entertainment, clip oficial"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "doom-thor-gma",
+   "fuente": "gma-doom-thor",
+   "inicio": 19.5,
+   "fin": 27.5,
+   "tipo": "voz",
+   "nota": "Clip oficial GMA: Doom absorbe el rayo de Thor, lo envuelve y lo alza (zoom quita logo de la resubida)",
+   "crop": [
+    386,
+    140,
+    1147,
+    645
+   ]
+  },
+  {
+   "id": "doom-reed-gma",
+   "fuente": "gma-doom-thor",
+   "inicio": 29.5,
+   "fin": 36.0,
+   "tipo": "voz",
+   "zoom": 1.25,
+   "nota": "Clip oficial GMA: Reed le agarra el brazo a Doom, «¿hiciste esto?»"
+  },
+  {
+   "id": "steve-mjolnir",
+   "fuente": "endgame-mjolnir",
+   "inicio": 51.5,
+   "fin": 59.5,
+   "tipo": "voz",
+   "nota": "Endgame: Steve atrapa el Mjolnir; Thor, «¡lo sabía!»"
+  },
+  {
+   "id": "thanos-cabeza",
+   "fuente": "iw-cabeza",
+   "inicio": 134.0,
+   "fin": 142.0,
+   "tipo": "voz",
+   "nota": "Infinity War: «debiste apuntar a la cabeza» y el chasquido",
+   "crop": [
+    160,
+    145,
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "dormammu-bucle",
+   "fuente": "strange-dormammu",
+   "inicio": 35.0,
+   "fin": 43.0,
+   "tipo": "voz",
+   "nota": "Doctor Strange: «Dormammu, vengo a negociar»"
+  },
+  {
+   "id": "gma-completo",
+   "fuente": "gma-doom-thor",
+   "inicio": 0.0,
+   "fin": 42.0,
+   "tipo": "voz",
+   "nota": "Clip oficial GMA completo (42 s) para el TikTok de CCXP; delogo/negro tapan el logo, el recuadro y la barra de la resubida",
+   "delogo": [
+    [
+     70,
+     760,
+     430,
+     175
+    ],
+    [
+     1610,
+     795,
+     270,
+     140
+    ]
+   ],
+   "negro": [
+    [
+     0,
+     890,
+     1920,
+     190
+    ]
+   ],
+   "crop": [
+    0,
+    138,
+    1920,
+    752
+   ]
+  }
+ ],
+ "_nota": "Personajes: <id>-recorte.png hechos a mano con SAM/isnet (rembg) desde los pósters oficiales de personaje (18-nov-2026) o stills; no se regeneran con ./tl assets recortar (pin: respaldar)."
 }

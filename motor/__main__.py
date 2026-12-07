@@ -61,10 +61,10 @@ def main():
     p = cmd("regenerar", "reconstruye lo regenerable (assets, voz, render, miniaturas)", piezas=True)
     p.add_argument("--draft", action="store_true")
 
-    p = sp.add_parser("assets", help="fetch | cortar | agregar-img | verificar | respaldar | hoja")
-    p.add_argument("accion", choices=["fetch", "cortar", "agregar-img", "verificar", "respaldar", "hoja"])
+    p = sp.add_parser("assets", help="fetch | cortar | recortar | agregar-img | verificar | respaldar | hoja")
+    p.add_argument("accion", choices=["fetch", "cortar", "recortar", "agregar-img", "verificar", "respaldar", "hoja"])
     p.add_argument("video")
-    p.add_argument("args", nargs="*", help="cortar: ids · agregar-img: <id> <url> · hoja: <fuente>")
+    p.add_argument("args", nargs="*", help="cortar: ids · recortar: ids (sin fondo) · agregar-img: <id> <url> · hoja: <fuente>")
     p.add_argument("--pagina")
     p.add_argument("--fuente")
     p.add_argument("--pin", action="store_true")
@@ -149,6 +149,8 @@ def main():
             A.fetch(v)
         elif a.accion == "cortar":
             A.cortar(v, a.args or None, a.force)
+        elif a.accion == "recortar":
+            A.recortar(v, a.args or None, a.force)
         elif a.accion == "agregar-img":
             if len(a.args) != 2:
                 sys.exit("uso: ./tl assets agregar-img <video> <id> <url> [--pagina URL --fuente sitio --pin]")

@@ -1,9 +1,12 @@
 """Assets de un video desde assets/manifest.json (fuente de verdad; los archivos se ignoran en git).
 
 manifest.json
-  imagenes:      [{id, archivo: "img/<id>.<ext>", url, pagina, fuente, pin}]
+  imagenes:      [{id, archivo: "img/<id>.<ext>", url, pagina, fuente, pin, recorte?}]
+                 recorte: true | "hd" | "general" | "persona" | "anime" → assets/img/<id>-recorte.png sin fondo
+                 (hd por defecto; con origen: <id de otra imagen>, caja, punto, sam → ver recortar())
+                 (skill global remove-background; ./tl assets recortar). En el estilo: AS.img("<id>-recorte", alfa=True).
   fuentes_video: [{id, url}]                         → assets/video/<id>.mp4 (yt-dlp)
-  cortes:        [{id, fuente, inicio, fin, tipo: voz|voz-alt|broll, zoom?, vel?, bloque?, nota?}] → assets/video/cortes/<id>.mp4
+  cortes:        [{id, fuente, inicio, fin, tipo: voz|voz-alt|broll, zoom?, crop? [x,y,w,h], delogo?/negro? [[x,y,w,h]], vel?, bloque?, nota?}] → assets/video/cortes/<id>.mp4
 pin=true marca lo que no se puede volver a bajar (sin URL directa o fuente que puede desaparecer): ./tl assets respaldar.
 """
 import json
@@ -75,7 +78,7 @@ def fetch(v, solo_img=False):
     ok = fallo = 0
     for i in m["imagenes"]:
         out = v.dir / "assets" / i["archivo"]
-        if out.exists():
+        if out.exists() or i.get("origen"):  # con origen, el archivo lo genera recortar()
             continue
         if not i.get("url"):
             r = RESPALDO / v.slug / i["archivo"]
@@ -119,6 +122,13 @@ def cortar_uno(v, c):
         out.unlink()  # por si es un hardlink: no pisar el original
     zoom = c.get("zoom", 1.0) or 1.0
     vf = []
+    for x, y, w, h in c.get("delogo", []):  # [[x, y, w, h]] en px de la fuente: logos/marcas de resubidas, difuminados
+        vf.append(f"delogo=x={x}:y={y}:w={w}:h={h}")
+    for x, y, w, h in c.get("negro", []):  # [[x, y, w, h]]: tapa en negro (barras de progreso junto al letterbox)
+        vf.append(f"drawbox=x={x}:y={y}:w={w}:h={h}:color=black:t=fill")
+    if c.get("crop"):  # [x, y, w, h] en px de la fuente: para letterbox + logos donde «zoom» no alcanza
+        x, y, w, h = c["crop"]
+        vf.append(f"crop={w}:{h}:{x}:{y}")
     if zoom < -1:  # recorte centrado
         z = -zoom
         vf.append(f"crop=iw/{z}:ih/{z}:(iw-iw/{z})/2:(ih-ih/{z})/2")
@@ -138,6 +148,60 @@ def cortar_uno(v, c):
     subprocess.run(cmd + [str(out)], check=True)
     extra = f", ×{vel:g} → {(c['fin'] - c['inicio']) / vel:.1f} s" if vel != 1.0 else ""
     print(f"  ✓ {c['id']} ({c['fin'] - c['inicio']:.1f} s, {c.get('tipo', 'voz')}{extra})")
+
+
+RMBG = Path(CONFIG.get("rmbg", "~/.claude/skills/remove-background/scripts/rmbg")).expanduser()
+
+
+def recortar(v, ids=None, force=False):
+    """Recortes sin fondo (PNG con alfa) de las imágenes con `recorte` en el manifiesto.
+
+    Sin `origen`: img/<id>.jpg → img/<id>-recorte.png. Con `origen` (id de otra imagen, p. ej. un póster de
+    grupo): esa imagen → el `archivo` de la entrada. Modelo `hd` (por defecto): BiRefNet + SAM 2.1 en el
+    ejecutor remoto de la skill, con `caja` [x0,y0,x1,y1] y `punto` [x,y] (fracción 0-1) para elegir a UN
+    personaje y `sam: false` para usar solo la caja."""
+    imgs = {i["id"]: i for i in manifest(v)["imagenes"]}
+    pend = [i for i in imgs.values() if i.get("recorte") and (not ids or i["id"] in ids)]
+    if not pend:
+        return
+    if not RMBG.exists():
+        die(f"falta la skill remove-background ({RMBG}); instálala con jmfenixdev-skills/install.sh")
+    hd, n = [], 0
+    for i in pend:
+        o = imgs.get(i["origen"]) if i.get("origen") else i
+        if o is None:
+            print(f"  ✗ {i['id']}: origen «{i['origen']}» no está en el manifiesto")
+            continue
+        src = v.dir / "assets" / o["archivo"]
+        out = v.dir / "assets" / i["archivo"] if i.get("origen") else v.a_img / f"{i['id']}-recorte.png"
+        if not src.exists():
+            print(f"  ✗ {i['id']}: falta la imagen original (./tl assets fetch)")
+            continue
+        if out.exists() and not force and not ids and out.stat().st_mtime > src.stat().st_mtime:
+            continue
+        modelo = i["recorte"] if isinstance(i["recorte"], str) else "hd"
+        if modelo == "hd":
+            hd.append({"entrada": str(src), "salida": str(out), "caja": i.get("caja"), "punto": i.get("punto"),
+                       **({"sam": False} if i.get("sam") is False else {}), "_id": i["id"]})
+            continue
+        r = subprocess.run([str(RMBG), str(src), "-o", str(out), "--modelo", modelo], capture_output=True, text=True)
+        linea = (r.stdout.strip().splitlines() or [r.stderr.strip()])[-1]
+        print(f"  {'✓' if r.returncode == 0 else '⚠'} {i['id']} · {linea}")
+        n += 1
+    if hd:
+        tj = v.dir / "build" / "recortes-trabajos.json"
+        tj.parent.mkdir(parents=True, exist_ok=True)
+        tj.write_text(json.dumps(hd, ensure_ascii=False))
+        r = subprocess.run([str(RMBG), "--trabajos", str(tj)], capture_output=True, text=True)
+        res = [json.loads(x) for x in r.stdout.splitlines() if x.startswith("{")]
+        if not res:
+            print(f"  ✗ motor hd: {r.stderr.strip()[-400:]}")
+        for t, x in zip(hd, res):
+            ok = not (x.get("aviso") or x.get("error"))
+            info = x.get("error") or f"{x.get('tam')} · {x.get('modelo')} · {x.get('ejecutor')}"
+            print(f"  {'✓' if ok else '⚠'} {t['_id']} · {info}" + (f" · {x['aviso']}" if x.get("aviso") else ""))
+            n += 1
+    print(f"✓ {n} recortes (revísalos: manos, capas y armas; un aviso de borde = foto cortada, busca otra)")
 
 
 def cortar(v, ids=None, force=False):

@@ -70,6 +70,7 @@ Robert Pattinson. Edward de Crepúsculo. Batman. Y ahora, cero cero siete.
 
 - **Números y siglas en palabras**, como se dicen: «cero cero siete», «mil novecientos noventa y siete», «ge te a seis».
 - **Nombres propios:** si el TTS los dice mal, agrégalos a `video.json → "pronunciacion": [["Villeneuve", "Vilnév"]]`. Si el nombre volverá a salir en el canal, súbelo a `base/pronunciacion.json`. El texto en pantalla y la alineación siguen usando la forma original.
+- **No abras una frase con «Hulk».** Al inicio de la frase el TTS a veces lo dice mal aunque exista la regla «Hólk». Pon algo antes: «Y Hulk…», «Pero Hulk…», «El Hulk de Ruffalo…».
 - **Frases cortas.** El remate va al final de la línea.
 - **Signos de interrogación y exclamación** completos: el TTS los entona.
 

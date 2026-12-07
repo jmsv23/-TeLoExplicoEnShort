@@ -2,7 +2,7 @@
  "titulo": "Todos los Personajes de Avengers: Doomsday, del Más Débil al Más PODEROSO",
  "fecha": "2026-12-04",
  "formato": "largo+short",
- "estilo": "comic",
+ "estilo": "ranking",
  "voz": null,
  "serie": "ranking-de-poder",
  "piezas": [
@@ -13,19 +13,192 @@
   {
    "id": "short-01",
    "tipo": "short",
-   "slug": null
+   "slug": "thor-no-entra-top-3"
+  },
+  {
+   "id": "tiktok-01",
+   "tipo": "short",
+   "slug": "ccxp-doom",
+   "plataforma": "tiktok"
   }
  ],
- "musica": {},
- "pronunciacion": [],
+ "musica": {
+  "tema": "ranking-tema.wav",
+  "fondo": "ranking-fondo.wav",
+  "largo": {
+   "fondo_desde": "reglas",
+   "fondo_offset": -1.0,
+   "tema_entra": "tras_primer_clip",
+   "tema_desde": 0.0,
+   "gain_tema": -13,
+   "gain_fondo": -16,
+   "gain_cierre": -13
+  },
+  "short": {
+   "tema_desde": "final",
+   "gain": -12,
+   "fade_in": 0.4,
+   "fade_out": 2.0
+  }
+ },
+ "pronunciacion": [
+  [
+   "Mobius",
+   "Móbius"
+  ],
+  [
+   "Peggy Carter",
+   "Pégui Cárter"
+  ],
+  [
+   "Peggy",
+   "Pégui"
+  ],
+  [
+   "Wolverine",
+   "Uólverin"
+  ],
+  [
+   "Deadpool",
+   "Dédpul"
+  ],
+  [
+   "Punisher",
+   "Pánisher"
+  ],
+  [
+   "Jon Bernthal",
+   "Yon Bérnzal"
+  ],
+  [
+   "Chris Pratt",
+   "Cris Prat"
+  ],
+  [
+   "Mark Ruffalo",
+   "Mark Rúfalo"
+  ],
+  [
+   "Owen Wilson",
+   "Óuen Uílson"
+  ],
+  [
+   "Yggdrasil",
+   "Ígdrasil"
+  ],
+  [
+   "Mystique",
+   "Mistík"
+  ],
+  [
+   "Siege",
+   "Sích"
+  ],
+  [
+   "Sue Storm",
+   "Su Storm"
+  ],
+  [
+   "Sue",
+   "Su"
+  ],
+  [
+   "Cassie",
+   "Cási"
+  ],
+  [
+   "Scott",
+   "Scot"
+  ],
+  [
+   "Stature",
+   "Státur"
+  ],
+  [
+   "Attuma",
+   "Atúma"
+  ],
+  [
+   "Charles Xavier",
+   "Chárls Xávier"
+  ],
+  [
+   "Anthony Russo",
+   "Ántoni Rúso"
+  ],
+  [
+   "James Mack",
+   "Yéims Mak"
+  ],
+  [
+   "Comic Basics",
+   "Cómic Béisiks"
+  ],
+  [
+   "The Direct",
+   "Da Dairéct"
+  ],
+  [
+   "Syfy",
+   "Sáifai"
+  ],
+  [
+   "Forbes",
+   "Fórbs"
+  ],
+  [
+   "CCXP",
+   "ce ce equis pe"
+  ],
+  [
+   "Red Guardian",
+   "Red Gárdian"
+  ],
+  [
+   "US Agent",
+   "Iú És Éiyent"
+  ],
+  [
+   "John Walker",
+   "Yon Uóker"
+  ],
+  [
+   "Kate Bishop",
+   "Kéit Bíshop"
+  ],
+  [
+   "Yelena Belova",
+   "Yeléna Belóva"
+  ],
+  [
+   "Natasha Romanoff",
+   "Natásha Románof"
+  ],
+  [
+   "Nightcrawler",
+   "Náitcróler"
+  ],
+  [
+   "VisionQuest",
+   "Víshon Kuést"
+  ]
+ ],
  "estado": {
-  "investigacion": null,
-  "brief": null,
-  "guion": null,
-  "assets": null,
-  "voz": null,
-  "montaje": null,
-  "entrega": null,
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "largo": "hecho",
+   "short-01": "hecho",
+   "tiktok-01": "hecho"
+  },
+  "montaje": {
+   "largo": "hecho",
+   "short-01": "hecho",
+   "tiktok-01": "hecho"
+  },
+  "entrega": "hecho",
   "publicado": null
  },
  "youtube": {}

@@ -101,7 +101,10 @@ def qa(v, piezas=None, hojas=True):
             errores.append(f"{p}: no hay render final (./tl render {v.slug} {p})")
             continue
         d = dur(fin)
-        if v.vertical(p) and d > lim["short_max"]:
+        if v.pieza(p).get("plataforma") == "tiktok":  # pieza solo para TikTok: sin límite de Shorts (TikTok admite hasta 10 min)
+            if d > 600:
+                errores.append(f"{p}: dura {d:.1f} s (máximo 10 min en TikTok)")
+        elif v.vertical(p) and d > lim["short_max"]:
             errores.append(f"{p}: dura {d:.1f} s (máximo de un Short: {lim['short_max']} s)")
         elif v.vertical(p) and d > lim.get("short_objetivo", 45):
             avisos.append(f"{p}: dura {d:.1f} s (objetivo de un Short: 20-{lim.get('short_objetivo', 45)} s, ver base/guion/REGLAS.md)")
@@ -236,6 +239,7 @@ def regenerar(v, piezas=None, draft=False):
     from .voz import cmd_audio, cmd_master, cmd_words
     A.fetch(v)
     A.cortar(v)
+    A.recortar(v)
     for p in v.seleccion(piezas):
         cmd_audio(v, p)
         cmd_words(v, p)

@@ -34,7 +34,7 @@ Los **perfiles** (`videos/2026-11-p3-perfiles-doomsday`) son sus Shorts alimenta
 
 ## Pendiente de decidir antes del guion
 
-- **Estilo:** queda `comic` provisional, por la continuidad con Doomsday y para llegar al lunes. La sección pide un look propio que sirva para DC y Dragon Ball (`nuevo-estilo`, a partir de las miniaturas de Tony y la ficha con barras de poder del borrador de perfiles). Decide si este primero ya estrena el estilo de la serie.
+- **Estilo:** `ranking`, el estilo propio de la sección (aprobado el 4-dic-2026). Marca las imágenes de personajes con `"recorte"` en el manifiesto y corre `./tl assets recortar`.
 - **Short-01:** el perfil o la sorpresa del ranking («Thor no entra al top 3»). Si es un perfil, puede salir de p3.
 
 ## Dónde está la investigación ya hecha

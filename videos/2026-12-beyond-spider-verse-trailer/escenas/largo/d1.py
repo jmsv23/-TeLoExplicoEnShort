@@ -1,0 +1,43 @@
+from esc_largo._k import toma, clipsc, tag
+
+
+def build(S):
+    s = S.scene(S.t0, bg="rojo", enter="cut")
+    toma(s, "po", "papa-ojos", S.peek("normalmente abre con golpes"))
+    s.text("pr", "LA PROMESA", "ttl", "amarillo", 960, 900, s.start + 0.1, size=170, rot=-4, misreg=True)
+
+    s = S.scene(S.w("normalmente abre con golpes"), bg="multi", enter="whip")
+    toma(s, "pe", "pelea", S.peek("Este abre con un bebé"))
+    s.text("go", "GOLPES", "ono", "amarillo", 960, 900, s.start + 0.1, size=110, rot=-4)
+    s = S.scene(S.w("Este abre con un bebé"), bg="papel", enter="cut")
+    toma(s, "be", "bebe", S.peek("Es Miles recién nacido"))
+    s.text("ub", "UN BEBÉ", "ttl", "papel", 960, 900, s.start + 0.1, size=160, rot=-4, misreg=True)
+    tag(s, "C", s.start + 0.25)
+    s = S.scene(S.w("Es Miles recién nacido"), bg="multi", enter="cut")
+    toma(s, "bn", "bebe", S.peek("Luego Miles de niño"), zoom=1.2)
+    s = S.scene(S.w("Luego Miles de niño"), bg="multi", enter="cut")
+    toma(s, "nr", "nino-rie", S.peek("Y luego Miles hoy"))
+    s = S.scene(S.w("Y luego Miles hoy"), bg="rojo", enter="whip")
+    toma(s, "aa", "abrazo-atardecer", S.peek("frente con frente"))
+    s.text("mh", "MILES, HOY", "kw", "papel", 960, 900, s.start + 0.1, size=110, rot=-3)
+    s = S.scene(S.w("frente con frente"), bg="multi", enter="cut")
+    toma(s, "fe", "familia-escalera", S.clip(0)["start"])
+
+    s, c = clipsc(S, 0)
+
+    s = S.scene(S.w("Una historia diferente"), bg="multi", enter="cut")
+    toma(s, "ap", "abrazo-puente", S.peek("Guarda esa frase"))
+    s.text("ud", "UNA HISTORIA DIFERENTE", "ttl", "amarillo", 1060, 880, s.start + 0.1, size=140, rot=-4, misreg=True)
+    s = S.scene(S.w("Guarda esa frase"), bg="rojo", enter="whip")
+    toma(s, "nc", "nino-cara", S.peek("Jeff le promete"))
+    s.sello("gu", "GUÁRDALA", 960, 900, s.start + 0.1, color="rojo", rot=-4, size=100)
+    s = S.scene(S.w("Jeff le promete"), bg="multi", enter="cut")
+    toma(s, "fe", "familia-escalera", S.peek("que va a escribir"))
+    s = S.scene(S.w("que va a escribir"), bg="rojo", enter="cut")
+    toma(s, "mo", "miles-ojos", S.peek("Y Miguel se pasó"))
+    s.text("sh", "SU PROPIA HISTORIA", "kw", "amarillo", 960, 900, s.start + 0.1, size=110, rot=-3)
+    s = S.scene(S.w("Y Miguel se pasó"), bg="tinta", enter="whip")
+    toma(s, "mc", "miguel-cara", S.peek("que su historia ya está escrita"))
+    s = S.scene(S.w("que su historia ya está escrita"), bg="multi", enter="cut")
+    toma(s, "mp", "miguel-portales", S.t1)
+    s.text("ye", "YA ESTÁ ESCRITA", "ttl", "papel", 960, 900, s.start + 0.1, size=165, rot=-4, misreg=True)

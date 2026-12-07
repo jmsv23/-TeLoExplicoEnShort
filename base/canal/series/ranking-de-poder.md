@@ -67,7 +67,9 @@ Corrida de youtube-trends: `~/.cache/youtube-trends/runs/teloexplicoenshort/2026
 - Las hazañas de los cómics llevan el rótulo «EN LOS CÓMICS».
 - Lo que se dice de la película es **CONFIRMADO** solo si se vio en los tráileres o en el anuncio oficial. Si no, es TEORÍA o FILTRACIÓN.
 
-**Miniatura** (la misma composición en todos los videos):
+**Estilo:** `ranking` (`estilos/ranking/ESTILO.md`), exclusivo de esta sección. Los recortes se hacen con `./tl assets recortar <video>` (skill global `remove-background`).
+
+**Miniatura** (la misma composición en todos los videos; plantilla `estilos/ranking/miniatura-catalogo.html`):
 - Fondo claro.
 - De 3 a 5 personajes en columnas, con fotogramas reales recortados.
 - El nombre arriba, con una palabra subrayada.
