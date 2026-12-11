@@ -1,0 +1,75 @@
+"""CAP. 8 · 1994-2026 · El cine: Culp, McMahon, Kebbell… y RDJ (Russo, clip «Yo soy Doom», LECTURA y TEORÍA)."""
+from esc_largo._k import tag, still, cap_anio, clipsc, tv, RET, FULL
+
+
+def build(S):
+    cap_anio(S, "1994 → 2026", "El cine", bg="tinta", n=8)
+    t = S.w("durante treinta años")
+    s = S.scene(t, bg="ceniza", enter="whip")
+    s.text("30", "30 AÑOS SIN ACERTARLE", "ttl", "papel", 960, 540, t + 0.05, size=120, rot=-4, misreg=True, zoom=True)
+
+    s = S.scene(S.w("El primer Doom de carne"), bg="papel", enter="pageflip")
+    tag(s, "C", s.start + 0.1)
+    still(s, "cu", "culp-doom-1994", (120, 120, 1100, 610), s.start + 0.05, frm="L", pos="50% 40%", label="JOSEPH CULP · 1994", kb=S.peek("En dos mil cinco"), scale=1.1)
+    t = S.w("nunca se estrenó")
+    s.sello("ne", "NUNCA SE ESTRENÓ", 1540, 400, t, color="rojo", rot=-8, size=76)
+    s.sfx("stamp", t, -3)
+
+    s = S.scene(S.w("En dos mil cinco"), bg="ciencia", enter="whip", color="ciencia")
+    still(s, "mm", "mcmahon-doom-2005", (120, 100, 1150, 650), s.start + 0.05, frm="L", pos="50% 35%", label="JULIAN McMAHON · 2005", kb=S.peek("En dos mil quince"))
+    t = S.w("un empresario multimillonario")
+    s.text("em", "EMPRESARIO", "kw", "amarillo", 1560, 260, t, size=90, rot=-4)
+    t = S.w("tormenta cósmica")
+    s.text("tc", "¡TORMENTA CÓSMICA!", "ono", "papel", 1500, 860, t, rot=-6)
+
+    s = S.scene(S.w("En dos mil quince"), bg="tinta", enter="ink")
+    still(s, "kb", "kebbell-doom-2015", (120, 100, 1200, 600), s.start + 0.05, frm="L", pos="60% 40%", label="TOBY KEBBELL · 2015", kb=S.peek("Ninguno tuvo"))
+    t = S.w("un programador")
+    s.text("pg", "PROGRAMADOR", "kw", "ciencia", 1560, 300, t, size=90, rot=-4)
+    t = S.w("otra dimensión")
+    s.text("od", "OTRA DIMENSIÓN", "kw", "multi", 1500, 840, t, size=80, rot=-3)
+
+    s = S.scene(S.w("Ninguno tuvo"), bg="rojo", enter="cut")
+    for k, (iid, x) in enumerate([("culp-doom-1994", 80), ("mcmahon-doom-2005", 680), ("kebbell-doom-2015", 1280)]):
+        still(s, f"tr{k}", iid, (x, 120, 560, 380), s.start + 0.05 + 0.15 * k, frm="B", rot=(-3 + 3 * k), pos="55% 40%")
+    s.text("x1", "✕ LA MADRE", "kw", "papel", 480, 640, s.start + 0.8, size=70, rot=-3)
+    t = S.w("Ni la magia")
+    s.text("x2", "✕ LA MAGIA", "kw", "papel", 1440, 640, t, size=70, rot=-3)
+    t = S.w("Ni el Tíbet")
+    s.text("x3", "✕ EL TÍBET", "kw", "papel", 480, 840, t, size=70, rot=-3)
+    t = S.w("Ni a Latveria")
+    s.text("x4", "✕ LATVERIA", "kw", "papel", 1440, 840, t, size=70, rot=-3)
+
+    s = S.scene(S.w("Y en julio"), bg="doom", enter="ink", color="doom")
+    tag(s, "C", s.start + 0.1)
+    tv(s, "cc", 25.2, s.start + 0.02, S.peek("Los directores") - s.start + 0.2, src=RET, tag_txt="COMIC-CON 2024")
+    t = S.w("se reveló como el nuevo")
+    s.text("nd", "EL NUEVO DOCTOR DOOM", "ttl", "amarillo", 960, 960, t, size=110, rot=-4, misreg=True)
+
+    s = S.scene(S.w("Los directores"), bg="tinta", enter="cut")
+    tag(s, "C", s.start + 0.1)
+    still(s, "sv", "doom-salon-verde", FULL, s.start + 0.02, kb=S.clip(0)["start"], scale=1.2, pos="50% 45%")
+    s.cinta("ru", "LOS HERMANOS RUSSO", color="rojo", top=120, rot=-4, at=s.start + 0.2, left=-60)
+    t = S.w("una pérdida trágica")
+    s.globo("pt", "«UNA PÉRDIDA TRÁGICA»", 1080, 620, 760, 190, t - 0.2, size=56)
+    t = S.w("muy oscura y antigua")
+    s.globo("mo", "«MAGIA MUY OSCURA Y ANTIGUA»", 120, 640, 860, 200, t - 0.3, size=56)
+    t = S.w("una figura herida")
+    s.text("fh", "UNA FIGURA HERIDA", "ttl", "amarillo", 960, 930, t, size=110, rot=-4, misreg=True)
+
+    s, c = clipsc(S, 0, bg="doom", cap="«YO SOY DOOM»", cap_at=0.6, tag_txt="SPOT OFICIAL")
+
+    s = S.scene(S.w("Es nuestra lectura"), bg="papel", enter="halftone")
+    tag(s, "L", s.start + 0.1)
+    still(s, "a64", "comic-ff-annual2-portada", (140, 100, 560, 880), s.start + 0.05, frm="L", rot=-3, label="1964")
+    still(s, "a26", "doom-poster", (1220, 100, 560, 880), s.start + 0.25, frm="R", rot=3, label="2026", pos="50% 30%")
+    t = S.w("se parece al de")
+    s.text("eq", "¡SE PARECEN!", "ttl", "rojo", 960, 540, t, size=110, rot=-6, misreg=True)
+    s = S.scene(S.w("Y la teoría más fuerte"), bg="multi", enter="ink", color="multi")
+    tag(s, "T", s.start + 0.1)
+    still(s, "cy", "comic-cynthia-bruja", FULL, s.start + 0.02, kb=S.t1, scale=1.15, pos="50% 30%")
+    t = S.w("es su madre")
+    s.text("sm", "¿SU MADRE?", "ttl", "amarillo", 960, 920, t, size=160, rot=-5, misreg=True, zoom=True)
+    s.sfx("braam", t, -5)
+    t = S.w("Como en el cómic")
+    s.cap("ce", "COMO EN EL CÓMIC DE 1964", t, left=60, top=60, width=900)

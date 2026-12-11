@@ -1,0 +1,47 @@
+"""TEORÍA 6 · Tobey muere en la apertura (FILTRACIÓN) + Joe Russo (CONFIRMADO). Incursión explicada. Medidor 3."""
+from esc_largo._k import tag, tv, fz, still, titulo, medidor, REF, DYW, LEFT, RIGHT
+
+
+def build(S):
+    s = S.scene(S.t0, bg="tinta", enter="cut")
+    fz(s, "ap", REF, 575, at=None, kb=S.peek("Y una filtración"), scale=1.15)
+    titulo(s, 6, "TOBEY MUERE EN LA APERTURA", S.t0 + 0.2)
+    t = S.w("Joe Russo")
+    s.cap("jr", "JOE RUSSO, CODIRECTOR", t, left=60, top=60, width=700)
+    t = S.w("lo más alto en juego")
+    s.text("aj", "«LO MÁS ALTO EN JUEGO»", "kw", "amarillo", 960, 760, t, size=80, rot=-3)
+    tag(s, "C", t + 0.3)
+    s = S.scene(S.w("Y una filtración"), bg="rojo", enter="cut")
+    fz(s, "tb", REF, 548, at=None, kb=S.peek("Primero"), scale=1.15, pos="60% 50%")
+    tag(s, "F", s.start + 0.1)
+    t = S.w("dice qué es")
+    s.text("qe", "¿QUÉ ES?", "ttl", "amarillo", 960, 930, t, size=150, rot=-5)
+
+    s = S.scene(S.w("Primero"), bg="multi", enter="cut", color="multi")
+    fz(s, "in", REF, 565, at=None, kb=S.peek("Según la filtración"), scale=1.12)
+    t = S.w("incursión")
+    s.cinta("ci", "INCURSIÓN", color="multi", top=120, rot=-4, at=t)
+    t = S.w("dos universos chocan")
+    s.text("ch", "¡CRASH!", "ono", "amarillo", 1450, 860, t, rot=-6)
+    s.shake("in", t + 0.1)
+    t = S.w("destruir uno")
+    s.sello("du", "DESTRUIR UNO PARA SALVAR EL OTRO", 960, 700, t, color="rojo", rot=-5, size=58)
+
+    s = S.scene(S.w("Según la filtración"), bg="rojo", enter="whip")
+    fz(s, "t1", REF, 548, LEFT, at=None, frm="L", pos="65% 40%")
+    tag(s, "F", s.start + 0.1)
+    tv(s, "dw", DYW, 43.0, s.start + 0.3, S.peek("Si es cierto") - s.start - 0.1, box=RIGHT, frm="R", pos="50% 50%")
+    t = S.w("junto a Wolverine")
+    t = S.w("destruye su mundo")
+    s.text("dm", "SU MUNDO SE DESTRUYE", "kw", "amarillo", 960, 960, t, size=80, rot=-3)
+
+    s = S.scene(S.w("Si es cierto"), bg="tinta", enter="cut")
+    fz(s, "ll", REF, 645, at=None, kb=S.peek("Medidor de pistas"), scale=1.15)
+    t = S.w("despedida de Tobey")
+    s.text("dt", "LA DESPEDIDA DE TOBEY", "kw", "papel", 960, 160, t, size=90, rot=-3)
+    t = S.w("no confirmación")
+    s.sello("nc", "SIN CONFIRMAR", 960, 930, t, color="rojo", rot=-6, size=90)
+    t = S.w("Medidor de pistas")
+    s = S.scene(t, bg="papel", enter="pageflip")
+    fz(s, "ta", REF, 650, (60, 160, 1000, 640), at=t + 0.02, frm="L", rot=-3)
+    medidor(s, "m6", 3, t + 0.1)

@@ -1,0 +1,174 @@
+{
+ "imagenes": [
+  {
+   "id": "rdr2-portada",
+   "archivo": "img/rdr2-portada.jpg",
+   "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/library_600x900_2x.jpg",
+   "pagina": "https://store.steampowered.com/app/1174180",
+   "fuente": "Steam",
+   "pin": false,
+   "tam": "600x900"
+  },
+  {
+   "id": "gow2018-portada",
+   "archivo": "img/gow2018-portada.jpg",
+   "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/library_600x900_2x.jpg",
+   "pagina": "https://store.steampowered.com/app/1593500",
+   "fuente": "Steam",
+   "pin": false,
+   "tam": "600x900"
+  },
+  {
+   "id": "clair-obscur-portada",
+   "archivo": "img/clair-obscur-portada.jpg",
+   "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1903340/library_600x900_2x.jpg",
+   "pagina": "https://store.steampowered.com/app/1903340",
+   "fuente": "Steam",
+   "pin": false,
+   "tam": "600x900"
+  },
+  {
+   "id": "clair-obscur-keyart",
+   "archivo": "img/clair-obscur-keyart.jpg",
+   "url": "https://cdn.displate.com/assets-static-prod.displate.com/next-assets/public/images/clair-obscur/hero-banner.jpg",
+   "pagina": "https://displate.com/licensed/clair-obscur-expedition-33",
+   "fuente": "Displate",
+   "pin": true,
+   "tam": "1920x1080"
+  },
+  {
+   "id": "zelda-oot-remake-keyart",
+   "archivo": "img/zelda-oot-remake-keyart.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/ocarina-of-time-remake-key-art.jpg",
+   "pagina": "https://screenrant.com/zelda-ocarina-of-time-christmas-release",
+   "fuente": "ScreenRant",
+   "pin": false,
+   "tam": "1920x1080"
+  },
+  {
+   "id": "lucia-bar",
+   "archivo": "img/lucia-bar.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": null,
+   "pin": true,
+   "nota": "reusado de 2026-11-evolucion-del-gta (oficial de Rockstar)"
+  },
+  {
+   "id": "vi-cover",
+   "archivo": "img/vi-cover.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": null,
+   "pin": true,
+   "nota": "reusado de 2026-11-evolucion-del-gta (oficial de Rockstar)"
+  },
+  {
+   "id": "vi-keyart",
+   "archivo": "img/vi-keyart.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": null,
+   "pin": true,
+   "nota": "reusado de 2026-11-evolucion-del-gta (oficial de Rockstar)"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "tga-goty",
+   "url": "https://www.youtube.com/watch?v=A5RCZHIkXuM"
+  },
+  {
+   "id": "tga-actuacion",
+   "url": "https://www.youtube.com/watch?v=ZZ_xCGV4sYg"
+  },
+  {
+   "id": "tga-direccion",
+   "url": "https://www.youtube.com/watch?v=qN86djNmFwI"
+  },
+  {
+   "id": "gta6-tr1",
+   "url": "https://www.youtube.com/watch?v=QdBZY2fkU-0"
+  },
+  {
+   "id": "gta6-tr2",
+   "url": "https://www.youtube.com/watch?v=VQRLujxTm3c"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "vi-entrada",
+   "fuente": "gta6-tr1",
+   "inicio": 72.0,
+   "fin": 77.0,
+   "tipo": "broll",
+   "zoom": -1.33,
+   "nota": "Jason y Lucía entran armados"
+  },
+  {
+   "id": "vi-aereo",
+   "fuente": "gta6-tr2",
+   "inicio": 6.0,
+   "fin": 12.0,
+   "tipo": "broll",
+   "zoom": -1.33,
+   "nota": "Vice City desde el aire"
+  },
+  {
+   "id": "goty-escenario",
+   "fuente": "tga-goty",
+   "inicio": 0.0,
+   "fin": 2.8,
+   "tipo": "broll",
+   "nota": "escenario con GAME OF THE YEAR en pantalla"
+  },
+  {
+   "id": "goty-festejo",
+   "fuente": "tga-goty",
+   "inicio": 12.0,
+   "fin": 19.0,
+   "tipo": "broll",
+   "nota": "equipo de Rockstar se abraza en la butaca al ganar GOTY"
+  },
+  {
+   "id": "goty-ovacion",
+   "fuente": "tga-goty",
+   "inicio": 35.0,
+   "fin": 38.0,
+   "tipo": "broll",
+   "nota": "plano abierto del escenario y el público"
+  },
+  {
+   "id": "goty-trofeo",
+   "fuente": "tga-goty",
+   "inicio": 48.0,
+   "fin": 53.0,
+   "tipo": "broll",
+   "nota": "Rockstar en el escenario con el trofeo"
+  },
+  {
+   "id": "manni-butaca",
+   "fuente": "tga-actuacion",
+   "inicio": 12.0,
+   "fin": 16.5,
+   "tipo": "broll",
+   "nota": "Manni L. Perez (vestido gris) celebra en la butaca; identidad confirmada por el rótulo oficial en 1:12"
+  },
+  {
+   "id": "manni-ovacion",
+   "fuente": "tga-actuacion",
+   "inicio": 43.0,
+   "fin": 49.0,
+   "tipo": "broll",
+   "nota": "público aplaudiendo de pie"
+  },
+  {
+   "id": "manni-trofeo",
+   "fuente": "tga-actuacion",
+   "inicio": 51.0,
+   "fin": 55.5,
+   "tipo": "broll",
+   "nota": "Manni L. Perez en el escenario con el trofeo"
+  }
+ ]
+}

@@ -146,7 +146,12 @@
    "short-03": "hecho"
   },
   "entrega": "hecho",
-  "publicado": null
+  "publicado": "2026-12-11"
  },
- "youtube": {}
+ "youtube": {
+  "largo": "https://youtu.be/h8n1mDza5-M",
+  "short-01": "https://youtu.be/yTiEj_eo9tY",
+  "short-02": "https://youtu.be/nja5Z6Ookno",
+  "short-03": "https://youtu.be/YPa_cSrd7t0"
+ }
 }

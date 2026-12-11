@@ -1,0 +1,51 @@
+"""TEORÍA 3 · Doom = variante de Tony. Cómics (Demon in an Armor, Infamous Iron Man) y Feige lo desmiente. Cierra el bucle 2. Medidor 0."""
+from esc_largo._k import tag, tv, fz, still, titulo, medidor, REF, TRO, LEFT, RIGHT
+
+
+def build(S):
+    s = S.scene(S.t0, bg="ciencia", enter="whip", color="ciencia")
+    fz(s, "tn", REF, 440, at=None, kb=S.peek("Si Robert"), scale=1.12)
+    titulo(s, 3, "DOOM ES TONY STARK", S.t0 + 0.2)
+    t = S.w("favorita de internet")
+    s.text("fi", "LA FAVORITA DE INTERNET", "kw", "amarillo", 960, 160, t, size=86, rot=-3)
+    s = S.scene(S.w("Si Robert"), bg="doom", enter="cut", color="doom")
+    fz(s, "dt", REF, 300, LEFT, at=None, frm="L", pos="50% 40%")
+    fz(s, "dd", REF, 305, RIGHT, at=S.peek("hace de Doom"), frm="R")
+    t = S.w("de otro universo")
+    s.text("ou", "¿EL MISMO?", "ttl", "amarillo", 960, 540, t, size=170, rot=-5, misreg=True)
+    s.sfx("bam", t, -6)
+
+    s = S.scene(S.w("Los cómics le dan"), bg="papel", enter="pageflip")
+    tag(s, "K", s.start + 0.1, x=960, y=90)
+    still(s, "da", "demon-armor-portada.jpg", (200, 160, 600, 860), s.start + 0.1, frm="L", rot=-3, pos="50% 30%")
+    t = S.w("intercambian mentes")
+    s.text("im", "CAMBIAN DE MENTE", "kw", "rojo", 500, 960, t, size=70, rot=-3)
+    t = S.w("Infamous Iron Man")
+    still(s, "ii", "infamous-iron-man-portada.jpg", (1120, 160, 600, 860), t - 0.2, frm="R", rot=3, pos="50% 20%")
+    t = S.w("traje de Iron Man")
+    s.text("ti", "DOOM ES IRON MAN", "kw", "doom", 1420, 960, t, size=70, rot=3)
+    s.sfx("pageflip", t, -6)
+
+    s = S.scene(S.w("Pero aquí cerramos"), bg="tinta", enter="cut")
+    still(s, "fg", "feige-rdj.jpg", (0, 0, 1920, 1080), None, kb=S.peek("Y los hermanos"), frm="B", pos="70% 30%")
+    t = S.w("ya desmintió")
+    s.sello("xd", "DESMENTIDA", 600, 300, t, color="rojo", rot=-8, size=130)
+    s.sfx("slam", t, -4)
+    t = S.w("Kevin Feige")
+    s.cap("kf", "KEVIN FEIGE", t, left=60, top=60, width=420)
+    t = S.w("Es Victor von Doom")
+    s.text("vd", "«ES VICTOR VON DOOM»", "kw", "amarillo", 560, 660, t - 0.2, size=84, rot=-3)
+    tag(s, "C", t + 0.3, x=1650, y=980)
+
+    s = S.scene(S.w("Y los hermanos"), bg="doom", enter="cut", color="doom")
+    fz(s, "ds", TRO, 25.0, at=None, kb=S.peek("Medidor de pistas"), scale=1.12)
+    t = S.w("completamente distinta")
+    s.text("cd", "«COMPLETAMENTE DISTINTA»", "kw", "amarillo", 960, 930, t - 0.4, size=80, rot=-3)
+
+    s = S.scene(S.w("Medidor de pistas"), bg="papel", enter="pageflip")
+    still(s, "ii2", "infamous-iron-man-portada.jpg", (180, 120, 560, 840), None, frm="L", rot=-3, pos="50% 20%")
+    medidor(s, "m3", 0, s.start + 0.2, x=900, y=200)
+    t = S.w("Marvel la mató")
+    s.text("lm", "MARVEL LA MATÓ", "kw", "rojo", 1230, 620, t, size=90, rot=-3)
+    t = S.w("Doom sí fue Iron Man")
+    s.text("sf", "…PERO DOOM SÍ FUE IRON MAN", "kw", "doom", 1230, 820, t - 0.3, size=62, rot=2)

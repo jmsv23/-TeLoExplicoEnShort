@@ -1,0 +1,28 @@
+from esc_short_01._k import tag, fz, GMA, BIG
+
+
+def build(S):
+    s = S.scene(S.t0, bg="rojo", enter="cut")
+    fz(s, "mx", GMA, 16.0, at=S.t0 + 0.02, kb=S.peek("Rondador"), pos="50% 50%", scale=1.18)
+    tag(s, "R", S.t0 + 0.05)
+    s.text("ex", "EN X LO DESTROZAN", "kw", "amarillo", 540, 1560, S.t0 + 0.1, size=84, rot=-3)
+    t = S.w("fondo falso")
+    s.sello("ff", "FONDO FALSO", 540, 1700, t, color="rojo", rot=-7, size=100)
+    t = S.w("todo gris")
+    s.sello("tg", "TODO GRIS", 540, 560, t, color="ceniza", rot=5, size=100)
+    s = S.scene(S.w("Rondador"), bg="tinta", enter="cut")
+    fz(s, "rn", GMA, 24.6, at=s.start + 0.02, kb=S.peek("Pero ojo"), pos="55% 50%", scale=1.25)
+    t = S.w("casi ni se ve")
+    s.text("rd", "¿Y RONDADOR?", "ttl", "amarillo", 540, 1620, t - 0.4, size=130, rot=-5, misreg=True)
+    s = S.scene(S.w("Pero ojo"), bg="heroe", enter="halftone", color="heroe")
+    fz(s, "tvv", GMA, 9.5, (90, 520, 900, 520), at=s.start + 0.02, kb=S.peek("Se ve mal"), frm="L", pos="45% 50%")
+    tag(s, "C", s.start + 0.05)
+    t = S.w("grabación de la tele")
+    s.text("gt", "GRABACIÓN", "ttl", "amarillo", 540, 1250, t - 0.3, size=150, rot=-4, misreg=True)
+    s.text("gt2", "DE LA TELE", "kw", "papel", 540, 1440, t, size=100, rot=-3)
+    s.sfx("ding", t, -6)
+    s = S.scene(S.w("Se ve mal"), bg="multi", enter="cut", color="multi")
+    fz(s, "q", GMA, 10.8, at=s.start + 0.02, kb=S.t1, pos="45% 50%", scale=1.2)
+    s.text("sm", "¿SE VE MAL", "ttl", "amarillo", 540, 1520, s.start + 0.05, size=150, rot=-5, misreg=True)
+    t = S.w("es el clip")
+    s.text("ec", "O ES EL CLIP?", "ttl", "papel", 540, 1720, t - 0.15, size=140, rot=-5, misreg=True)

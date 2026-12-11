@@ -1,0 +1,18 @@
+[
+ {
+  "id": "portada-short-01",
+  "pieza": "short-01",
+  "layout": "portada",
+  "datos": {
+   "img": {
+    "img": "vi-keyart",
+    "pos": "62% 40%"
+   },
+   "kick": "GAME AWARDS 2026",
+   "l1": "¡SU PRIMER",
+   "l2": "GOTY!",
+   "sello": "8 DE 9",
+   "top": 1000
+  }
+ }
+]

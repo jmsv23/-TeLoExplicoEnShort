@@ -126,7 +126,10 @@
    "short-01": "hecho"
   },
   "entrega": "hecho",
-  "publicado": null
+  "publicado": "2026-12-11"
  },
- "youtube": {}
+ "youtube": {
+  "largo": "https://youtu.be/3z1z-FdhHXc",
+  "short-01": "https://youtu.be/bL-uRyw1lNQ"
+ }
 }

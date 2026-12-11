@@ -66,6 +66,12 @@ def configurar(motion, tl, parts, secs="secs", size=(1920, 1080), dias=None, pla
     _SVGN[0] = 0
 
 
+def _chapas():
+    """Textos de la placa fija: un número da «FALTAN N DÍAS»; un texto o lista de textos se muestra tal cual."""
+    if isinstance(DIAS, (int, float)): return [f"FALTAN {int(DIAS)} DÍAS"]
+    return [DIAS] if isinstance(DIAS, str) else list(DIAS)
+
+
 def norm(w):
     w = unicodedata.normalize("NFD", w.lower())
     w = "".join(c for c in w if unicodedata.category(c) != "Mn")
@@ -534,7 +540,7 @@ class Part:
       <div id="{P}-root" data-composition-id="{s.cid}" data-start="0" data-duration="{dur}" data-width="{W}" data-height="{H}">
         <div class="exp-stage" id="{P}-stage">
 {body_html}
-{"" if DIAS is None else f'          <div class="contador" id="{P}-cont">FALTAN {DIAS} DÍAS</div>'}
+{"" if DIAS is None else "\n".join(f'          <div class="contador{"" if isinstance(DIAS, (int, float)) else " contador-txt"}{"" if i == 0 else " contador-2"}" id="{P}-cont{"" if i == 0 else i}">{t}</div>' for i, t in enumerate(_chapas()))}
 {dato_html}
           <div class="prog" id="{P}-prog"><i></i></div>
         </div>
@@ -547,8 +553,8 @@ class Part:
           const q = EXP.q(root), qa = EXP.qa(root);
           const tl = gsap.timeline({{ paused: true }});
           COM.chrome(tl, stage);
-          {"" if DIAS is None else f'COM.counter(tl, q("#{P}-cont"), {"0.6" if s.name == "p1" else "0"}, {DIAS});'}
-          {"" if s.name == "p1" or DIAS is None else f'tl.set(q("#{P}-cont"), {{ x: 0, y: 0, rotation: -3, scale: 1 }}, 0.01);'}
+          {"" if DIAS is None else " ".join(f'COM.counter(tl, q("#{P}-cont{"" if i == 0 else i}"), {f3((0.6 if s.name == "p1" else 0) + 0.25 * i)}, null);' for i, _ in enumerate(_chapas()))}
+          {"" if s.name == "p1" or DIAS is None else " ".join(f'tl.set(q("#{P}-cont{"" if i == 0 else i}"), {{ x: 0, y: 0, rotation: -3, scale: 1 }}, 0.01);' for i, _ in enumerate(_chapas()))}
           COM.progress(tl, q("#{P}-prog > i"), 0, {dur}, {f3(s.t0 / total)}, {f3(s.t1 / total)});
 {dato_js}
 {js}

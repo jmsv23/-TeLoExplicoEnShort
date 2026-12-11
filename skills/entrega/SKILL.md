@@ -15,6 +15,7 @@ Reglas: `base/publicacion/REGLAS.md` y `base/publicacion/MINIATURAS.md`. Lo que 
    - Layouts: `hero`, `versus`, `portada`, o `html` propio con las clases del estilo.
 2. `./tl miniaturas <video>` → `entrega/*.png`.
 3. **Míralas** a tamaño de feed. ¿Se leen en chico? ¿La cara manda? ¿Complementan al título? Ajusta y repite.
+4. Pásalas por «Lo que dicen los datos del canal» de `MINIATURAS.md`: una cara famosa, un sustantivo que se entiende solo, una tensión clara, sin insignias, y que se vean distintas de los últimos videos del mismo tema. Compáralas en una tira junto a las que ganaron (Starfighter B, Bond).
 
 ## 2. PUBLICACION.md
 

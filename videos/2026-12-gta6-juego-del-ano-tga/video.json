@@ -1,0 +1,60 @@
+{
+ "titulo": "GTA 6 gana el Juego del Año en The Game Awards 2026 con 8 premios",
+ "fecha": "2026-12-11",
+ "formato": "short",
+ "estilo": "leonida",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": null,
+   "gaps": {
+    "bloque": 0.15,
+    "cola": 0.4
+   }
+  }
+ ],
+ "musica": {
+  "tema": "leonida-synthwave.wav",
+  "fondo": "leonida-fondo-loop.wav",
+  "short": {
+   "gain": -13,
+   "fade_out": 0.8
+  }
+ },
+ "pronunciacion": [
+  [
+   "Clair Obscur",
+   "Cler Obscúr"
+  ],
+  [
+   "God of War",
+   "Gód of Uór"
+  ],
+  [
+   "Red Dead Redemption",
+   "Red Ded Redémpshon"
+  ],
+  [
+   "GTA",
+   "getea"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": "hecho",
+  "montaje": {
+   "short-01": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": "2026-12-11"
+ },
+ "youtube": {
+  "short-01": "https://youtu.be/H8pI02_IJeY"
+ }
+}

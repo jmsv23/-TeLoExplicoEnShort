@@ -1,0 +1,46 @@
+"""TEORÍA 2 · Loki protege a Steve. Puerta (CONFIRMADO), porqué (TEORÍA). Medidor 3."""
+from esc_largo._k import tag, tv, fz, still, titulo, medidor, REF, VUELA, LEFT, RIGHT
+
+
+def build(S):
+    s = S.scene(S.t0, bg="multi", enter="cut", color="multi")
+    fz(s, "lk", REF, 185, at=None, kb=S.peek("Y les dice"), scale=1.12)
+    titulo(s, 2, "LOKI PROTEGE A STEVE", S.t0 + 0.2)
+    t = S.w("sí es oficial")
+    tag(s, "C", t)
+    t = S.w("toca a la puerta")
+    s.text("tp", "¡TOC TOC!", "ono", "amarillo", 1450, 300, t, rot=-6)
+    s = S.scene(S.w("Y les dice"), bg="tinta", enter="cut")
+    fz(s, "sp", REF, 275, at=None, kb=S.peek("La teoría dice"), scale=1.12)
+    t = S.w("puede ayudarlos")
+    s.globo("ay", "«PUEDO AYUDARLOS»", 1080, 120, 720, 180, t - 0.3, kind="globo", size=56)
+
+    s = S.scene(S.w("La teoría dice"), bg="multi", enter="cut", color="multi")
+    fz(s, "sv", REF, 208, LEFT, at=None, kb=S.peek("Pero Loki"), frm="L", scale=1.1)
+    fz(s, "lk2", REF, 185, RIGHT, at=None, kb=S.peek("Pero Loki"), frm="R", scale=1.1)
+    tag(s, "T", s.start + 0.2)
+    t = S.w("una rama del tiempo")
+    s.text("rt", "UNA RAMA DEL TIEMPO", "kw", "amarillo", 1440, 200, t, size=76, rot=-3)
+    t = S.w("borrarla")
+    s.sello("tva", "LA TVA LA QUIERE BORRAR", 1440, 700, t - 0.3, color="rojo", rot=-6, size=64)
+    s = S.scene(S.w("Pero Loki"), bg="multi", enter="whip", color="multi")
+    fz(s, "lt", REF, 185, at=None, kb=S.peek("Hay quien va"), scale=1.2, y=-20)
+    t = S.w("líneas del tiempo")
+    s.text("lt1", "EL DIOS DEL TIEMPO", "kw", "amarillo", 960, 160, t, size=90, rot=-3)
+    t = S.w("proteger a Steve")
+    s.text("ps", "PROTEGE A STEVE", "ttl", "papel", 960, 930, t, size=130, rot=-4, misreg=True)
+
+    s = S.scene(S.w("Hay quien va"), bg="heroe", enter="cut", color="heroe")
+    fz(s, "l12", REF, 265, at=None, kb=S.peek("La escena de la puerta"), scale=1.12)
+    t = S.w("levantar el martillo")
+    s.text("lm", "¿LOKI DIGNO?", "ttl", "amarillo", 960, 180, t - 0.3, size=150, rot=-5, misreg=True)
+    s.sfx("zap", t, -6)
+
+    s = S.scene(S.w("La escena de la puerta"), bg="papel", enter="pageflip")
+    fz(s, "pp", REF, 275, (60, 160, 1000, 640), at=None, frm="L", rot=-3)
+    t = S.w("es real")
+    s.text("er", "PUERTA: REAL", "kw", "heroe", 1500, 230, t, size=80, rot=-3)
+    t = S.w("El porqué es teoría")
+    s.text("pt", "PORQUÉ: TEORÍA", "kw", "multi", 1500, 380, t, size=80, rot=3)
+    t = S.w("Medidor de pistas")
+    medidor(s, "m2", 3, t)

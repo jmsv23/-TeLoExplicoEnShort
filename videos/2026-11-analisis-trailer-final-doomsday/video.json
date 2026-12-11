@@ -163,8 +163,11 @@
    "short-01": "hecho"
   },
   "entrega": "hecho",
-  "publicado": null
+  "publicado": "2026-12-11"
  },
- "youtube": {},
+ "youtube": {
+  "largo": "https://youtu.be/Db2TzDLL1yw",
+  "short-01": "https://youtu.be/ZDXxImcg0QU"
+ },
  "migrado_de": "content-creator/explicando/_motion/compositions/camino-a-doomsday/_lf (lf04)"
 }

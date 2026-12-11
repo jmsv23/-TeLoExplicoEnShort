@@ -1,5 +1,5 @@
 {
- "titulo": "Doctor Doom a fondo: quién es el villano de Avengers: Doomsday",
+ "titulo": "¿Quién es Doctor Doom? Su origen y todas sus versiones",
  "fecha": "2026-11-27",
  "formato": "largo+short",
  "estilo": "comic",
@@ -8,22 +8,194 @@
  "piezas": [
   {
    "id": "largo",
-   "tipo": "largo"
+   "tipo": "largo",
+   "comic": {
+    "partes": [
+     [
+      "p1",
+      [
+       "hook",
+       "c1",
+       "c2"
+      ]
+     ],
+     [
+      "p2",
+      [
+       "c3",
+       "c4",
+       "debate"
+      ]
+     ],
+     [
+      "p3",
+      [
+       "c5",
+       "c6",
+       "c7"
+      ]
+     ],
+     [
+      "p4",
+      [
+       "c8",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": 6,
+    "placa": [
+     "c(\\d+)",
+     "CAPÍTULO",
+     8
+    ]
+   },
+   "partes": true,
+   "clip_lufs": -21
   },
   {
    "id": "short-01",
    "tipo": "short",
-   "slug": null
+   "slug": "rdj-doom-marvel-rivals",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "uno",
+       "dos",
+       "tres",
+       "cuatro"
+      ]
+     ]
+    ],
+    "dias": 6,
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
   }
  ],
- "musica": {},
- "pronunciacion": [],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "c1": "misterio",
+   "c2": "misterio",
+   "c3": "doom",
+   "c4": "misterio",
+   "debate": "misterio",
+   "c5": "accion",
+   "c6": "accion",
+   "c7": "doom",
+   "c8": "misterio",
+   "cierre": "doom",
+   "uno": "accion",
+   "dos": "doom",
+   "tres": "misterio",
+   "cuatro": "doom",
+   "_defecto": "misterio"
+  }
+ },
+ "pronunciacion": [
+  [
+   "Jack Kirby",
+   "Yak Kérbi"
+  ],
+  [
+   "Kirby",
+   "Kérbi"
+  ],
+  [
+   "John Byrne",
+   "Yon Bérn"
+  ],
+  [
+   "Byrne",
+   "Bérn"
+  ],
+  [
+   "Mike Mignola",
+   "Máik Minyóla"
+  ],
+  [
+   "Roger Stern",
+   "Róyer Stern"
+  ],
+  [
+   "Stan Lee",
+   "Stan Li"
+  ],
+  [
+   "Cynthia",
+   "Síntia"
+  ],
+  [
+   "Werner",
+   "Vérner"
+  ],
+  [
+   "Comic-Con",
+   "Cómic Con"
+  ],
+  [
+   "Books of Doom",
+   "Buks of Dum"
+  ],
+  [
+   "Triumph and Torment",
+   "Tráiomf and Tórment"
+  ],
+  [
+   "Infamous Iron Man",
+   "Ínfamus Áiron Man"
+  ],
+  [
+   "Blood Hunt",
+   "Blad Jant"
+  ],
+  [
+   "One World Under Doom",
+   "Uan Uórld Ánder Dum"
+  ],
+  [
+   "Joseph Culp",
+   "Yósef Cólp"
+  ],
+  [
+   "Julian McMahon",
+   "Yúlian Mac Májon"
+  ],
+  [
+   "Toby Kebbell",
+   "Tóubi Kébel"
+  ],
+  [
+   "Marvel Rivals",
+   "Márvel Ráivals"
+  ],
+  [
+   "Sue Storm",
+   "Su Storm"
+  ]
+ ],
  "estado": {
-  "investigacion": null,
-  "brief": null,
-  "guion": null,
-  "assets": null,
-  "voz": null,
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "largo": "hecho",
+   "short-01": "hecho"
+  },
   "montaje": null,
   "entrega": null,
   "publicado": null

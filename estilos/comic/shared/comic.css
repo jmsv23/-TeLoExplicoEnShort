@@ -349,6 +349,15 @@
   opacity: 0;
 }
 
+.com .contador.contador-txt { left: auto; right: 60px; width: auto; padding: 12px 24px; }
+.com .contador.contador-2 {
+  top: 318px;
+  padding: 10px 22px;
+  background: var(--amarillo);
+  color: var(--tinta);
+  font-size: 40px;
+}
+
 /* ---------- zonas seguras del canal (referencia; no se estilizan) ----------
    Contenido entre y 220 y y 1450. Nada importante a la derecha de x 940 entre y 900 y y 1700.
    Excepciones fijas del canal: contador (left 620, top 230, ancho 400) y marca (y 1560). */

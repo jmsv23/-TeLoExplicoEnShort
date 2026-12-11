@@ -31,8 +31,11 @@
   "voz": "hecho",
   "montaje": "hecho",
   "entrega": "hecho",
-  "publicado": null
+  "publicado": "2026-12-11"
  },
- "youtube": {},
+ "youtube": {
+  "largo": "https://youtu.be/jqdlxx3XXQQ",
+  "short-01": "https://youtu.be/K-5RmZ-_mrk"
+ },
  "migrado_de": "content-creator/explicando/top-5-actrices-marvel-mas-guapas"
 }

@@ -44,8 +44,11 @@
    "short-01": "hecho"
   },
   "entrega": "hecho",
-  "publicado": null
+  "publicado": "2026-12-11"
  },
- "youtube": {},
+ "youtube": {
+  "largo": "https://youtu.be/dEcQfmSnks8",
+  "short-01": "https://youtu.be/xDScorb8uHg"
+ },
  "migrado_de": "content-creator/explicando/james-bond"
 }

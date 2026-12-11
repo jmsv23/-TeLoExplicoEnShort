@@ -108,8 +108,10 @@
   "voz": "hecho",
   "montaje": "hecho",
   "entrega": "hecho",
-  "publicado": null
+  "publicado": "2026-12-11"
  },
- "youtube": {},
+ "youtube": {
+  "largo": "https://youtu.be/B9eQ_n-f8JA"
+ },
  "migrado_de": "content-creator/explicando/_motion/compositions/camino-a-doomsday/_lf (lf03)"
 }

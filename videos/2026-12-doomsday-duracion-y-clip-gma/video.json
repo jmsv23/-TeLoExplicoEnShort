@@ -1,0 +1,124 @@
+{
+ "titulo": "Doomsday: dura menos que Endgame y el clip que se hizo viral para mal",
+ "fecha": "2026-12-09",
+ "formato": "serie",
+ "estilo": "comic",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "doomsday-dura-menos-que-endgame",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "cifras",
+       "thor",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": 8,
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.25,
+    "clip": 0.2,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-02",
+   "tipo": "short",
+   "slug": "clip-doomsday-viral-cgi",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "critica",
+       "giro",
+       "teoria"
+      ]
+     ]
+    ],
+    "dias": 9,
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.25,
+    "clip": 0.2,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  },
+  {
+   "id": "tiktok-01",
+   "tipo": "short",
+   "slug": "clip-completo-gma",
+   "plataforma": "tiktok",
+   "nota": "hecho con ffmpeg: clip oficial completo + badge + título + subtítulos (tiktok/subs-es.ass)"
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "cifras": "accion",
+   "thor": "misterio",
+   "cierre": "hook",
+   "critica": "misterio",
+   "giro": "accion",
+   "teoria": "misterio",
+   "_defecto": "misterio"
+  }
+ },
+ "pronunciacion": [
+  [
+   "Wakanda Forever",
+   "Wakánda Forever"
+  ],
+  [
+   "Eternals",
+   "Etérnals"
+  ],
+  [
+   "Hemsworth",
+   "Jémsuorth"
+  ],
+  [
+   "bourbon",
+   "burbon"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": "hecho",
+  "montaje": {
+   "short-01": "hecho",
+   "short-02": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {
+  "short-01": "https://youtu.be/nhx-0EMWq5s",
+  "short-02": "https://youtu.be/VdN7ItyMwoQ"
+ }
+}

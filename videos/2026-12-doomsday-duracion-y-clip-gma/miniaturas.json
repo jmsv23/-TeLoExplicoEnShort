@@ -1,0 +1,17 @@
+[
+ {
+  "id": "portada-short-01",
+  "pieza": "short-01",
+  "html": "miniaturas/portada-01.html"
+ },
+ {
+  "id": "portada-short-02",
+  "pieza": "short-02",
+  "html": "miniaturas/portada-02.html"
+ },
+ {
+  "id": "portada-tiktok-01",
+  "pieza": "tiktok-01",
+  "html": "miniaturas/portada-tiktok-01.html"
+ }
+]

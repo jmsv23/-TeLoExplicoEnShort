@@ -2,18 +2,20 @@
 
 Rumores sin resolver, anuncios, eventos y estrenos a revisar en el próximo barrido. La actualiza `./tl radar reporte`; puedes editarla a mano.
 
-- [2026-12-01] (evento) Jeremy Latcham asume DC Studios; salen Gunn y Safran — publicar el largo de DC ese día (radar 2026-11-25)
-- [2026-12-01] (evento) Latcham asume DC Studios; primeras declaraciones y destino de Superman (Cavill es TEORÍA) — Publicar el largo de DC ese día (radar 2026-11-30)
 - [2026-12-09] (evento) Dune: Parte 3, embargo de reseñas — Short con la calificación + empujar el «lo que debes saber antes» (radar 2026-12-03)
 - [2026-12-09] (evento) Reseñas de Dune: Parte 3 (embargo) — Short con calificación; enlaza con el largo Dunesday (radar 2026-12-07)
 - [2026-12-10] (evento) The Game Awards 2026 (GTA VI con 8 nominaciones) — anuncios de juegos nuevos; cobertura en vivo (radar 2026-11-25)
 - [2026-12-10] (rumor) Iron Man de EA en The Game Awards — Pistas del sitio de EA Motive (radar 2026-11-30)
 - [2026-12-10] (evento) The Game Awards 2026: Ghostlights, Witcher 4, Iron Man de EA, ¿Batman Arkham? — Shorts de reacción en 2 h (radar 2026-12-07)
 - [2026-12-11] (estreno) Silksong Sea of Sorrow sale gratis — Short de lanzamiento (radar 2026-11-30)
+- [2026-12-11] (rumor) Iron Man de EA, Batman: Arkham y «Ghostlights» no salieron en TGA 2026 — siguen como rumor; no repetir hasta un anuncio (radar 2026-12-11)
 - [2026-12-18] (estreno) Estreno de Avengers: Doomsday — serie camino-a-doomsday (radar 2026-11-25)
 - [2026-12-18] (estreno) Dune: Parte 3, estreno (mismo día que Doomsday) — Taquilla del fin de semana «Dunesday» (radar 2026-12-03)
 - [2026-12-21] (estreno) Taquilla del fin de semana de Doomsday y Dune 3 — Short con el número real vs tracking (280-425 M) (radar 2026-12-07)
+- [2026-12-21] (estreno) Dunesday: tracking de Doomsday en 470M+ (World of Reel), Reuters habla de récord de fin de semana — Short con el número real vs tracking (radar 2026-12-11)
+- [2027-01-08] (estreno) Doctor Doom jugable en Marvel Rivals — Short con el kit cuando salga (radar 2026-12-11)
 - [2027-02-04] (estreno) The One Piece (Netflix) —  (radar 2026-12-03)
+- [2027-04-27] (estreno) Injustice 3 lanzamiento — roster completo antes (radar 2026-12-11)
 - [2027-05-05] (estreno) Voltron (Prime Video) — seguimiento de voltron-cavill (radar 2026-12-03)
 - [2027-05-28] (estreno) Star Wars: Starfighter — segundo tráiler probablemente en 2027; vigilar si se confirma algo sobre Kade Auberon (radar 2026-12-03)
 - [s/f] (evento) CCXP 26 (São Paulo): póster de Superman: Man of Tomorrow, posible panel de DC — verificar la fecha del panel (radar 2026-11-25)
@@ -24,3 +26,4 @@ Rumores sin resolver, anuncios, eventos y estrenos a revisar en el próximo barr
 - [s/f] (anuncio) GTA 6 en PC: fecha oficial — Ports no oficiales con IA en curso; Take-Two tumbó 3,007 repos (radar 2026-11-30)
 - [s/f] (anuncio) Lanterns temporada 2: decisión de Latcham — Solo especulación de ScreenRant por ahora (radar 2026-12-07)
 - [s/f] (rumor) Nuevo Batman: Arkham de Rocksteady (2028) — Solo Zay; Bloomberg confirmó el proyecto en 2025 (radar 2026-12-07)
+- [s/f] (rumor) GTA Online 6 en verano 2027 (Digital Trends) — solo reporte; esperar Rockstar (radar 2026-12-11)

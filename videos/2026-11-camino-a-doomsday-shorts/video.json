@@ -94,9 +94,23 @@
   "voz": "hecho",
   "montaje": "hecho",
   "entrega": "hecho",
-  "publicado": null
+  "publicado": "2026-12-11"
  },
- "youtube": {},
+ "youtube": {
+  "short-01": "https://youtu.be/NxwPpQqHYyo",
+  "short-02": "https://youtu.be/qCgeBRjRnEY",
+  "short-03": "https://youtu.be/K2UzJleQiqA",
+  "short-04": "https://youtu.be/vJwO7h-8zLM",
+  "short-05": "https://youtu.be/F27Z2aJdKd4",
+  "short-06": "https://youtu.be/ioSfl1wSRqc",
+  "short-07": "https://youtu.be/SRUwGgzRq8s",
+  "short-08": "https://youtu.be/PTAnMV3TK9s",
+  "short-09": "https://youtu.be/_ZQaCrzDXug",
+  "short-10": "https://youtu.be/bmKDt8jVUzQ",
+  "short-11": "https://youtu.be/eYqa1xygNZE",
+  "short-12": "https://youtu.be/SXKMv4rSLvM",
+  "short-13": "https://youtu.be/aHgYSY_QCF4"
+ },
  "archivo": true,
  "_nota": "Shorts originales de la serie, hechos con el generador _gen/lib.py (Episode) y la skill explicando de content-creator. Archivo: no se regeneran con ./tl (su guion-tts/motion-script/spec quedan en legacy/; los mp4 publicados en entrega/publicados/, ignorados). Un Short nuevo en este estilo se hace con el motor comic (ver el short-01 de 2026-11-analisis-trailer-final-doomsday).",
  "migrado_de": "content-creator/explicando/camino-a-doomsday/NN-*"

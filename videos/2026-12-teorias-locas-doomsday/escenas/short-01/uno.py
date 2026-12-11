@@ -1,0 +1,28 @@
+from esc_short_01._k import tag, tv, fz, VUELA, M31, REF
+
+
+def build(S):
+    s = S.scene(S.t0, bg="heroe", enter="whip", color="heroe")
+    tv(s, "mj", M31, 24.9, S.t0, 0.9)
+    fz(s, "mjz", M31, 25.7, at=S.t0 + 0.88, kb=S.peek("Hijo amado"), pos="45% 50%")
+    tag(s, "C", S.t0 + 0.1)
+    s.text("an", "UN ANUNCIO DE DOOMSDAY", "kw", "amarillo", 540, 1500, S.t0 + 0.2, size=76, rot=-3)
+    s = S.scene(S.w("Hijo amado"), bg="tinta", enter="cut")
+    fz(s, "tm", VUELA, 38.0, at=s.start + 0.02, kb=S.peek("Steve se fue"), scale=1.35, pos="58% 55%")
+    s.text("ins", "«BELOVED SON»", "kw", "papel", 540, 1380, s.start + 0.05, size=96, rot=-3)
+    t = S.w("Malachi von Doom")
+    s.text("ins2", "MALACHI VON DOOM", "ttl", "doom", 540, 1540, t, size=110, rot=-4, misreg=True)
+    s.sfx("ding", t, -6)
+    s = S.scene(S.w("Steve se fue"), bg="heroe", enter="whip", color="heroe")
+    fz(s, "sp", REF, 35, at=s.start + 0.02, kb=S.peek("Y según una filtración"), pos="55% 45%", scale=1.12)
+    t = S.w("otra Tierra")
+    s.text("ot", "A OTRA TIERRA", "ttl", "amarillo", 540, 1500, t, size=130, rot=-4, misreg=True)
+    s = S.scene(S.w("Y según una filtración"), bg="rojo", enter="cut")
+    fz(s, "ic", REF, 570, at=s.start + 0.02, kb=S.t1, scale=1.2)
+    tag(s, "F", s.start + 0.1)
+    t = S.w("desató la incursión")
+    s.text("di", "¡INCURSIÓN!", "ono", "amarillo", 540, 600, t, rot=-6)
+    s.shake("ic", t + 0.1)
+    t = S.w("borró a la familia")
+    s.text("bf", "BORRÓ A SU FAMILIA", "kw", "papel", 540, 1500, t, size=96, rot=-3)
+    s.sfx("braam", t, -4)

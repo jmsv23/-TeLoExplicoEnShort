@@ -1,0 +1,343 @@
+{
+ "titulo": "Las teorías más locas de Avengers: Doomsday",
+ "fecha": "2026-12-09",
+ "formato": "largo+serie",
+ "estilo": "comic",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo",
+   "comic": {
+    "partes": [
+     [
+      "p1",
+      [
+       "hook",
+       "t1",
+       "t2",
+       "t3"
+      ]
+     ],
+     [
+      "p2",
+      [
+       "t4",
+       "t5",
+       "debate",
+       "t6"
+      ]
+     ],
+     [
+      "p3",
+      [
+       "t7",
+       "t8",
+       "t9",
+       "t10",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": 9,
+    "placa": [
+     "t(\\d+)",
+     "TEORÍA",
+     10
+    ]
+   },
+   "partes": true,
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "steve-mato-hijo-doom",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "uno",
+       "dos"
+      ]
+     ]
+    ],
+    "dias": [
+     "TEORÍAS MÁS LOCAS",
+     "VIDEO COMPLETO EN EL CANAL"
+    ],
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-02",
+   "tipo": "short",
+   "slug": "doom-no-es-tony",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "uno",
+       "dos"
+      ]
+     ]
+    ],
+    "dias": [
+     "TEORÍAS MÁS LOCAS",
+     "VIDEO COMPLETO EN EL CANAL"
+    ],
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-03",
+   "tipo": "short",
+   "slug": "steve-hydra-mjolnir",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "uno",
+       "dos"
+      ]
+     ]
+    ],
+    "dias": [
+     "TEORÍAS MÁS LOCAS",
+     "VIDEO COMPLETO EN EL CANAL"
+    ],
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  },
+  {
+   "id": "short-04",
+   "tipo": "short",
+   "slug": "doom-falso-doombot",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "uno",
+       "dos"
+      ]
+     ]
+    ],
+    "dias": [
+     "TEORÍAS MÁS LOCAS",
+     "VIDEO COMPLETO EN EL CANAL"
+    ],
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "t1": "misterio",
+   "t2": "misterio",
+   "t3": "doom",
+   "t4": "misterio",
+   "t5": "doom",
+   "debate": "hook",
+   "t6": "accion",
+   "t7": "doom",
+   "t8": "accion",
+   "t9": "misterio",
+   "t10": "doom",
+   "cierre": "hook",
+   "uno": "misterio",
+   "dos": "doom"
+  }
+ },
+ "pronunciacion": [
+  [
+   "Secret Empire",
+   "Sícret Émpaier"
+  ],
+  [
+   "Kobik",
+   "Kóbik"
+  ],
+  [
+   "Hydra",
+   "Jáidra"
+  ],
+  [
+   "Hail Hydra",
+   "Jéil Jáidra"
+  ],
+  [
+   "Red Skull",
+   "Red Scal"
+  ],
+  [
+   "Madame Hydra",
+   "Madám Jáidra"
+  ],
+  [
+   "Kevin Feige",
+   "Kévin Fáigui"
+  ],
+  [
+   "Feige",
+   "Fáigui"
+  ],
+  [
+   "Demon in an Armor",
+   "Dímon in an Ármor"
+  ],
+  [
+   "Infamous Iron Man",
+   "Ínfamos Áiron Man"
+  ],
+  [
+   "Doombot",
+   "Dúmbot"
+  ],
+  [
+   "Loki",
+   "Lóki"
+  ],
+  [
+   "Tobey Maguire",
+   "Tóubi Maguáier"
+  ],
+  [
+   "Tobey",
+   "Tóubi"
+  ],
+  [
+   "Wolverine",
+   "Gúlverin"
+  ],
+  [
+   "Deadpool",
+   "Dédpul"
+  ],
+  [
+   "Kang",
+   "Kéng"
+  ],
+  [
+   "Jonathan Majors",
+   "Yónatan Méiyors"
+  ],
+  [
+   "Moon Knight",
+   "Mun Náit"
+  ],
+  [
+   "Noah Jupe",
+   "Nóa Yup"
+  ],
+  [
+   "Beyonder",
+   "Biyónder"
+  ],
+  [
+   "Malachi von Doom",
+   "Málakai fon Dum"
+  ],
+  [
+   "Victor von Doom",
+   "Víctor fon Dum"
+  ],
+  [
+   "Mefisto",
+   "Mefísto"
+  ],
+  [
+   "Chris Evans",
+   "Cris Évans"
+  ],
+  [
+   "Downey",
+   "Dáuni"
+  ],
+  [
+   "TVA",
+   "te ve a"
+  ],
+  [
+   "CCXP",
+   "ce ce equis pe"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "largo": "hecho",
+   "short-01": "hecho",
+   "short-02": "hecho",
+   "short-03": "hecho",
+   "short-04": "hecho"
+  },
+  "montaje": {
+   "short-01": "hecho",
+   "short-02": "hecho",
+   "short-03": "hecho",
+   "short-04": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": "2026-12-11"
+ },
+ "youtube": {
+  "largo": "https://youtu.be/HLZkfoMVWq0",
+  "short-01": "https://youtu.be/UE0yfEzNNYw",
+  "short-02": "https://youtu.be/eUy6MVsbq7Q",
+  "short-03": "https://youtu.be/jtB55OAt260",
+  "short-04": "https://youtu.be/PycK0rkwMUc"
+ }
+}

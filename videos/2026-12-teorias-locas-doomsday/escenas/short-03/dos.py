@@ -1,0 +1,26 @@
+from esc_short_03._k import tag, tv, fz, still, REF, M31
+
+
+def build(S):
+    s = S.scene(S.t0, bg="papel", enter="pageflip")
+    fz(s, "mh", REF, 100, at=None, kb=S.peek("Madame Hydra"), pos="62% 50%", scale=1.1)
+    t = S.w("levanta el martillo")
+    s.text("lm", "LO LEVANTA", "ttl", "rojo", 540, 1500, t, size=130, rot=-4, misreg=True)
+    t = S.w("con trampa")
+    s.text("ct", "¡CON TRAMPA!", "ono", "amarillo", 540, 420, t, rot=-6)
+    s = S.scene(S.w("Madame Hydra"), bg="rojo", enter="cut")
+    fz(s, "tr", REF, 110, at=s.start + 0.02, kb=S.peek("Te imaginas"), pos="45% 50%", scale=1.12)
+    t = S.w("ser digno")
+    s.text("sd", "YA NO: SER DIGNO", "kw", "papel", 540, 420, t, size=86, rot=-3)
+    t = S.w("ser fuerte")
+    s.text("sf", "SOLO: SER FUERTE", "ttl", "amarillo", 540, 1500, t, size=110, rot=-4, misreg=True)
+    s.sfx("slam", t, -6)
+    s = S.scene(S.w("Te imaginas"), bg="tinta", enter="cut")
+    fz(s, "stz", REF, 133, at=None, kb=S.peek("Si Steve fuera"), pos="45% 50%", scale=1.12)
+    t = S.w("Hail Hydra")
+    s.globo("hh", "«HAIL HYDRA»", 140, 1300, 800, 220, t - 0.2, kind="globo", size=80, rot=-3)
+    s = S.scene(S.w("Si Steve fuera"), bg="heroe", enter="whip", color="heroe")
+    tv(s, "mj", M31, 24.9, s.start, 0.85)
+    fz(s, "mjz", M31, 25.6, at=s.start + 0.83, kb=S.t1, pos="45% 50%")
+    t = S.w("levantar el Mjolnir")
+    s.text("q", "¿PODRÍA LEVANTARLO?", "ttl", "amarillo", 540, 560, t - 0.3, size=110, rot=-5, misreg=True)

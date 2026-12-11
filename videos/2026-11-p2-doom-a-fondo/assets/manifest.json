@@ -1,5 +1,558 @@
 {
- "imagenes": [],
- "fuentes_video": [],
- "cortes": []
+  "imagenes": [
+    {
+      "id": "comic-ff5-portada",
+      "archivo": "img/comic-ff5-portada.jpg",
+      "url": "https://thefanaticfour.wordpress.com/wp-content/uploads/2017/04/img_4822.jpg?w=900",
+      "pagina": "https://thefanaticfour.wordpress.com/2017/04/23/fantastic-four-no-5-1962",
+      "fuente": "thefanaticfour.wordpress.com",
+      "pin": true,
+      "tam": "899x1124"
+    },
+    {
+      "id": "comic-ff5-prisioneros",
+      "archivo": "img/comic-ff5-prisioneros.jpg",
+      "url": "https://i.redd.it/nbig3q1z8rof1.jpg",
+      "pagina": "https://www.reddit.com/r/comicbookcollecting/comments/1nf6rl2/first_appearance_friday_doctor_doom_fantastic/",
+      "fuente": "reddit.com",
+      "pin": true,
+      "tam": "3770x5030"
+    },
+    {
+      "id": "comic-ff-annual2-portada",
+      "archivo": "img/comic-ff-annual2-portada.jpg",
+      "url": "https://i.ebayimg.com/images/g/zFcAAOSwOLdid4Bp/s-l1600.webp",
+      "pagina": "https://www.ebay.com/itm/157159323743",
+      "fuente": "ebay.com",
+      "pin": true,
+      "tam": "999x1600"
+    },
+    {
+      "id": "comic-mascara-caliente-pagina",
+      "archivo": "img/comic-mascara-caliente-pagina.jpg",
+      "url": "https://preview.redd.it/dr-doom-burning-his-face-putting-on-the-hot-mask-because-of-v0-gjv2clg3bt4i1.png?width=778&format=png&auto=webp&s=8979d5c3d2a57c46fd6c9370045938c731955975",
+      "pagina": "https://www.reddit.com/r/FantasticFour/comments/1y9gu5i/dr_doom_burning_his_face_putting_on_the_hot_mask/",
+      "fuente": "reddit.com",
+      "pin": true,
+      "tam": "778x1731"
+    },
+    {
+      "id": "comic-tibet-monjes",
+      "archivo": "img/comic-tibet-monjes.jpg",
+      "url": "https://preview.redd.it/dr-doom-burning-his-face-putting-on-the-hot-mask-because-of-v0-rbx4f3eaxs4i1.png?width=686&format=png&auto=webp&s=e3fe74abe03c01eb0fccece72cb784ddfa70c69b",
+      "pagina": "https://www.reddit.com/r/FantasticFour/comments/1y9gu5i/dr_doom_burning_his_face_putting_on_the_hot_mask/",
+      "fuente": "reddit.com",
+      "pin": true,
+      "tam": "686x664"
+    },
+    {
+      "id": "comic-doom-universidad",
+      "archivo": "img/comic-doom-universidad.jpg",
+      "url": "https://cdn.marvel.com/content/2x/doom-college.webp",
+      "pagina": "https://www.marvel.com/articles/comics/doctor-doom-a-different-perspective-on-the-fantastic-four-s-biggest-foe",
+      "fuente": "marvel.com",
+      "pin": true,
+      "tam": "1614x936"
+    },
+    {
+      "id": "comic-cynthia-bruja",
+      "archivo": "img/comic-cynthia-bruja.jpg",
+      "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/cynthia-von-doom-being-aimed-at-in-marvel-comics.jpg?q=49&fit=crop&w=825&dpr=2",
+      "pagina": "https://www.cbr.com/mcu-cynthia-von-doom-avengers-doomsday-debut/",
+      "fuente": "cbr.com",
+      "pin": true,
+      "tam": "1650x825"
+    },
+    {
+      "id": "comic-werner-nieve",
+      "archivo": "img/comic-werner-nieve.jpg",
+      "url": "https://i.redd.it/oucfhj2tv0pd1.jpg",
+      "pagina": "https://www.reddit.com/r/FantasticFour/comments/1fhkkrf/a_young_victor_von_doom_kills_a_bounty_hunter_who/",
+      "fuente": "reddit.com",
+      "pin": true,
+      "tam": "2063x3131"
+    },
+    {
+      "id": "comic-mefisto",
+      "archivo": "img/comic-mefisto.jpg",
+      "url": "https://i.pinimg.com/originals/6f/72/e4/6f72e4ea973705afbc2264caa608793f.jpg",
+      "pagina": "https://www.pinterest.com/werewolfdaddy/mephisto/",
+      "fuente": "pinterest.com",
+      "pin": true,
+      "tam": "2724x2724"
+    },
+    {
+      "id": "comic-triumph-torment",
+      "archivo": "img/comic-triumph-torment.jpg",
+      "url": "https://i.ebayimg.com/images/g/eYEAAeSwRdNq1sJr/s-l1600.png",
+      "pagina": "https://ebay.com/itm/117475811808",
+      "fuente": "ebay.com",
+      "pin": true,
+      "tam": "1200x1600"
+    },
+    {
+      "id": "comic-one-world-under-doom",
+      "archivo": "img/comic-one-world-under-doom.jpg",
+      "url": "https://cdn.marvel.com/content/2x/owudoom2024001_cover.webp",
+      "pagina": "https://www.marvel.com/articles/comics/one-world-under-doom-1-variant-covers-preview",
+      "fuente": "marvel.com",
+      "pin": true,
+      "tam": "1988x3056"
+    },
+    {
+      "id": "comic-doom-castillo",
+      "archivo": "img/comic-doom-castillo.jpg",
+      "url": "https://i.pinimg.com/originals/32/56/33/325633caf79513aa924b3fa0c487155b.jpg",
+      "pagina": "https://www.pinterest.com/ideas/doctor-doom-forging-armor-comic/956173185801/",
+      "fuente": "pinterest.com",
+      "pin": true,
+      "tam": "600x925"
+    },
+    {
+      "id": "foto-lee-kirby",
+      "archivo": "img/foto-lee-kirby.jpeg",
+      "url": "https://preview.redd.it/does-anyone-have-any-idea-what-year-this-photo-with-stan-v0-xwg1tnhkhtue1.jpeg?width=640&crop=smart&auto=webp&s=691ab058bb83a15e88565962e1416872d4ac82bc",
+      "pagina": "https://reddit.com/r/comicbooks/comments/1jz1d5p/does_anyone_have_any_idea_what_year_this_photo",
+      "fuente": "reddit.com",
+      "pin": true,
+      "tam": "640x552"
+    },
+    {
+      "id": "culp-doom-1994",
+      "archivo": "img/culp-doom-1994.jpg",
+      "url": "https://m.media-amazon.com/images/M/MV5BNjY1OTU1NmItYjcwZi00OWY2LWE5YmYtZTMzMzA3ZDM2MTViXkEyXkFqcGc@.jpg",
+      "pagina": "https://www.imdb.com/title/tt0109770/characters/nm0191679/",
+      "fuente": "imdb.com",
+      "pin": true,
+      "tam": "640x352"
+    },
+    {
+      "id": "mcmahon-doom-2005",
+      "archivo": "img/mcmahon-doom-2005.jpg",
+      "url": "https://www.comicsbeat.com/wp-content/uploads/2025/07/Doctor-Doom-2005-Fantastic-Four-movie-close-up-1000x563.jpg",
+      "pagina": "https://www.comicsbeat.com/julian-mcmahon-dead/",
+      "fuente": "comicsbeat.com",
+      "pin": true,
+      "tam": "1000x563"
+    },
+    {
+      "id": "kebbell-doom-2015",
+      "archivo": "img/kebbell-doom-2015.jpg",
+      "url": "https://m.media-amazon.com/images/M/MV5BZjk5MTQzYTktYmRiYS00YTgxLTkzNTYtMDM4Y2UwNmJlNDU5XkEyXkFqcGc@.jpg",
+      "pagina": "https://www.imdb.com/title/tt1502712/characters/nm1527905/",
+      "fuente": "imdb.com",
+      "pin": true,
+      "tam": "1200x600"
+    },
+    {
+      "id": "kebbell-doom-2015-cuerpo",
+      "archivo": "img/kebbell-doom-2015-cuerpo.jpg",
+      "url": "https://m.media-amazon.com/images/M/MV5BOGFmYTU2ZmYtZDVjZS00OWY3LWI5ZjQtODRhZjU2OGYzNzVhXkEyXkFqcGc@.jpg",
+      "pagina": "https://www.imdb.com/title/tt1502712/characters/nm1527905/",
+      "fuente": "imdb.com",
+      "pin": true,
+      "tam": "1920x808"
+    },
+    {
+      "id": "rivals-doom-fecha",
+      "archivo": "img/rivals-doom-fecha.jpg",
+      "url": "https://staticg.sportskeeda.com/editor/2026/12/dec51-17969636614130-1920.jpg",
+      "pagina": "https://www.sportskeeda.com/esports/marvel-rivals-announced-doctor-doom-season-12",
+      "fuente": "sportskeeda.com",
+      "pin": true,
+      "tam": "1280x720"
+    },
+    {
+      "id": "rivals-doom-mascara",
+      "archivo": "img/rivals-doom-mascara.jpg",
+      "url": "https://thedisneyscoop.com/wp-content/uploads/2026/12/marvel-rivals-doctor-doom-season-12-trailer-scaled.jpg",
+      "pagina": "https://thedisneyscoop.com/doctor-doom-playable-marvel-rivals-january-8-video",
+      "fuente": "thedisneyscoop.com",
+      "pin": true,
+      "tam": "2560x1079"
+    },
+    {
+      "id": "comic-books-of-doom",
+      "archivo": "img/comic-books-of-doom.jpg",
+      "url": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/4aa72acd-eb74-4d0a-b2b2-7aaed7e6b20e.__CR0,0,970,600_PT0_SX970_V1___.jpg",
+      "pagina": "https://www.amazon.com/DOCTOR-DOOM-BOOKS-Ed-Brubaker/dp/1302964739",
+      "fuente": "www.amazon.com",
+      "pin": true,
+      "tam": "970x600"
+    },
+    {
+      "id": "comic-secret-wars-doom-poder",
+      "archivo": "img/comic-secret-wars-doom-poder.jpg",
+      "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/10-doom-power-2.jpg?q=70&fit=crop&w=825&dpr=1",
+      "pagina": "https://screenrant.com/doctor-doom-god-power-list/",
+      "fuente": "screenrant.com",
+      "pin": true,
+      "tam": "825x413"
+    },
+    {
+      "id": "comic-secret-wars-doom-niega",
+      "archivo": "img/comic-secret-wars-doom-niega.jpg",
+      "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/04/secret-wars-10-16.jpg?q=50&fit=crop&w=825&dpr=1.5",
+      "pagina": "https://www.cbr.com/secret-wars-doctor-doom-fight-beyonder/",
+      "fuente": "www.cbr.com",
+      "pin": true,
+      "tam": "825x631"
+    },
+    {
+      "id": "comic-ff278-portada",
+      "archivo": "img/comic-ff278-portada.jpg",
+      "url": "https://i.ebayimg.com/images/g/UOMAAOSwFXlnBbjk/s-l1600.jpg",
+      "pagina": "https://ebay.com/itm/176618525433",
+      "fuente": "ebay.com",
+      "pin": true,
+      "tam": "1200x1600"
+    },
+    {
+      "id": "comic-mascara-caliente",
+      "archivo": "img/comic-mascara-caliente.jpg",
+      "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/12/john-byrne-updated-origin-story-of-doctor-doom-s-face-scar-when-he-first-dons-his-mask-in-fantastic-four-278-1.jpg?q=49&fit=contain&w=700&h=394&dpr=2",
+      "pagina": "https://screenrant.com/doctor-doom-face-mask-mystery-marvel-comics-answer/",
+      "fuente": "screenrant.com",
+      "pin": true,
+      "tam": "919x788"
+    },
+    {
+      "id": "comic-maquina-annual",
+      "archivo": "img/comic-maquina-annual.jpg",
+      "url": "https://qph.cf2.quoracdn.net/main-qimg-70dddedd3cfcab664f43e8b9b8913dcc",
+      "pagina": "https://www.quora.com/Who-wins-between-Reed-Richards-and-Victor-Von-Doom",
+      "fuente": "quora.com",
+      "pin": true,
+      "tam": "602x559"
+    },
+    {
+      "id": "comic-books-testigos",
+      "archivo": "img/comic-books-testigos.jpg",
+      "url": "https://64.media.tumblr.com/a5f97f03f3f3f298d2bc1c79cd097d25/1cda4f46352f185f-1a/s1280x1920/606203e2853d05207d2baab9b8523790a2b5d128.jpg",
+      "pagina": "https://doomrichards.tumblr.com/post/697596826531119104/college-era-victor-von-doom-and-reed-richards",
+      "fuente": "doomrichards.tumblr.com",
+      "pin": true,
+      "tam": "701x404"
+    },
+    {
+      "id": "comic-infamous-iron-man",
+      "archivo": "img/comic-infamous-iron-man.jpg",
+      "url": "https://i0.wp.com/ultimatecomics.com/wp-content/uploads/2022/07/Scan_20220711-4.jpg?fit=1971,3046&ssl=1",
+      "pagina": "https://ultimatecomics.com/product/infamous-iron-man-1-a-cover-alex-maleev-doctor-doom-bendis-marvel-2016/",
+      "fuente": "ultimatecomics.com",
+      "pin": true,
+      "tam": "1971x3046"
+    },
+    {
+      "id": "comic-doom-hechicero-supremo",
+      "archivo": "img/comic-doom-hechicero-supremo.jpg",
+      "url": "https://cdn.mos.cms.futurecdn.net/uucG6HYu8D5FkGB6VAYbYV.jpg",
+      "pagina": "https://www.gamesradar.com/comics/marvel-comics/blood-hunt-5-spoilers-doctor-doom-sorcerer-supreme/",
+      "fuente": "gamesradar.com",
+      "pin": true,
+      "tam": "1920x1080"
+    },
+    {
+      "id": "comic-doom-kirby-origen",
+      "archivo": "img/comic-doom-kirby-origen.jpg",
+      "url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/07/doom-origin-header.jpg?q=49&fit=crop&w=480&h=400&dpr=2",
+      "pagina": "https://www.cbr.com/doctor-doom-reed-richards-relationship-explained/",
+      "fuente": "CBR (reusado de 2026-11-magneto-vs-doom)",
+      "pin": true,
+      "tam": "960x800"
+    },
+    {
+      "id": "comic-secret-wars-1",
+      "archivo": "img/comic-secret-wars-1.jpg",
+      "url": "https://i.ebayimg.com/images/g/cVAAAeSwBsFqOTWI/s-l1600.jpg",
+      "pagina": "https://ebay.com/itm/327226828732",
+      "fuente": "eBay (reusado de 2026-11-magneto-vs-doom)",
+      "pin": true,
+      "tam": "1062x1600"
+    },
+    {
+      "id": "comic-secret-wars-dios-emperador",
+      "archivo": "img/comic-secret-wars-dios-emperador.jpg",
+      "url": "https://pim-pro-com.s3.us-east-2.amazonaws.com/products/2/bscan_6abffdbf305081.36989104.jpg",
+      "pagina": "https://pim-pro-com.s3.us-east-2.amazonaws.com/",
+      "fuente": "Marvel Comics, Secret Wars #5 (2015), portada de Alex Ross (reusado de 2026-12-personajes-doomsday-ranking-de-poder)",
+      "pin": true,
+      "tam": "702x1080"
+    },
+    {
+      "id": "doom-comic-clasico",
+      "archivo": "img/doom-comic-clasico.jpg",
+      "url": null,
+      "pagina": null,
+      "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday (reusado de 2026-12-personajes-doomsday-ranking-de-poder)",
+      "pin": true
+    },
+    {
+      "id": "doom-fuego-verde",
+      "archivo": "img/doom-fuego-verde.jpg",
+      "url": null,
+      "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "fuente": "fotograma de tráiler final oficial 2:16 (reusado de 2026-12-escena-filtrada-strange-brand-new-day)",
+      "pin": true
+    },
+    {
+      "id": "doom-ojos-verdes",
+      "archivo": "img/doom-ojos-verdes.jpg",
+      "url": null,
+      "pagina": "https://www.youtube.com/watch?v=DzgorMtx38c",
+      "fuente": "fotograma de spot oficial Magneto vs Doom 0:08 (reusado de 2026-12-escena-filtrada-strange-brand-new-day)",
+      "pin": true
+    },
+    {
+      "id": "doom-salon-verde",
+      "archivo": "img/doom-salon-verde.jpg",
+      "url": null,
+      "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "fuente": "fotograma de tráiler final oficial (Marvel Entertainment) 1:24 (reusado de 2026-12-escena-filtrada-strange-brand-new-day)",
+      "pin": true
+    },
+    {
+      "id": "doom-mascara",
+      "archivo": "img/doom-mascara.jpg",
+      "url": null,
+      "pagina": null,
+      "fuente": "fotograma del primer tráiler (12.0 s) (reusado de 2026-11-doomsday-equipos-y-duelos)",
+      "pin": true
+    },
+    {
+      "id": "doomsday-logo",
+      "archivo": "img/doomsday-logo.png",
+      "url": null,
+      "pagina": null,
+      "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday (reusado de 2026-11-doomsday-equipos-y-duelos)",
+      "pin": true
+    },
+    {
+      "id": "doom-poster",
+      "archivo": "img/doom-poster.jpg",
+      "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-avengers-doomsday-poster.jpg",
+      "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+      "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb (reusado de 2026-12-personajes-doomsday-ranking-de-poder)",
+      "pin": true,
+      "tam": "1086x1609"
+    },
+    {
+      "id": "doom-recorte",
+      "archivo": "img/doom-recorte.png",
+      "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-avengers-doomsday-poster.jpg",
+      "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+      "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb (reusado de 2026-12-personajes-doomsday-ranking-de-poder)",
+      "pin": true,
+      "origen": "doom-poster",
+      "recorte": "hd",
+      "caja": [
+        0.05,
+        0,
+        0.97,
+        0.7
+      ],
+      "punto": [
+        0.5,
+        0.1
+      ]
+    },
+    {
+      "id": "reed-recorte",
+      "archivo": "img/reed-recorte.png",
+      "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/professor-x-and-mr-fantastic-avengers-doomsday-poster.jpg",
+      "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+      "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb (reusado de 2026-12-personajes-doomsday-ranking-de-poder)",
+      "pin": true,
+      "recorte_manual": true
+    },
+    {
+      "id": "strange-recorte",
+      "archivo": "img/strange-recorte.png",
+      "url": "https://m.media-amazon.com/images/M/MV5BODI3OTQyMzMtMTk4MS00YjM3LWFjZjctNjBkNzExMDBmMjIxXkEyXkFqcGc@.jpg",
+      "pagina": null,
+      "fuente": "m.media-amazon.com (still) (reusado de 2026-12-personajes-doomsday-ranking-de-poder)",
+      "pin": true,
+      "recorte_manual": true
+    },
+    {
+      "id": "mapa-latveria",
+      "archivo": "img/mapa-latveria.jpg",
+      "url": null,
+      "pagina": null,
+      "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) (reusado de 2026-11-doomsday-trailer-filtrado)",
+      "pin": true
+    },
+    {
+      "id": "doom-catedral",
+      "archivo": "img/doom-catedral.jpg",
+      "url": null,
+      "pagina": null,
+      "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) (reusado de 2026-11-analisis-trailer-final-doomsday)",
+      "pin": true
+    },
+    {
+      "id": "doom-cerca",
+      "archivo": "img/doom-cerca.jpg",
+      "url": null,
+      "pagina": null,
+      "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) (reusado de 2026-11-analisis-trailer-final-doomsday)",
+      "pin": true
+    },
+    {
+      "id": "rdj-comiccon",
+      "archivo": "img/rdj-comiccon.jpg",
+      "url": null,
+      "pagina": null,
+      "fuente": "fotograma de The Return oficial (Marvel) (the-return@25.0) (reusado de 2026-11-magneto-vs-doom)",
+      "pin": true
+    },
+    {
+      "id": "rdj-mascara-comiccon",
+      "archivo": "img/rdj-mascara-comiccon.jpg",
+      "url": null,
+      "pagina": null,
+      "fuente": "fotograma de The Return oficial (Marvel) (the-return@31.0) (reusado de 2026-11-magneto-vs-doom)",
+      "pin": true
+    }
+  ],
+  "fuentes_video": [
+    {
+      "id": "spot-tgv",
+      "url": "https://www.youtube.com/watch?v=DzgorMtx38c",
+      "nota": "spot oficial 15 s Magneto vs Doom, «I am Doom» (TGV Cinemas, 26-nov)"
+    },
+    {
+      "id": "the-return",
+      "url": "https://www.youtube.com/watch?v=Fg0jyss_YnU",
+      "nota": "The Return oficial, Marvel Entertainment (RDJ en Comic-Con)"
+    },
+    {
+      "id": "rivals-s12-marvel",
+      "url": "https://www.youtube.com/watch?v=tJqhOtUIucM",
+      "nota": "The Emperor Returns | Marvel Rivals Season 12 Trailer (Marvel Entertainment, 10-dic)"
+    },
+    {
+      "id": "rivals-s12-doom",
+      "url": "https://youtube.com/watch?v=m9ymll6HJMk",
+      "nota": "Doctor Doom Joins Marvel Rivals | Season 12 Trailer (Marvel Rivals, 10-dic)"
+    }
+  ],
+  "cortes": [
+    {
+      "id": "rdj-comic-con",
+      "fuente": "the-return",
+      "inicio": 25.1,
+      "fin": 33.6,
+      "tipo": "voz",
+      "nota": "Comic-Con 2024: Doom enmascarado, el público, RDJ con la máscara en la mano: «New mask, same task.»"
+    },
+    {
+      "id": "spot-yo-soy-doom",
+      "fuente": "spot-tgv",
+      "inicio": 6.1,
+      "fin": 10.9,
+      "tipo": "voz",
+      "nota": "«I am Doom»: Magneto jala la máscara, energía verde (mismo corte que spot-mascara de magneto-vs-doom)"
+    },
+    {
+      "id": "rivals-rdj-where",
+      "fuente": "rivals-s12-doom",
+      "inicio": 4.7,
+      "fin": 11.5,
+      "tipo": "voz",
+      "nota": "RDJ en TGA frente a la pantalla de selección: «Where is he? I am not represented. Get on it. Now would be good.»"
+    },
+    {
+      "id": "rivals-rdj-broll",
+      "fuente": "rivals-s12-doom",
+      "inicio": 5.0,
+      "fin": 11.0,
+      "tipo": "broll",
+      "nota": "RDJ en el escenario (sin sonido)"
+    },
+    {
+      "id": "rivals-dracula-pausa",
+      "fuente": "rivals-s12-doom",
+      "inicio": 0.5,
+      "fin": 4.6,
+      "tipo": "broll",
+      "nota": "Drácula en pausa (RDJ interrumpe)"
+    },
+    {
+      "id": "rivals-doom-forja",
+      "fuente": "rivals-s12-doom",
+      "inicio": 60.0,
+      "fin": 67.5,
+      "tipo": "broll",
+      "nota": "Doom forja su armadura: rayos verdes, manos",
+      "zoom": 1.12
+    },
+    {
+      "id": "rivals-doom-mascara",
+      "fuente": "rivals-s12-doom",
+      "inicio": 67.0,
+      "fin": 70.5,
+      "tipo": "broll",
+      "nota": "primer plano de la máscara con luz",
+      "zoom": 1.12
+    },
+    {
+      "id": "rivals-latveria",
+      "fuente": "rivals-s12-doom",
+      "inicio": 70.0,
+      "fin": 74.0,
+      "tipo": "broll",
+      "nota": "Latveria de noche: «Latveria, your emperor returns!»",
+      "zoom": 1.12
+    },
+    {
+      "id": "rivals-escenas",
+      "fuente": "rivals-s12-doom",
+      "inicio": 53.0,
+      "fin": 59.5,
+      "tipo": "broll",
+      "nota": "escenas de la temporada (trono, héroes)",
+      "zoom": 1.12
+    },
+    {
+      "id": "rivals-fecha-card",
+      "fuente": "rivals-s12-doom",
+      "inicio": 80.0,
+      "fin": 84.5,
+      "tipo": "broll",
+      "nota": "tarjeta oficial: Doctor Doom will be playable on Jan 8, 2027 UTC"
+    },
+    {
+      "id": "return-trono-verde",
+      "fuente": "the-return",
+      "inicio": 36.0,
+      "fin": 38.0,
+      "tipo": "broll",
+      "nota": "salón del trono verde de Doom (Doomsday)"
+    },
+    {
+      "id": "return-ojo-mascara",
+      "fuente": "the-return",
+      "inicio": 44.0,
+      "fin": 45.5,
+      "tipo": "broll",
+      "nota": "ojo de RDJ tras la máscara"
+    },
+    {
+      "id": "return-doom-brazos",
+      "fuente": "the-return",
+      "inicio": 75.0,
+      "fin": 77.5,
+      "tipo": "broll",
+      "nota": "Doom con los brazos abiertos frente a su ejército"
+    },
+    {
+      "id": "return-latveria",
+      "fuente": "the-return",
+      "inicio": 45.0,
+      "fin": 47.5,
+      "tipo": "broll",
+      "nota": "panorámica de Latveria / ciudad"
+    }
+  ]
 }

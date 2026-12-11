@@ -10,7 +10,7 @@ del generador de los long-form LF01-LF04. Este módulo:
 
 Config por pieza en video.json → piezas[i]["comic"]:
   {"partes": [["p1", ["hook", "d1", "d2"]], ...],   # por defecto: 3 secciones por parte (largo) / todo junto (short)
-   "dias": 24,                                        # contador «FALTAN N DÍAS» (null = sin contador)
+   "dias": 24,                                        # contador «FALTAN N DÍAS» (número = «FALTAN N DÍAS»; texto o lista = placas con ese texto; null = sin placa)
    "placa": ["d(\\\\d+)", "DETALLE", 10]}              # placa «DETALLE N / 10» en las secciones que casen
 Música en video.json → "musica": {"comic": {"hook": "hook", "d1": "misterio", ...}} (pistas audio-lib/musica/comic-<x>.wav).
 """

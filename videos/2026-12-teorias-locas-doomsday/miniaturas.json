@@ -1,0 +1,42 @@
+[
+ {
+  "id": "miniatura-A",
+  "pieza": "largo",
+  "html": "miniaturas/a-teorias-locas.html"
+ },
+ {
+  "id": "miniatura-B",
+  "pieza": "largo",
+  "html": "miniaturas/b-culpa-steve.html"
+ },
+ {
+  "id": "miniatura-C",
+  "pieza": "largo",
+  "html": "miniaturas/c-tobey.html"
+ },
+ {
+  "id": "miniatura-D",
+  "pieza": "largo",
+  "html": "miniaturas/d-tony-doom.html"
+ },
+ {
+  "id": "portada-short-01",
+  "pieza": "short-01",
+  "html": "miniaturas/portada-01.html"
+ },
+ {
+  "id": "portada-short-02",
+  "pieza": "short-02",
+  "html": "miniaturas/portada-02.html"
+ },
+ {
+  "id": "portada-short-03",
+  "pieza": "short-03",
+  "html": "miniaturas/portada-03.html"
+ },
+ {
+  "id": "portada-short-04",
+  "pieza": "short-04",
+  "html": "miniaturas/portada-04.html"
+ }
+]

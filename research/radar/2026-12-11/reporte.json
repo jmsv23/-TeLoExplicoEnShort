@@ -1,0 +1,745 @@
+{
+ "fecha": "2026-12-11",
+ "ventana": "7d",
+ "resumen": "La semana tiene dos ejes. El primero es la muerte de Frank Miller (8-dic), la historia de cómics con más comunidad del año: más de 17k puntos en Reddit entre siete hilos. La noticia de la muerte ya está cubierta en español (11 videos esta semana, 2 con 100k+), pero el ángulo «el hombre que inventó al Batman del cine» (Year One → Begins y The Batman; Dark Knight Returns → Batman v Superman) es evergreen y casi nadie lo hizo en español. El segundo es The Game Awards de anoche: GTA 6 ganó GOTY y 8 premios, pero para este canal lo que vale es Injustice 3 (oficial, 27-abr-2027, solo 1 video en español contra 483k vistas en inglés) y Doctor Doom jugable en Marvel Rivals el 8 de enero (0 videos en español, 1.4M en inglés), que se cuelga del catálogo de Doom a una semana de Doomsday. Iron Man de EA, el Batman: Arkham de Rocksteady y «Ghostlights» NO aparecieron en la gala. Para la serie camino-a-doomsday está el regreso confirmado de Ms. Marvel (Jóvenes Vengadores) a 7 días del estreno.",
+ "historias": [
+  {
+   "id": "doom-jugable-marvel-rivals",
+   "titular": "Robert Downey Jr. presenta a Doctor Doom como personaje jugable de Marvel Rivals: llega el 8 de enero (Temporada 12)",
+   "categoria": "videojuegos",
+   "franquicia": "Marvel / Doctor Doom",
+   "fecha_original": "2026-12-10",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 95,
+   "confianza_razon": "Anunciado por NetEase en The Game Awards; Game Informer, ComicBook y VGC coinciden.",
+   "urgencia": "alta",
+   "urgencia_razon": "Se cruza con el estreno de Doomsday (18-dic): el interés por Doom sube toda la semana.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 8,
+    "oportunidad_tiempo": 8,
+    "curiosidad": 9,
+    "retencion": 5,
+    "originalidad": 8,
+    "credibilidad": 9,
+    "mercado": 10
+   },
+   "senales": [
+    "medido: «doctor doom marvel rivals» esta semana: 20 videos, 0 en español; top 1.37M en inglés",
+    "medido: histórico: 12 videos con 100k+ (top 7.3M)",
+    "medido: autocompletado: «doctor doom marvel rivals release date», «… edit»",
+    "cualitativo: el canal tiene catálogo fuerte de Doom (Magneto vs Doom, ranking de poder) para enlazar",
+    "cualitativo: el tráiler abre con Robert Downey Jr. buscando a Doom en la pantalla de selección (ComicBook, Laughing Place)"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "En TGA se anunció que Doctor Doom llega a Marvel Rivals como personaje jugable el 8 de enero.",
+    "que_es_nuevo": "Fecha (8-ene, Temporada 12) y un clip cómico con Robert Downey Jr. preguntando «where is he?». Rol (duelista/vanguardia/apoyo) sin confirmar.",
+    "por_que_importa": "Doom es el villano de Doomsday; el juego lo pone en manos del público tres semanas después del estreno.",
+    "contexto": "Doom era el antagonista de la historia de Marvel Rivals desde el lanzamiento.",
+    "confirmado": [
+     "fecha 8-ene"
+    ],
+    "incierto": [
+     "habilidades y rol exactos"
+    ],
+    "reaccion": "Alta en inglés (1.37M en el top de la semana).",
+    "interes_creciente": "Sin videos en español esta semana."
+   },
+   "contenido": {
+    "titulos": [
+     "Robert Downey Jr. presentó a Doctor Doom en Marvel Rivals",
+     "Doctor Doom por fin es jugable en Marvel Rivals (fecha)",
+     "RDJ busca a Doom… y llega a Marvel Rivals el 8 de enero"
+    ],
+    "angulo": "Short de noticia que enlaza al largo de Doom/ranking de poder.",
+    "hook": "Robert Downey Jr. apareció en The Game Awards buscando a Doctor Doom… y lo encontró.",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "fecha 8-ene",
+     "qué se vio en el tráiler",
+     "por qué Doom era el jefe de la historia",
+     "enlace a Doomsday"
+    ],
+    "miniatura": "Portada: Doom del tráiler de Rivals + fecha grande.",
+    "seguimiento": [
+     "kit de habilidades cuando salga"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "VGC",
+     "autor": "VGC",
+     "fecha": "2026-12-11",
+     "url": "https://videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026",
+     "tipo": "secundaria",
+     "respalda": "Doom jugable en Marvel Rivals el 8 de enero"
+    },
+    {
+     "fuente": "Game Informer",
+     "autor": "Game Informer",
+     "fecha": "2026-12-11",
+     "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/doctor-doom-will-finally-be-playable-in-marvel-rivals-in-january",
+     "tipo": "secundaria",
+     "respalda": "Temporada 12, 8 de enero; rol sin definir"
+    },
+    {
+     "fuente": "ComicBook",
+     "autor": "ComicBook.com",
+     "fecha": "2026-12-11",
+     "url": "https://comicbook.com/gaming/news/marvel-rivals-doctor-doom-release-date-revealed-in-new-trailer-starring-rdj/",
+     "tipo": "secundaria",
+     "respalda": "tráiler con Robert Downey Jr."
+    }
+   ],
+   "puntaje": 82,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "injustice-3-oficial",
+   "titular": "Injustice 3 es oficial: sale el 27 de abril de 2027 con Static Shock, Constantine, Beast Boy, Plastic Man y Batwoman",
+   "categoria": "videojuegos",
+   "franquicia": "DC / Injustice",
+   "fecha_original": "2026-12-10",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 95,
+   "confianza_razon": "Tráiler en The Game Awards y fecha cubierta por Variety, Kotaku y VGC.",
+   "urgencia": "inmediata",
+   "urgencia_razon": "Anunciado hace horas; en español casi nadie lo cubrió todavía y el pico de búsqueda es en las próximas 24-48 h.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 7,
+    "momentum": 9,
+    "oportunidad_tiempo": 9,
+    "curiosidad": 7,
+    "retencion": 7,
+    "originalidad": 7,
+    "credibilidad": 10,
+    "mercado": 9
+   },
+   "senales": [
+    "medido: «injustice 3» esta semana: 20 videos, solo 1 en español; top 483k y 356k (inglés)",
+    "medido: autocompletado sugiere «que paso con injustice 3» (gente buscando el estado del juego)",
+    "medido: barrido: 4 notas en 2 medios en inglés + LevelUp en español con el roster",
+    "cualitativo: llevaba casi una década entre filtraciones; se filtró horas antes de la gala (Polygon, PC Gamer)"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "NetherRealm anunció Injustice 3 en The Game Awards con tráiler, fecha (27-abr-2027) y nuevos peleadores.",
+    "que_es_nuevo": "Fecha oficial y roster: Static Shock, Constantine, Beast Boy, Plastic Man, Batwoman; Harley Quinn por preventa.",
+    "por_que_importa": "Primer Injustice desde 2017; DC en videojuegos en un mes en que DC Studios cambia de dueño.",
+    "contexto": "Injustice (2013) y 2 (2017) plantean un Superman tirano tras la muerte de Lois; el cómic precuela es de Tom Taylor.",
+    "confirmado": [
+     "fecha 27-abr-2027",
+     "roster parcial del tráiler",
+     "estudio NetherRealm"
+    ],
+    "incierto": [
+     "plataformas exactas",
+     "roster completo",
+     "si sigue la historia del 2"
+    ],
+    "reaccion": "Megahilos de TGA y GamingLeaksAndRumours; alivio tras años de rumores.",
+    "interes_creciente": "Autocompletado «que paso con injustice 3» muestra demanda acumulada."
+   },
+   "contenido": {
+    "titulos": [
+     "Injustice 3 es OFICIAL: fecha, personajes y la historia explicada",
+     "Injustice 3: ¿qué le pasó a Superman? Todo lo que sabemos",
+     "Injustice 3 confirma 5 personajes de DC que nunca habían peleado"
+    ],
+    "angulo": "Todo lo que sabemos + la historia de Injustice en 60 s (por qué Superman es el villano), para quien nunca jugó.",
+    "hook": "Después de casi diez años, Injustice 3 es oficial, y Superman sigue siendo el villano.",
+    "formato": "ambos",
+    "duracion": "Short 40 s + largo 8 min",
+    "puntos": [
+     "fecha y plataformas",
+     "los 5 nuevos y quiénes son en el cómic",
+     "recap de Injustice 1 y 2",
+     "qué pistas da el tráiler (TEORÍA)",
+     "pregunta: ¿quién debería estar?"
+    ],
+    "miniatura": "Fotograma del tráiler con Superman de ojos rojos + insignia de Batman; texto «ES OFICIAL».",
+    "seguimiento": [
+     "roster completo cuando salga",
+     "Short: los 5 nuevos explicados"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Variety",
+     "autor": "Variety",
+     "fecha": "2026-12-11",
+     "url": "https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226",
+     "tipo": "secundaria",
+     "respalda": "anuncio, año y roster"
+    },
+    {
+     "fuente": "Kotaku",
+     "autor": "Kotaku",
+     "fecha": "2026-12-11",
+     "url": "https://kotaku.com/injustice-3-announcement-trailer-game-awards-netherrealm-2001007048",
+     "tipo": "secundaria",
+     "respalda": "fecha 27 de abril de 2027"
+    },
+    {
+     "fuente": "VGC",
+     "autor": "VGC",
+     "fecha": "2026-12-11",
+     "url": "https://videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026",
+     "tipo": "secundaria",
+     "respalda": "lista oficial de anuncios, preventa con Harley Quinn"
+    }
+   ],
+   "puntaje": 80,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "frank-miller-legado-batman",
+   "titular": "Muere Frank Miller a los 69 años: el autor que definió al Batman del cine (Year One, Dark Knight Returns), Daredevil, Sin City y 300",
+   "categoria": "comics",
+   "franquicia": "Batman / Daredevil",
+   "fecha_original": "2026-12-08",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 98,
+   "confianza_razon": "Comunicado de la familia citado por BBC, AP, The Guardian y THR.",
+   "urgencia": "alta",
+   "urgencia_razon": "El tributo rinde esta semana; el ángulo de legado en el cine queda evergreen después.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 6,
+    "oportunidad_tiempo": 7,
+    "curiosidad": 7,
+    "retencion": 9,
+    "originalidad": 8,
+    "credibilidad": 10,
+    "mercado": 6
+   },
+   "senales": [
+    "medido: Reddit: 7 hilos, 17,522 puntos (r/news 6.8k, r/batman 4.7k)",
+    "medido: «muere frank miller» esta semana: 11 videos en español, 2 con 100k+ (106k, 104k): la noticia está cubierta",
+    "medido: autocompletado: «frank miller batman», «batman de frank miller», «frank miller batman vs superman», «frank miller documental»",
+    "medido: «frank miller» histórico: 5 videos con 100k+ (top 648k)",
+    "cualitativo: el ángulo cine (Begins, BvS, The Batman, Daredevil: Born Again) casi no aparece en los títulos en español"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Frank Miller murió el domingo 7 de diciembre en un hospital de Nueva York por enfermedad cardiovascular aterosclerótica, según su familia.",
+    "que_es_nuevo": "La muerte; ola de retrospectivas.",
+    "por_que_importa": "Sus cómics son la base de Batman Begins, The Batman, Batman v Superman, Daredevil y las películas de 300 y Sin City.",
+    "contexto": "Year One (1987) y The Dark Knight Returns (1986); Daredevil: Born Again da nombre a la serie de Disney+; fue polémico por declaraciones que luego dijo lamentar (Guardian).",
+    "confirmado": [
+     "fecha y causa según la familia",
+     "obras citadas"
+    ],
+    "incierto": [
+     "homenajes oficiales de DC/Marvel"
+    ],
+    "reaccion": "Duelo masivo en r/batman, r/DCcomics, r/movies.",
+    "interes_creciente": "Autocompletado ligado a Batman y BvS."
+   },
+   "contenido": {
+    "titulos": [
+     "Frank Miller: el hombre que inventó al Batman del cine",
+     "Sin Frank Miller no existiría The Batman (ni Batman v Superman)",
+     "5 películas que le debemos a Frank Miller"
+    ],
+    "angulo": "Legado en pantalla: escena del cómic vs escena de la película (Year One → Begins/The Batman; DKR → BvS; Born Again → Disney+; 300; Sin City).",
+    "hook": "Si alguna vez viste a Batman en el cine, viste a Frank Miller, aunque no supieras su nombre.",
+    "formato": "ambos",
+    "duracion": "Short 45 s + largo 9-10 min",
+    "puntos": [
+     "la noticia y la causa (sin morbo)",
+     "Year One → Begins y The Batman",
+     "Dark Knight Returns → Batman v Superman (armadura, discurso)",
+     "Daredevil: Born Again → la serie",
+     "300 y Sin City; la polémica, con contexto"
+    ],
+    "miniatura": "Batman de DKR contra fotograma de BvS, insignia circular de Miller; texto «LO CREÓ ÉL».",
+    "seguimiento": [
+     "homenajes de DC y Marvel",
+     "Short: el discurso de BvS sacado de DKR"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "BBC",
+     "autor": "BBC News",
+     "fecha": "2026-12-08",
+     "url": "https://www.bbc.com/news/articles/crgj3p5z121eo",
+     "tipo": "secundaria",
+     "respalda": "muerte a los 69 por causa cardiovascular, según la familia"
+    },
+    {
+     "fuente": "The Guardian",
+     "autor": "The Guardian",
+     "fecha": "2026-12-08",
+     "url": "https://www.theguardian.com/culture/2026/dec/08/frank-miller-comic-books-daredevil-batman-sin-city-dies",
+     "tipo": "secundaria",
+     "respalda": "murió el domingo en Nueva York, según su hermano"
+    },
+    {
+     "fuente": "AP",
+     "autor": "AP",
+     "fecha": "2026-12-08",
+     "url": "https://apnews.com/article/frank-miller-dies-comics-300-sin-city-95ec60928078cc269048ab5b41ad311e",
+     "tipo": "secundaria",
+     "respalda": "obras: 300, Sin City, DKR"
+    },
+    {
+     "fuente": "r/batman",
+     "autor": "Reddit",
+     "fecha": "2026-12-08",
+     "url": "https://www.reddit.com/r/batman/comments/1yg0tfy/frank_miller_comic_book_titan_behind_batman_dark/",
+     "tipo": "secundaria",
+     "respalda": "reacción de la comunidad (4.7k pts)"
+    }
+   ],
+   "puntaje": 76,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "ms-marvel-doomsday",
+   "titular": "Marvel confirma a Iman Vellani como Ms. Marvel en Avengers: Doomsday, con los Jóvenes Vengadores",
+   "categoria": "cine",
+   "franquicia": "MCU / Avengers: Doomsday",
+   "fecha_original": "2026-12-10",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 92,
+   "confianza_razon": "Silla con su nombre en el podcast oficial Countdown to Avengers: Doomsday; Variety y TheWrap lo recogen.",
+   "urgencia": "inmediata",
+   "urgencia_razon": "A 7 días del estreno; cada confirmación de elenco caduca en días.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 9,
+    "momentum": 8,
+    "oportunidad_tiempo": 9,
+    "curiosidad": 6,
+    "retencion": 5,
+    "originalidad": 5,
+    "credibilidad": 10,
+    "mercado": 6
+   },
+   "senales": [
+    "medido: «ms marvel avengers doomsday» esta semana: 0 videos en español en el corte, 8 con 100k+ en inglés (top 13M, probablemente videos amplios de Doomsday)",
+    "medido: barrido: 3 medios en español (Excélsior) y 7 en inglés",
+    "cualitativo: encaja en la serie camino-a-doomsday; Young Avengers es un ángulo de cómic"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "El episodio final del podcast oficial de cuenta regresiva mostró la silla de Iman Vellani: Kamala Khan vuelve en Doomsday.",
+    "que_es_nuevo": "Confirmación oficial; Variety la sitúa con los Jóvenes Vengadores.",
+    "por_que_importa": "Completa el grupo joven del MCU a una semana del estreno.",
+    "contexto": "Kamala reclutó a Kate Bishop en la escena post créditos de The Marvels (2023).",
+    "confirmado": [
+     "regreso de Vellani"
+    ],
+    "incierto": [
+     "peso del papel",
+     "qué otros Jóvenes Vengadores salen"
+    ],
+    "reaccion": "Positiva; ComicBook señala que estuvo «escondida a la vista» por semanas.",
+    "interes_creciente": "Alto por cercanía del estreno."
+   },
+   "contenido": {
+    "titulos": [
+     "Ms. Marvel ESTÁ en Avengers: Doomsday (y trae a los Jóvenes Vengadores)",
+     "Confirmado: Kamala Khan vuelve en Doomsday",
+     "Los Jóvenes Vengadores llegan en Doomsday: quiénes son"
+    ],
+    "angulo": "Capítulo de camino-a-doomsday: quiénes son los Jóvenes Vengadores en el cómic y quién ya está en el MCU.",
+    "hook": "A siete días del estreno, Marvel confirmó a otra Vengadora, y no viene sola.",
+    "formato": "short",
+    "duracion": "Short 35 s",
+    "puntos": [
+     "la silla del podcast",
+     "escena post créditos de The Marvels",
+     "Jóvenes Vengadores del cómic vs MCU",
+     "pregunta: ¿quién falta?"
+    ],
+    "miniatura": "Portada vertical Kamala + insignia de Doomsday, texto «CONFIRMADA».",
+    "seguimiento": [
+     "recuento de cameos tras el estreno"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Variety",
+     "autor": "Variety",
+     "fecha": "2026-12-10",
+     "url": "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/",
+     "tipo": "secundaria",
+     "respalda": "Vellani en Doomsday con los Jóvenes Vengadores"
+    },
+    {
+     "fuente": "TheWrap",
+     "autor": "TheWrap",
+     "fecha": "2026-12-10",
+     "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/",
+     "tipo": "secundaria",
+     "respalda": "silla con su nombre, confirmación oficial"
+    }
+   ],
+   "puntaje": 74,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "reeves-batman-gunn-descarrilo",
+   "titular": "Matt Reeves vuelve a Warner con un acuerdo de tres años, y un reporte dice que Gunn «descarriló» sus planes de Batman",
+   "categoria": "cine",
+   "franquicia": "Batman / DC",
+   "fecha_original": "2026-12-09",
+   "clasificacion": "REPORTADO",
+   "confianza": 70,
+   "confianza_razon": "El acuerdo es exclusiva de THR; lo de «descarriló» es la lectura del mismo reporte, sin versión de Gunn.",
+   "urgencia": "oportuna",
+   "urgencia_razon": "Ligado a la salida de Gunn y la nueva dirección de DC Studios; dura esta semana.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 6,
+    "oportunidad_tiempo": 6,
+    "curiosidad": 8,
+    "retencion": 6,
+    "originalidad": 7,
+    "credibilidad": 7,
+    "mercado": 9
+   },
+   "senales": [
+    "medido: «matt reeves james gunn batman» esta semana: 0 videos en español; top 149k en inglés",
+    "medido: autocompletado: «the batman matt reeves» (15 hits)",
+    "medido: barrido: 9 medios, tema caliente «matt reeves» (10 medios)",
+    "cualitativo: Cosmic Book News atribuye a Gunn una salida de Pattinson: RUMOR sin respaldo, no usar como eje"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "THR: Reeves firma acuerdo de primera opción por tres años con Warner Bros. Pictures; el mismo reporte dice que parte de sus planes de Batman se descarrilaron con la creación de DC Studios.",
+    "que_es_nuevo": "Reeves vuelve tras salir en 2025; Gunn quería al Batman de Pattinson en proyectos de Superman (GamesRadar).",
+    "por_que_importa": "Con Gunn fuera, el Batman de Reeves podría pasar a ser central en DC.",
+    "contexto": "The Batman Part II en producción; The Penguin ganó 9 Emmy.",
+    "confirmado": [
+     "acuerdo de Reeves con WB (THR exclusiva)"
+    ],
+    "incierto": [
+     "que Gunn «descarrilara» los planes",
+     "Batman de Pattinson en el DCU"
+    ],
+    "reaccion": "Debate fuerte en r/DC_Cinematic.",
+    "interes_creciente": "Forbes especula que The Batman tome el DCU."
+   },
+   "contenido": {
+    "titulos": [
+     "¿James Gunn saboteó a The Batman? Lo que dice el reporte",
+     "Matt Reeves vuelve a Warner: ¿el Batman de Pattinson entra al DCU?",
+     "Gunn se fue y Matt Reeves volvió: qué cambia para Batman"
+    ],
+    "angulo": "Polémica explicada con sellos: CONFIRMADO el acuerdo, FILTRACIÓN «según THR» lo del choque, TEORÍA el futuro.",
+    "hook": "James Gunn salió de DC, y justo ahora Matt Reeves vuelve a Warner. No es casualidad.",
+    "formato": "ambos",
+    "duracion": "Short 40 s + largo 8 min",
+    "puntos": [
+     "el acuerdo",
+     "qué se dice que pasó con Gunn",
+     "Pattinson en Superman: qué se planeaba",
+     "qué puede pasar con Latcham",
+     "pregunta: ¿un solo Batman?"
+    ],
+    "miniatura": "Pattinson Batman de frente + Gunn tachado; texto «¿SABOTAJE?» con sello FILTRACIÓN.",
+    "seguimiento": [
+     "declaraciones de Latcham",
+     "The Batman Part II"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "The Hollywood Reporter",
+     "autor": "THR",
+     "fecha": "2026-12-09",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344/",
+     "tipo": "secundaria",
+     "respalda": "acuerdo de primera opción y planes descarrilados"
+    },
+    {
+     "fuente": "GamesRadar+",
+     "autor": "GamesRadar+",
+     "fecha": "2026-12-09",
+     "url": "https://www.gamesradar.com/entertainment/dc-movies/james-gunn-reportedly-wanted-robert-pattinsons-batman-to-appear-in-certain-superman-projects-before-he-left-dc-studios/",
+     "tipo": "secundaria",
+     "respalda": "Gunn quería a Pattinson en proyectos de Superman"
+    },
+    {
+     "fuente": "Forbes",
+     "autor": "Paul Tassi",
+     "fecha": "2026-12-09",
+     "url": "https://www.forbes.com/sites/paultassi/2026/12/09/matt-reeves-the-batman-taking-over-the-dcu-could-happen-soon/",
+     "tipo": "secundaria",
+     "respalda": "contexto y especulación del futuro"
+    }
+   ],
+   "puntaje": 72,
+   "sello": "FILTRACIÓN"
+  },
+  {
+   "id": "gta6-goty-tga-2026",
+   "titular": "GTA 6 gana Juego del Año en The Game Awards 2026 con 8 premios",
+   "categoria": "videojuegos",
+   "franquicia": "Grand Theft Auto",
+   "fecha_original": "2026-12-10",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 95,
+   "confianza_razon": "Resultados oficiales de la gala; Variety, Polygon, VGC, Engadget.",
+   "urgencia": "inmediata",
+   "urgencia_razon": "Noticia de la noche anterior.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 9,
+    "momentum": 9,
+    "oportunidad_tiempo": 8,
+    "curiosidad": 5,
+    "retencion": 5,
+    "originalidad": 4,
+    "credibilidad": 10,
+    "mercado": 4
+   },
+   "senales": [
+    "medido: «game awards 2026 gta 6» esta semana: 3 videos en español, 6 con 100k+ (top 307k)",
+    "medido: Reddit: 7 hilos con 10k comentarios en total sobre GTA 6 en TGA",
+    "medido: autocompletado: «game awards gta 6», «gta 6 game of the year edit»",
+    "cualitativo: el canal tiene catálogo de GTA (evolución, mejores momentos) para enlazar"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "GTA 6 ganó Mejor Juego y 8 premios en total.",
+    "que_es_nuevo": "Récord: Variety dice que rompe la marca histórica de la gala.",
+    "por_que_importa": "Cierra el año del juego más esperado; Digital Trends reporta GTA Online 6 para verano 2027 (sin confirmar).",
+    "contexto": "Llegaba con 8-9 nominaciones.",
+    "confirmado": [
+     "GOTY",
+     "8 premios"
+    ],
+    "incierto": [
+     "GTA Online 6 en verano 2027 (reporte)",
+     "fecha en PC"
+    ],
+    "reaccion": "Megahilos enormes; parte de la comunidad critica el «barrido».",
+    "interes_creciente": "Alto pero ya disputado."
+   },
+   "contenido": {
+    "titulos": [
+     "GTA 6 arrasó en The Game Awards: los 8 premios",
+     "GTA 6 es el Juego del Año (y rompió un récord)",
+     "¿Merecía GTA 6 ganar todo? The Game Awards 2026"
+    ],
+    "angulo": "Short de récord + debate; enlaza a la evolución del GTA.",
+    "hook": "GTA 6 no solo ganó el Juego del Año: se llevó ocho premios en una noche.",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "los 8 premios",
+     "el récord",
+     "a quién le ganó",
+     "pregunta: ¿merecido?"
+    ],
+    "miniatura": "Portada Lucia + trofeo, texto «8».",
+    "seguimiento": [
+     "GTA Online 6 cuando se confirme",
+     "GTA 6 en PC"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Variety",
+     "autor": "Variety",
+     "fecha": "2026-12-11",
+     "url": "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/",
+     "tipo": "secundaria",
+     "respalda": "GOTY y récord"
+    },
+    {
+     "fuente": "VGC",
+     "autor": "VGC",
+     "fecha": "2026-12-11",
+     "url": "https://videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026",
+     "tipo": "secundaria",
+     "respalda": "Best Game y 8 premios en total"
+    }
+   ],
+   "puntaje": 70,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "tga-2026-sorpresas-cine-tv",
+   "titular": "Lo que The Game Awards 2026 trajo fuera del juego: Lady Gaga villana en The Witcher 4, BioShock 4, serie de Cyberpunk con Keanu Reeves y Fallout T3",
+   "categoria": "videojuegos",
+   "franquicia": "varias",
+   "fecha_original": "2026-12-10",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 90,
+   "confianza_razon": "Tráilers en la gala; lista de VGC y Variety.",
+   "urgencia": "alta",
+   "urgencia_razon": "Resúmenes de la gala pierden valor en 48 h.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 7,
+    "momentum": 9,
+    "oportunidad_tiempo": 8,
+    "curiosidad": 7,
+    "retencion": 7,
+    "originalidad": 4,
+    "credibilidad": 10,
+    "mercado": 3
+   },
+   "senales": [
+    "medido: barrido: tema caliente «game awards» en 28 medios; 7 medios en español con resumen",
+    "medido: autocompletado «bioshock 4» (8 hits)",
+    "cualitativo: los resúmenes en español ya están por todos lados (Vandal, LevelUp, ESPN)"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "TGA mostró The Witcher 4 (2028, Lady Gaga como villana), BioShock: Memento Mori y remake de BioShock, Night City Stories (Netflix 2027, Keanu Reeves), Fallout T3 (verano 2027), KOTOR Remake (2027).",
+    "que_es_nuevo": "Todo lo anterior.",
+    "por_que_importa": "Cruces cine/TV con videojuegos, el punto medio de las tres verticales del canal.",
+    "contexto": "No aparecieron Iron Man de EA, Batman: Arkham ni «Ghostlights».",
+    "confirmado": [
+     "fechas y ventanas según VGC"
+    ],
+    "incierto": [],
+    "reaccion": "Megahilo r/Games con 4.4k comentarios.",
+    "interes_creciente": "Alto pero saturado."
+   },
+   "contenido": {
+    "titulos": [
+     "Lady Gaga es la villana de The Witcher 4 (y más sorpresas de TGA)",
+     "Keanu Reeves vuelve a Cyberpunk… en Netflix",
+     "Los 5 anuncios de The Game Awards que importan si ves películas"
+    ],
+    "angulo": "Shorts sueltos de cruce cine/TV; no competir con el resumen largo.",
+    "hook": "Lady Gaga va a ser la villana de The Witcher 4.",
+    "formato": "short",
+    "duracion": "Shorts de 25-30 s",
+    "puntos": [
+     "Gaga en Witcher 4",
+     "Keanu en Night City Stories",
+     "Fallout T3",
+     "BioShock 4"
+    ],
+    "miniatura": "Portadas con la cara del famoso + logo del juego.",
+    "seguimiento": [
+     "Fallout T3 tráiler completo"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "VGC",
+     "autor": "VGC",
+     "fecha": "2026-12-11",
+     "url": "https://videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026",
+     "tipo": "secundaria",
+     "respalda": "lista completa de anuncios"
+    },
+    {
+     "fuente": "Polygon",
+     "autor": "Polygon",
+     "fecha": "2026-12-11",
+     "url": "https://www.polygon.com/the-game-awards-2026-biggest-reveals-trailers-announcements/",
+     "tipo": "secundaria",
+     "respalda": "anuncios principales"
+    }
+   ],
+   "puntaje": 70,
+   "sello": "CONFIRMADO"
+  }
+ ],
+ "recomendaciones": {
+  "publicar_ya": {
+   "id": "injustice-3-oficial",
+   "porque": "DC + videojuego, anunciado hace horas, y en español hay 1 video esta semana contra 483k vistas en inglés. Short hoy y largo de «todo lo que sabemos» mañana."
+  },
+  "largo": {
+   "id": "frank-miller-legado-batman",
+   "porque": "La muerte ya está cubierta en español, pero «el hombre que inventó al Batman del cine» (cómic vs película) es evergreen, encaja con el formato lista del canal y tiene autocompletado (frank miller batman, batman vs superman)."
+  },
+  "short": {
+   "id": "doom-jugable-marvel-rivals",
+   "porque": "0 videos en español contra 1.37M en inglés, el tráiler lo abre Robert Downey Jr. (el Doom de Doomsday) y sale a una semana del estreno: Short perfecto para empujar al catálogo de Doom."
+  },
+  "vigilar": {
+   "id": "reeves-batman-gunn-descarrilo",
+   "porque": "Hueco total en español; si Latcham dice algo sobre Batman, sube a largo de inmediato."
+  },
+  "evergreen": {
+   "id": "frank-miller-legado-batman",
+   "porque": "El comparativo cómic vs película vive años y se reactiva con cada estreno de Batman o Daredevil."
+  }
+ },
+ "watchlist": [
+  {
+   "item": "Iron Man de EA, Batman: Arkham y «Ghostlights» no salieron en TGA 2026",
+   "tipo": "rumor",
+   "fecha": "2026-12-11",
+   "nota": "siguen como rumor; no repetir hasta un anuncio"
+  },
+  {
+   "item": "Dunesday: tracking de Doomsday en 470M+ (World of Reel), Reuters habla de récord de fin de semana",
+   "tipo": "estreno",
+   "fecha": "2026-12-21",
+   "nota": "Short con el número real vs tracking"
+  },
+  {
+   "item": "Doctor Doom jugable en Marvel Rivals",
+   "tipo": "estreno",
+   "fecha": "2027-01-08",
+   "nota": "Short con el kit cuando salga"
+  },
+  {
+   "item": "GTA Online 6 en verano 2027 (Digital Trends)",
+   "tipo": "rumor",
+   "fecha": "",
+   "nota": "solo reporte; esperar Rockstar"
+  },
+  {
+   "item": "Injustice 3 lanzamiento",
+   "tipo": "estreno",
+   "fecha": "2027-04-27",
+   "nota": "roster completo antes"
+  }
+ ],
+ "descartadas": [
+  {
+   "titular": "Taquilla de Hunger Games: Sunrise on the Reaping",
+   "razon": "fuera del núcleo del canal y sin ángulo"
+  },
+  {
+   "titular": "Spaceballs 2: primer tráiler",
+   "razon": "comedia fuera del nicho; la tracción de Reddit del barrido era del hilo de Spider-Verse"
+  },
+  {
+   "titular": "Sonic 4: primer tráiler",
+   "razon": "sin señales medidas y 33 h de antigüedad; candidata si se mide un hueco en español"
+  },
+  {
+   "titular": "Superman: Man of Tomorrow con nuevas escenas de Gunn",
+   "razon": "ya en reporte (corenswet-futuro-dc) sin dato nuevo fuerte"
+  },
+  {
+   "titular": "Harry Potter HBO, tráiler final",
+   "razon": "saturado en español y fuera de las tres verticales principales"
+  },
+  {
+   "titular": "Cómo entrenar a tu dragón 2 live action, tráiler",
+   "razon": "animación/familiar, sin ángulo propio"
+  },
+  {
+   "titular": "Notas deportivas y Bollywood del barrido",
+   "razon": "fuera del nicho"
+  }
+ ],
+ "limites": [
+  "Portal del canal: el snapshot falló por autenticación; sin afinidad medida esta corrida (se usó la del radar del 7-dic: Starfighter 67 vistas/h)",
+  "Google Trends no consultado",
+  "El corte «ms marvel avengers doomsday» trae videos amplios de Doomsday; la saturación real del ángulo Ms. Marvel no está aislada"
+ ]
+}

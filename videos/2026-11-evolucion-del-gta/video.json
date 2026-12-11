@@ -52,8 +52,16 @@
   "voz": "hecho",
   "montaje": "hecho",
   "entrega": "hecho",
-  "publicado": null
+  "publicado": "2026-12-11"
  },
- "youtube": {},
+ "youtube": {
+  "largo": "https://youtu.be/zLX2HmwtPV0",
+  "short-01": "https://youtu.be/Cfrmy5k_ViA",
+  "short-02": "https://youtu.be/dZeFpIC8EaU",
+  "short-03": "https://youtu.be/uTs19t4UfEU",
+  "short-04": "https://youtu.be/DPdpBgrFiK8",
+  "short-05": "https://youtu.be/SQ3DarL0UI0",
+  "short-06": "https://youtu.be/eeaj_UYCsJ8"
+ },
  "migrado_de": "content-creator/explicando/evolucion-del-gta"
 }

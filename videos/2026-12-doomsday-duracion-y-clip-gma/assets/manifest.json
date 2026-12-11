@@ -1,0 +1,93 @@
+{
+ "imagenes": [
+  {
+   "id": "endgame-trailer",
+   "archivo": "img/endgame-trailer.jpg",
+   "url": "https://i.ytimg.com/vi/TcMBFSGVi1c/maxresdefault.jpg",
+   "pagina": "https://www.youtube.com/watch?v=TcMBFSGVi1c",
+   "fuente": "Marvel Entertainment (YouTube)",
+   "pin": true,
+   "tam": "1280x720"
+  },
+  {
+   "id": "infinity-war-trailer",
+   "archivo": "img/infinity-war-trailer.jpg",
+   "url": "https://i.ytimg.com/vi/6ZfuNTqbHE8/maxresdefault.jpg",
+   "pagina": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
+   "fuente": "Marvel Entertainment (YouTube)",
+   "pin": true,
+   "tam": "1280x720"
+  },
+  {
+   "id": "wakanda-forever-trailer",
+   "archivo": "img/wakanda-forever-trailer.jpg",
+   "url": "https://i.ytimg.com/vi/_Z3QKkl1WyM/maxresdefault.jpg",
+   "pagina": "https://www.youtube.com/watch?v=_Z3QKkl1WyM",
+   "fuente": "Marvel Entertainment (YouTube)",
+   "pin": true,
+   "tam": "1280x720"
+  },
+  {
+   "id": "eternals-trailer",
+   "archivo": "img/eternals-trailer.jpg",
+   "url": "https://i.ytimg.com/vi/x_me3xsvDgk/maxresdefault.jpg",
+   "pagina": "https://www.youtube.com/watch?v=x_me3xsvDgk",
+   "fuente": "Marvel Entertainment (YouTube)",
+   "pin": true,
+   "tam": "1280x720"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "clip-gma",
+   "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ",
+   "nota": "clip oficial «We've Got Trust Issues» (Marvel Entertainment, 8-dic-2026, 49 s)"
+  },
+  {
+   "id": "thor-steve",
+   "url": "https://www.youtube.com/watch?v=Grd_L0JjeOk",
+   "nota": "clip oficial «Thor & Steve» (Marvel Entertainment, 7-dic-2026, 48 s)"
+  },
+  {
+   "id": "thor-teaser",
+   "url": "https://www.youtube.com/watch?v=1clWprLC5Ak",
+   "nota": "teaser «Thor Will Return» (Marvel Entertainment): plegaria a Odín"
+  },
+  {
+   "id": "final-trailer",
+   "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "nota": "tráiler final oficial (Marvel Entertainment)"
+  },
+  {
+   "id": "dyw-trailer",
+   "url": "https://www.youtube.com/watch?v=73_1biulkYk",
+   "nota": "Deadpool & Wolverine tráiler oficial (Marvel)"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "clip-fellowship",
+   "fuente": "clip-gma",
+   "inicio": 28.25,
+   "fin": 33.45,
+   "tipo": "voz",
+   "nota": "Bestia: «it seems appropriate we experience this event as a unified fellowship»"
+  },
+  {
+   "id": "clip-bourbon",
+   "fuente": "clip-gma",
+   "inicio": 38.8,
+   "fin": 44.75,
+   "tipo": "voz",
+   "nota": "Yelena: «You have vodka?» … Gambito: «Ain't got no more bourbon, though, I can tell you that»"
+  },
+  {
+   "id": "thor-plegaria",
+   "fuente": "thor-teaser",
+   "inicio": 40.15,
+   "fin": 47.15,
+   "tipo": "voz",
+   "nota": "Thor: «so that I may fight once more. Defeat one more enemy and return home to her»"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+"""TEORÍA 7 · Doom colecciona seres ancla. Se llevó a Banner (CONFIRMADO), Maestro y seres ancla (TEORÍA). Medidor 3."""
+from esc_largo._k import tag, tv, fz, still, titulo, medidor, REF, DYW, LEFT, RIGHT
+
+
+def build(S):
+    s = S.scene(S.t0, bg="doom", enter="cut", color="doom")
+    fz(s, "dw", REF, 720, at=None, kb=S.peek("Esto sí es oficial"), scale=1.12)
+    titulo(s, 7, "DOOM COLECCIONA HÉROES", S.t0 + 0.2)
+    t = S.w("Está juntando piezas")
+    s.text("jp", "ESTÁ JUNTANDO PIEZAS", "kw", "amarillo", 960, 160, t, size=90, rot=-3)
+    s = S.scene(S.w("Esto sí es oficial"), bg="ciencia", enter="cut", color="ciencia")
+    fz(s, "bn", REF, 725, at=None, kb=S.peek("Y de ahí sale"), scale=1.15)
+    tag(s, "C", s.start + 0.1)
+    t = S.w("se lleva a Bruce Banner")
+    s.text("bb", "SE LLEVÓ A BANNER", "ttl", "amarillo", 960, 930, t, size=100, rot=-4, misreg=True)
+    s.sfx("slam", t, -6)
+
+    s = S.scene(S.w("Y de ahí sale"), bg="papel", enter="pageflip")
+    fz(s, "mc", REF, 760, (120, 120, 640, 860), at=s.start + 0.05, frm="L", rot=-3)
+    tag(s, "T", s.start + 0.2, x=1650)
+    t = S.w("tipo Maestro")
+    fz(s, "mv", REF, 770, (860, 160, 980, 700), at=t - 0.2, frm="R", rot=2, kb=S.peek("Y luego están"), scale=1.08)
+    s.text("ma", "MAESTRO", "ttl", "doom", 1350, 960, t, size=150, rot=-5, misreg=True)
+    t = S.w("la fuerza del gigante")
+    s.text("cf", "CEREBRO + FUERZA", "kw", "rojo", 440, 1020, t - 0.6, size=64, rot=-3)
+
+    s = S.scene(S.w("Y luego están"), bg="multi", enter="cut", color="multi")
+    tv(s, "dp", DYW, 43.0, s.start, S.peek("La teoría dice") - s.start + 0.1)
+    t = S.w("seres ancla")
+    s.cinta("sa", "SERES ANCLA", color="multi", top=120, rot=-4, at=t)
+    t = S.w("el universo se apaga")
+    s.text("ap", "SI MUERE, SU UNIVERSO SE APAGA", "kw", "amarillo", 960, 930, t - 0.6, size=70, rot=-3)
+    s = S.scene(S.w("La teoría dice"), bg="doom", enter="cut", color="doom")
+    tag(s, "T", s.start + 0.1, x=960)
+    fz(s, "wv", REF, 790, (80, 200, 860, 600), at=s.start + 0.1, frm="L", rot=-3, label="WOLVERINE")
+    fz(s, "tb", REF, 548, (980, 200, 860, 600), at=s.start + 0.4, frm="R", rot=3, label="TOBEY", pos="65% 40%")
+    t = S.w("o controlar")
+    s.text("sc", "¿SALVAR O CONTROLAR?", "kw", "amarillo", 960, 930, t - 0.4, size=86, rot=-3)
+
+    t = S.w("Medidor de pistas")
+    s = S.scene(t, bg="papel", enter="pageflip")
+    fz(s, "bn2", REF, 725, (60, 160, 1000, 640), at=t + 0.02, frm="L", rot=-3)
+    medidor(s, "m7", 3, t + 0.1)
+    t = S.w("El secuestro es real")
+    s.text("sr", "SECUESTRO: REAL", "kw", "heroe", 1500, 260, t, size=76, rot=-3)
+    t = S.w("La colección es teoría")
+    s.text("ct", "COLECCIÓN: TEORÍA", "kw", "multi", 1500, 400, t, size=76, rot=3)

@@ -1,0 +1,165 @@
+{
+ "imagenes": [
+  {
+   "id": "infamous-iron-man-portada",
+   "archivo": "img/infamous-iron-man-portada.jpg",
+   "url": "https://i0.wp.com/ultimatecomics.com/wp-content/uploads/2022/07/Scan_20220711-4.jpg",
+   "pagina": "https://ultimatecomics.com/product/infamous-iron-man-1-a-cover-alex-maleev-doctor-doom-bendis-marvel-2016/",
+   "fuente": "ultimatecomics",
+   "pin": false,
+   "tam": "1971x3046"
+  },
+  {
+   "id": "hail-hydra-panel",
+   "archivo": "img/hail-hydra-panel.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2016/09/Captain-America-Hail-Hydra.jpg",
+   "pagina": "https://screenrant.com/captain-america-hydra-evil-explained/",
+   "fuente": "screenrant",
+   "pin": false,
+   "tam": "1700x849"
+  },
+  {
+   "id": "demon-armor-portada",
+   "archivo": "img/demon-armor-portada.jpg",
+   "url": "https://i.pinimg.com/originals/f6/ae/dd/f6aedd6d5c31a63bab79a9ecb46b2790.jpg",
+   "pagina": "https://www.pinterest.com/pin/815784920039373099/",
+   "fuente": "pinterest",
+   "pin": true,
+   "tam": "900x1291"
+  },
+  {
+   "id": "feige-rdj",
+   "archivo": "img/feige-rdj.jpg",
+   "url": "https://variety.com/wp-content/uploads/2025/07/GettyImages-2183906833.jpg",
+   "pagina": "https://variety.com/2025/film/news/marvel-kevin-feige-robert-downey-jr-miles-morales-1236465488/",
+   "fuente": "variety",
+   "pin": false,
+   "tam": "4908x3272"
+  },
+  {
+   "id": "doombots-comic",
+   "archivo": "img/doombots-comic.jpg",
+   "url": "https://cdn.nerdist.com/wp-content/uploads/2024/07/29151308/Doombots.jpg",
+   "pagina": "https://nerdist.com/article/doctor-doom-complete-marvel-comics-history",
+   "fuente": "nerdist",
+   "pin": false,
+   "tam": "1200x676"
+  },
+  {
+   "id": "consejo-kangs",
+   "archivo": "img/consejo-kangs.jpg",
+   "url": "https://i.kym-cdn.com/entries/icons/facebook/000/045/257/kangcouncil.jpg",
+   "pagina": "https://knowyourmeme.com/memes/kang-council-cheering",
+   "fuente": "knowyourmeme",
+   "pin": false,
+   "tam": "3000x1680"
+  },
+  {
+   "id": "moon-knight-isaac",
+   "archivo": "img/moon-knight-isaac.jpg",
+   "url": "https://media.thepopverse.com/media/moon-knight-show-2ffhvk2ewq0exf3yvejkcywowy.jpg",
+   "pagina": "https://www.thepopverse.com/tv-mcu-moon-knight-oscar-isaac-return-future",
+   "fuente": "popverse",
+   "pin": false,
+   "tam": "2832x1576"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "ref-ttc",
+   "url": "https://www.youtube.com/watch?v=SBieQlzhc7Y",
+   "nota": "The Top Comics, «Las teorías más LOCAS de Avengers Doomsday» (6-dic-2026). Rótulos abajo-izq: se recorta con zoom 1.27 desde arriba. Evitar 529-536 (CTA), 635-640 (Patrick Stewart), 731-739 y 1316-1325 (viggle.ai), streamers, 1428+ (cierre del canal). Mapa: assets/video/_mapas/ref-ttc.json"
+  },
+  {
+   "id": "spot-steve-vuela",
+   "url": "https://www.youtube.com/watch?v=tWV0YhUjvjg",
+   "nota": "spot Steve en Latveria con Mjolnir, tumba, vuelo (ONE Media, 27-nov) · reusado de 2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "spot-marvel-31",
+   "url": "https://www.youtube.com/watch?v=UfNu7pcR0e8",
+   "nota": "spot oficial Marvel Entertainment 31 s, limpio · reusado de 2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "spot-trono",
+   "url": "https://www.youtube.com/watch?v=D7uu22_LIQU",
+   "nota": "spot Steve y Thor confrontan a Doom en el trono · reusado de 2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "spot-centinelas",
+   "url": "https://www.youtube.com/watch?v=0cczh_o09iI",
+   "nota": "spot oficial Thor y Cíclope vs Centinelas (GSC Cinemas) · reusado de 2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "spot-jp-30",
+   "url": "https://www.youtube.com/watch?v=IRhdfl7p6d0",
+   "nota": "spot oficial Marvel Japón «Story» 30 s (rayos dorados) · reusado de 2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "trailer-final",
+   "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "nota": "tráiler final oficial (Marvel Entertainment) · reusado de 2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "dyw-trailer",
+   "url": "https://www.youtube.com/watch?v=73_1biulkYk",
+   "nota": "Deadpool & Wolverine tráiler oficial (Marvel) · reusado de 2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "spot-tgv",
+   "url": "https://www.youtube.com/watch?v=DzgorMtx38c",
+   "nota": "spot oficial 15 s Magneto vs Doom (TGV Cinemas, 26-nov) · reusado de 2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "lf04-trailer",
+   "url": null,
+   "nota": " · reusado de 2026-11-analisis-trailer-final-doomsday"
+  },
+  {
+   "id": "endgame-mjolnir",
+   "url": "https://www.youtube.com/watch?v=5v0ZA47ZL8Y",
+   "nota": "Marvel Entertainment, clip oficial · reusado de 2026-12-personajes-doomsday-ranking-de-poder"
+  },
+  {
+   "id": "the-return",
+   "url": "https://www.youtube.com/watch?v=Fg0jyss_YnU",
+   "nota": "The Return oficial, Marvel Entertainment (RDJ en Comic-Con) · reusado de 2026-11-magneto-vs-doom"
+  },
+  {
+   "id": "special-look",
+   "url": "https://www.youtube.com/watch?v=X1aFkAkFASk",
+   "nota": "Special Look oficial, Marvel Entertainment (Magneto con cabestrillo en 0:19) · reusado de 2026-11-magneto-vs-doom"
+  },
+  {
+   "id": "lf-t04-steve-bebe-vidas-robadas",
+   "url": null,
+   "nota": " · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday"
+  },
+  {
+   "id": "lf-t03-victor-hiciste-esto",
+   "url": null,
+   "nota": " · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday"
+  },
+  {
+   "id": "lf-t01-latveria-victor-listo",
+   "url": null,
+   "nota": " · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday"
+  },
+  {
+   "id": "lf-t06-soy-doom-centinelas",
+   "url": null,
+   "nota": " · reusado de 2026-11-lo-que-debes-saber-antes-de-doomsday"
+  },
+  {
+   "id": "thor-steve",
+   "url": "https://www.youtube.com/watch?v=Grd_L0JjeOk",
+   "nota": "clip oficial «Thor & Steve» (Marvel Entertainment, 7-dic-2026, 48 s) · reusado de 2026-12-doomsday-duracion-y-clip-gma"
+  },
+  {
+   "id": "clip-gma",
+   "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ",
+   "nota": "clip oficial «We've Got Trust Issues» (Marvel Entertainment, 8-dic-2026, 49 s) · reusado de 2026-12-doomsday-duracion-y-clip-gma"
+  }
+ ],
+ "cortes": []
+}

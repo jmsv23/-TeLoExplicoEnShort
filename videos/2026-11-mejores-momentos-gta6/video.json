@@ -36,8 +36,12 @@
   "voz": "hecho",
   "montaje": "hecho",
   "entrega": "hecho",
-  "publicado": null
+  "publicado": "2026-12-11"
  },
- "youtube": {},
+ "youtube": {
+  "largo": "https://youtu.be/VMHn9t96vcY",
+  "short-01": "https://youtu.be/RFapCZ7wqAY",
+  "short-02": "https://youtu.be/mrbeG0CufCU"
+ },
  "migrado_de": "content-creator/explicando/mejores-momentos-de-gta6"
 }

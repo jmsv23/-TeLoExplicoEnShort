@@ -201,5 +201,8 @@
   "entrega": "hecho",
   "publicado": null
  },
- "youtube": {}
+ "youtube": {
+  "largo": "https://youtu.be/SoiN5B5y4tg",
+  "short-01": "https://youtu.be/9z2xLsg4LEE"
+ }
 }
