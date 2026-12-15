@@ -56,8 +56,11 @@ def bloques(v, pieza):
             if tipo == "vo":
                 n += 1
                 out.append({"type": "vo", "id": f"{s['id']}-{n:02d}", "sec": s["id"], "text": val, "tts": v.tts_text(val)})
-            else:
+            elif tipo == "clip":
                 out.append({"type": "clip", "id": f"{s['id']}-clip-{val}", "sec": s["id"], "clip": val})
+            else:
+                n += 1
+                out.append({"type": "pausa", "id": f"{s['id']}-pausa-{n:02d}", "sec": s["id"], "dur": float(val)})
     return out, g["direccion"]
 
 
@@ -144,7 +147,9 @@ def cmd_master(v, pieza):
             t += s
 
     for i, b in enumerate(blocks):
-        if prev_sec is not None:
+        es_pausa = b["type"] == "pausa"
+        anterior_pausa = i > 0 and blocks[i - 1]["type"] == "pausa"
+        if prev_sec is not None and not es_pausa and not anterior_pausa:
             sil(gaps["seccion"] if b["sec"] != prev_sec else
                 (gaps["clip"] if "clip" in (b["type"], blocks[i - 1]["type"]) else gaps["bloque"]))
         if b["sec"] != prev_sec:
@@ -152,7 +157,12 @@ def cmd_master(v, pieza):
                 tl["sections"][-1]["end"] = round(t, 3)
             tl["sections"].append({"id": b["sec"], "start": round(t, 3)})
         prev_sec = b["sec"]
-        if b["type"] == "vo":
+        if b["type"] == "pausa":
+            du = b["dur"]
+            tl["beats"].append({"type": "pausa", "id": b["id"], "sec": b["sec"],
+                                "start": round(t, 3), "end": round(t + du, 3)})
+            sil(du)
+        elif b["type"] == "vo":
             src = d / f"{b['id']}.wav"
             w = json.loads((d / f"{b['id']}.words.json").read_text())
             du = dur(src)
@@ -168,10 +178,11 @@ def cmd_master(v, pieza):
             du = dur(mp4)
             tl["beats"].append({"type": "clip", "id": b["id"], "sec": b["sec"], "clip": b["clip"],
                                 "start": round(t, 3), "end": round(t + du, 3)})
-        norm = d / f".n-{src.stem}.wav"
-        ff("-i", src, "-ac", "2", "-ar", SR, norm)
-        parts.append(norm)
-        t += du
+        if b["type"] != "pausa":
+            norm = d / f".n-{src.stem}.wav"
+            ff("-i", src, "-ac", "2", "-ar", SR, norm)
+            parts.append(norm)
+            t += du
     sil(gaps.get("cola", 1.5))
     tl["sections"][-1]["end"] = round(t, 3)
     tl["duration"] = round(t, 3)

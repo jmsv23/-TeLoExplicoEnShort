@@ -175,11 +175,12 @@ def frontmatter(txt):
 
 
 def parse_guion(txt, path="guion"):
-    """guion/<pieza>.md → {"direccion": str, "secciones": [{id, titulo, beats: [("vo", texto) | ("clip", nombre)]}]}
+    """guion/<pieza>.md → {"direccion": str, "secciones": [{id, titulo, beats: [("vo", texto) | ("clip", nombre) | ("pausa", segundos)]}]} 
 
     ## <id> · <título>          abre una sección (el id amarra las escenas: def <id>(S) en escenas/<pieza>.py)
     Una línea = un bloque de voz (se genera y se alinea por separado).
     [clip: nombre]              escena con sonido original (assets/video/cortes/<nombre>.mp4); el narrador calla.
+    [pausa 5]                   silencio explícito de 5 segundos (admite decimales).
     > nota / <!-- -->           comentarios: no se leen.
     """
     fm, body = frontmatter(txt)
@@ -196,7 +197,11 @@ def parse_guion(txt, path="guion"):
         if not secs:
             die(f"{path}: hay texto antes de la primera sección (## id · título)")
         m = re.match(r"^\[clip:\s*([^\]]+)\]$", s)
-        secs[-1]["beats"].append(("clip", m.group(1).strip()) if m else ("vo", s))
+        p = re.match(r"^\[pausa\s+([0-9]+(?:\.[0-9]+)?)\]$", s, re.I)
+        if p:
+            secs[-1]["beats"].append(("pausa", float(p.group(1))))
+        else:
+            secs[-1]["beats"].append(("clip", m.group(1).strip()) if m else ("vo", s))
     if not secs:
         die(f"{path}: el guion no tiene secciones")
     return {"direccion": fm.get("direccion", ""), "meta": fm, "secciones": secs}

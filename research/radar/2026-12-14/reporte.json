@@ -1,0 +1,624 @@
+{
+ "fecha": "2026-12-14",
+ "ventana": "72h",
+ "resumen": "Es la semana de Avengers: Doomsday y no hay ninguna historia que le compita. La premier es hoy (14-dic): las primeras reacciones salen esta noche y las reseñas completas el martes 15 a las 6 PM ET, con el estreno el jueves 18. Lo que más conviene es un Short de «primeras reacciones» en cuanto salgan y otro con la calificación de Rotten Tomatoes el martes: «doomsday rotten tomatoes» tiene 0 videos en español esta semana contra 16.6M en inglés. A eso se suma la frase de Joe Russo: «sabemos dónde va a estar la polémica, es premeditada» (Variety, Polygon), que tampoco tiene videos en español y encaja con el largo de teorías del canal. Fuera de Marvel, el tráiler de La caza de Gollum (Warner, 17-dic-2027) es lo más grande del día, pero en español ya hay 16 videos. Antes de producir algo nuevo hay que publicar los tres videos de Doomsday que ya están terminados (Doom a fondo, ranking de poder y duración + clip de GMA): pierden casi todo su valor después del 18.",
+ "historias": [
+  {
+   "id": "russo-polemica-premeditada",
+   "titular": "Joe Russo: «sabemos dónde va a estar la polémica de Doomsday, es premeditada», y no cambiará Secret Wars",
+   "categoria": "cine",
+   "franquicia": "Marvel / Avengers",
+   "fecha_original": "2026-12-13",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 92,
+   "confianza_razon": "Declaraciones de los directores en entrevista (exclusiva de ComicBook.com) recogidas por Variety, Polygon y GamesRadar.",
+   "urgencia": "alta",
+   "urgencia_razon": "Funciona hasta el estreno: después del 18 la «polémica» ya se sabe y el misterio se acaba.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 8,
+    "oportunidad_tiempo": 9,
+    "curiosidad": 10,
+    "retencion": 7,
+    "originalidad": 8,
+    "credibilidad": 10,
+    "mercado": 10
+   },
+   "senales": [
+    "medido: «russo doomsday controversia» esta semana: 20 videos, 0 en español; top 107k en inglés",
+    "medido: 6+ medios en inglés en 24 h (Variety, Polygon, CBR, ScreenRant, GamesRadar, Yahoo)",
+    "cualitativo: es un bucle abierto perfecto, «¿cuál es la polémica?», y el canal ya tiene el largo de teorías locas de Doomsday"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Joe y Anthony Russo dijeron que saben qué partes de Doomsday van a causar polémica, que eso es intencional y que la reacción del público no va a cambiar Secret Wars, que empieza a filmarse en 2027.",
+    "que_es_nuevo": "Admiten de antemano que habrá decisiones polémicas a propósito.",
+    "por_que_importa": "Abre la pregunta de qué es lo polémico: la muerte de un héroe, Doom con la cara de RDJ, los X-Men.",
+    "contexto": "Antes de Endgame ya hubo decisiones así (la muerte de Tony y la de Natasha).",
+    "confirmado": [
+     "la frase «premeditated»",
+     "Secret Wars no cambia"
+    ],
+    "incierto": [
+     "cuál es la polémica (todo lo que se diga es TEORÍA)"
+    ],
+    "reaccion": "Los fans en inglés especulan sobre muertes y sobre el final.",
+    "interes_creciente": "Sí, y en español nadie lo cubrió."
+   },
+   "contenido": {
+    "titulos": [
+     "Los Russo ya saben qué va a enojar a los fans de Doomsday",
+     "«Es premeditado»: la polémica que los Russo metieron en Doomsday",
+     "Doomsday va a ser polémica a propósito (y no lo van a cambiar)"
+    ],
+    "angulo": "La frase CONFIRMADA y luego 3 candidatas a «la polémica», con el sello TEORÍA, sacadas de nuestro largo de teorías.",
+    "hook": "Los directores de Doomsday ya saben qué parte de la película va a enojar a los fans… y lo hicieron a propósito.",
+    "formato": "short",
+    "duracion": "Short 35-45 s",
+    "puntos": [
+     "la cita exacta de Joe Russo",
+     "Secret Wars no cambiará",
+     "3 candidatas (TEORÍA)",
+     "pregunta de debate: ¿cuál crees que es?",
+     "enlace a teorías locas de Doomsday"
+    ],
+    "miniatura": "Rostro de Doom + texto «ES A PROPÓSITO».",
+    "seguimiento": [
+     "después del estreno: «la polémica era esto» (con spoilers, aparte)"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Variety",
+     "autor": "Variety",
+     "fecha": "2026-12-14",
+     "url": "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801",
+     "tipo": "secundaria",
+     "respalda": "la cita «premeditated» y que Secret Wars no cambia"
+    },
+    {
+     "fuente": "Polygon",
+     "autor": "Polygon",
+     "fecha": "2026-12-14",
+     "url": "https://www.polygon.com/avengers-doomsday-reviews-wont-change-secret-wars-story-russo-brothers-confirm/",
+     "tipo": "secundaria",
+     "respalda": "los Russo confirman que las reseñas no cambian Secret Wars"
+    },
+    {
+     "fuente": "ComicBook.com",
+     "autor": "ComicBook.com",
+     "fecha": "2026-12-13",
+     "url": "https://comicbook.com/movies/news/secret-wars-directors-reveal-if-doomsday-response-will-change-the-next-mcu-movie-exclusive/",
+     "tipo": "primaria",
+     "respalda": "entrevista exclusiva original"
+    }
+   ],
+   "puntaje": 87,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "doomsday-primeras-reacciones-rt",
+   "titular": "Avengers: Doomsday: primeras reacciones esta noche y reseñas (Rotten Tomatoes) el martes 15 a las 6 PM ET",
+   "categoria": "cine",
+   "franquicia": "Marvel / Avengers",
+   "fecha_original": "2026-12-14",
+   "clasificacion": "REPORTADO",
+   "confianza": 85,
+   "confianza_razon": "La premier del 14-dic la confirman varios medios; la hora del embargo viene de la cuenta EmbargoLiftsFor, citada por Church of Nerds y Forbes, sin comunicado de Disney.",
+   "urgencia": "inmediata",
+   "urgencia_razon": "Las reacciones salen esta noche y la calificación el martes; el pico de búsqueda dura de 24 a 48 h y luego se mezcla con el estreno.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 10,
+    "momentum": 10,
+    "oportunidad_tiempo": 10,
+    "curiosidad": 8,
+    "retencion": 5,
+    "originalidad": 5,
+    "credibilidad": 7,
+    "mercado": 8
+   },
+   "senales": [
+    "medido: «avengers doomsday rotten tomatoes» esta semana: 20 videos, 0 en español; top 16.6M en inglés",
+    "medido: «avengers doomsday primeras reacciones» esta semana: 7 videos en español, 11 con 100k+ (casi todos en inglés)",
+    "medido: el autocompletado todavía no sugiere «doomsday critica»: es demasiado pronto, la demanda llega con las reacciones",
+    "cualitativo: el canal tiene 10+ videos de Doomsday para enlazar desde el Short"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "La premier mundial de Avengers: Doomsday es el 14-dic con transmisión en vivo. Las reacciones en redes se esperan esta noche y las reseñas completas el martes 15 a las 6 PM ET.",
+    "que_es_nuevo": "La primera opinión sobre la película de la crítica y de quienes la vieron.",
+    "por_que_importa": "Es la película más esperada del año y la calificación decide la conversación de toda la semana del estreno.",
+    "contexto": "El canal construyó toda su serie camino-a-doomsday con vistas al 18-dic; este es el primer dato real sobre la película.",
+    "confirmado": [
+     "premier el 14-dic",
+     "estreno el 18-dic"
+    ],
+    "incierto": [
+     "la hora exacta del embargo (solo EmbargoLiftsFor)",
+     "el tono de las reacciones"
+    ],
+    "reaccion": "Expectativa alta; Bam Smack Pow dice que las reacciones tempranas «dicen todas lo mismo».",
+    "interes_creciente": "Sí: 16.6M en el top en inglés y nada en español sobre la calificación."
+   },
+   "contenido": {
+    "titulos": [
+     "Las primeras reacciones de Avengers: Doomsday ya salieron",
+     "La calificación de Avengers: Doomsday en Rotten Tomatoes",
+     "¿Doomsday es buena? Esto dice la crítica (sin spoilers)"
+    ],
+    "angulo": "Dos Shorts sin spoilers: el de las reacciones (esta noche) y el de la calificación (el martes). Los dos enlazan a «lo que debes saber antes de Doomsday».",
+    "hook": "Ya la vieron. Y lo primero que dicen de Avengers: Doomsday es esto.",
+    "formato": "short",
+    "duracion": "Short 30-40 s ×2",
+    "puntos": [
+     "3-4 reacciones citadas con nombre y medio",
+     "lo que se repite: Doom, el final, los X-Men",
+     "lo que NO dicen (sin spoilers)",
+     "la calificación el martes contra Endgame e Infinity War",
+     "CTA al largo de lo que debes saber"
+    ],
+    "miniatura": "Portada: Doom del tráiler + el número de RT gigante (o «¿ES BUENA?» en el de reacciones).",
+    "seguimiento": [
+     "Short de la taquilla real del 21-dic contra el tracking",
+     "largo con spoilers después del estreno"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Church of Nerds",
+     "autor": "Church of Nerds",
+     "fecha": "2026-12-12",
+     "url": "https://www.churchofnerds.com/blogs/news/avengers-doomsday-reviews-embargo-first-reactions-release-date",
+     "tipo": "secundaria",
+     "respalda": "embargo de reseñas el martes a las 6 PM ET (vía EmbargoLiftsFor)"
+    },
+    {
+     "fuente": "Forbes",
+     "autor": "Paul Tassi",
+     "fecha": "2026-12-14",
+     "url": "https://forbes.com/sites/paultassi/2026/12/14/heres-when-the-avengers-doomsday-rotten-tomatoes-review-score-is-live",
+     "tipo": "secundaria",
+     "respalda": "cuándo sale la calificación de Rotten Tomatoes"
+    },
+    {
+     "fuente": "Cosmic Book News",
+     "autor": "Cosmic Book News",
+     "fecha": "2026-12-13",
+     "url": "https://cosmicbook.news/doomsday-premiere-livestream",
+     "tipo": "secundaria",
+     "respalda": "premier transmitida el 14-dic; reacciones el lunes en la noche"
+    }
+   ],
+   "puntaje": 82,
+   "sello": "FILTRACIÓN"
+  },
+  {
+   "id": "caza-de-gollum-trailer",
+   "titular": "Primer tráiler de El Señor de los Anillos: La caza de Gollum (Andy Serkis, 17-dic-2027) con Jamie Dornan como Aragorn",
+   "categoria": "cine",
+   "franquicia": "El Señor de los Anillos",
+   "fecha_original": "2026-12-14",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 97,
+   "confianza_razon": "Tráiler oficial de Warner Bros.; Variety, THR, Collider y TheWrap coinciden en la fecha y el reparto.",
+   "urgencia": "inmediata",
+   "urgencia_razon": "El tráiler salió hace horas y se proyecta antes de Doomsday y Dune 3 este fin de semana.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 10,
+    "oportunidad_tiempo": 9,
+    "curiosidad": 7,
+    "retencion": 7,
+    "originalidad": 5,
+    "credibilidad": 10,
+    "mercado": 4
+   },
+   "senales": [
+    "medido: «la caza de gollum trailer» esta semana: 20 videos, 16 en español, pero solo 1 con 100k+ (el oficial, 5.36M)",
+    "medido: autocompletado: «el señor de los anillos la caza de gollum trailer español», «… teaser», «la caza de gollum avance»",
+    "cualitativo: fuera del eje Marvel/DC del canal; el ángulo de cronología (dónde cae entre El Hobbit y La Comunidad) es menos común"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Warner lanzó el primer teaser de La caza de Gollum, dirigida y protagonizada por Andy Serkis, que se estrena el 17-dic-2027.",
+    "que_es_nuevo": "Primer vistazo a Jamie Dornan como Aragorn, al Gandalf de Ian McKellen y a Kate Winslet, Anya Taylor-Joy y Leo Woodall.",
+    "por_que_importa": "Es la primera película de acción real de la Tierra Media desde 2014.",
+    "contexto": "Ocurre entre El Hobbit y La Comunidad del Anillo: Gandalf manda a Aragorn a cazar a Gollum.",
+    "confirmado": [
+     "fecha 17-dic-2027",
+     "Dornan como Aragorn",
+     "McKellen como Gandalf"
+    ],
+    "incierto": [
+     "los papeles de Winslet y Taylor-Joy"
+    ],
+    "reaccion": "Positiva; muchos comparan a Taylor-Joy con Legolas.",
+    "interes_creciente": "Alto, pero en español ya hay muchos videos."
+   },
+   "contenido": {
+    "titulos": [
+     "La caza de Gollum: lo que muestra el primer tráiler",
+     "Jamie Dornan es el nuevo Aragorn: primer tráiler de La caza de Gollum",
+     "Dónde va La caza de Gollum en la cronología de El Señor de los Anillos"
+    ],
+    "angulo": "Cronología: la parte de la historia que Tolkien cuenta en dos páginas y que esta película convierte en una aventura entera.",
+    "hook": "Esta película cuenta lo que pasó entre El Hobbit y La Comunidad del Anillo… y Tolkien lo resolvió en dos páginas.",
+    "formato": "short",
+    "duracion": "Short 40 s",
+    "puntos": [
+     "fecha y reparto",
+     "el hueco de la cronología",
+     "qué dice Tolkien sobre la caza",
+     "Gandalf y el nuevo Aragorn"
+    ],
+    "miniatura": "Gollum del tráiler + «17 DIC 2027».",
+    "seguimiento": [
+     "largo de cronología de la Tierra Media antes del estreno"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Variety",
+     "autor": "Variety",
+     "fecha": "2026-12-14",
+     "url": "https://variety.com/2026/film/news/lord-of-the-rings-hunt-for-gollum-trailer-jamie-dornan-aragorn-1236735912",
+     "tipo": "secundaria",
+     "respalda": "tráiler; Dornan como Aragorn"
+    },
+    {
+     "fuente": "The Hollywood Reporter",
+     "autor": "THR",
+     "fecha": "2026-12-14",
+     "url": "https://hollywoodreporter.com/movies/movie-news/lord-of-the-rings-the-hunt-for-gollum-trailer-1236775962",
+     "tipo": "secundaria",
+     "respalda": "estreno del tráiler"
+    },
+    {
+     "fuente": "Collider",
+     "autor": "Collider",
+     "fecha": "2026-12-14",
+     "url": "https://collider.com/the-lord-of-the-rings-the-hunt-for-gollum-first-teaser-trailer/",
+     "tipo": "secundaria",
+     "respalda": "teaser oficial de Warner Bros."
+    }
+   ],
+   "puntaje": 76,
+   "sello": "CONFIRMADO"
+  },
+  {
+   "id": "man-of-tomorrow-trailer-dunesday",
+   "titular": "El primer tráiler de Superman: Man of Tomorrow llegaría con Doomsday y Dune 3, mientras regresa a filmar escenas adicionales",
+   "categoria": "cine",
+   "franquicia": "DC / Superman",
+   "fecha_original": "2026-12-14",
+   "clasificacion": "REPORTADO",
+   "confianza": 70,
+   "confianza_razon": "Lo del tráiler en cines lo da ComicBook.com a partir de un teaser; lo de las escenas adicionales lo confirma Frank Grillo (CBR, ScreenRant). La trama filtrada de un test screening es RUMOR.",
+   "urgencia": "proxima",
+   "urgencia_razon": "Si el tráiler sale el 18-dic, hay que tener listo el Short para ese día.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 9,
+    "momentum": 7,
+    "oportunidad_tiempo": 7,
+    "curiosidad": 7,
+    "retencion": 6,
+    "originalidad": 6,
+    "credibilidad": 6,
+    "mercado": 9
+   },
+   "senales": [
+    "medido: «man of tomorrow trailer» esta semana: 20 videos, 0 en español; 8 con 100k+ (casi todos tráilers falsos)",
+    "medido: autocompletado: «man of tomorrow trailer release date», «… 2027», «… fan trailer»",
+    "cualitativo: llega en plena salida de Gunn de DC Studios (Latcham al mando)"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "Un teaser indica que el primer tráiler de Man of Tomorrow se presentará con Doomsday y Dune 3; Frank Grillo confirmó escenas adicionales esta semana.",
+    "que_es_nuevo": "Una ventana para el tráiler y las escenas adicionales 4 meses después de terminar el rodaje.",
+    "por_que_importa": "Es la primera película de Superman de la era post-Gunn y el tráiler llegaría frente al público más grande del año.",
+    "contexto": "Gunn dejó DC Studios; Corenswet dice que la película es «más cerebral».",
+    "confirmado": [
+     "escenas adicionales (Grillo)"
+    ],
+    "incierto": [
+     "la fecha exacta del tráiler",
+     "la trama filtrada (RUMOR)"
+    ],
+    "reaccion": "Expectativa, mucho tráiler falso circulando.",
+    "interes_creciente": "Sí."
+   },
+   "contenido": {
+    "titulos": [
+     "El tráiler de Man of Tomorrow ya tiene fecha",
+     "Superman vuelve a filmar: qué pasa con Man of Tomorrow",
+     "Man of Tomorrow: todo lo que sabemos antes del tráiler"
+    ],
+    "angulo": "Short el día del tráiler; mientras tanto, «todo lo que sabemos» sin dar la trama filtrada como hecho.",
+    "hook": "El primer tráiler de Superman: Man of Tomorrow va a salir junto a Avengers: Doomsday.",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "fecha del tráiler",
+     "escenas adicionales",
+     "Gunn fuera, Latcham dentro",
+     "lo que se rumora (FILTRACIÓN)"
+    ],
+    "miniatura": "Corenswet como Superman + «TRÁILER 18 DIC».",
+    "seguimiento": [
+     "análisis del tráiler cuadro por cuadro"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "ComicBook.com",
+     "autor": "ComicBook.com",
+     "fecha": "2026-12-14",
+     "url": "https://comicbook.com/movies/news/man-of-tomorrow-teaser-reveals-james-gunns-superman-sequel-trailer-is-releasing-on-doomsday/",
+     "tipo": "secundaria",
+     "respalda": "tráiler junto a Doomsday y Dune 3"
+    },
+    {
+     "fuente": "CBR",
+     "autor": "CBR",
+     "fecha": "2026-12-14",
+     "url": "https://cbr.com/man-of-tomorrow-frank-grillo-additional-filming-december",
+     "tipo": "secundaria",
+     "respalda": "escenas adicionales confirmadas por Grillo"
+    },
+    {
+     "fuente": "Comicbookmovie",
+     "autor": "Comicbookmovie",
+     "fecha": "2026-12-14",
+     "url": "https://comicbookmovie.com/superman/man-of-tomorrow/man-of-tomorrow-plot-leak-a-huge-dcu-debut-and-shocking-twist-ending-revealed-in-test-screening-breakdown-a231496",
+     "tipo": "secundaria",
+     "respalda": "trama filtrada de un test screening (RUMOR)"
+    }
+   ],
+   "puntaje": 73,
+   "sello": "FILTRACIÓN"
+  },
+  {
+   "id": "wanda-doomsday-kirby",
+   "titular": "Vanessa Kirby deja escapar que Wanda regresa en Avengers: Doomsday",
+   "categoria": "cine",
+   "franquicia": "Marvel / Scarlet Witch",
+   "fecha_original": "2026-12-11",
+   "clasificacion": "FILTRACION_CREIBLE",
+   "confianza": 75,
+   "confianza_razon": "La dice una actriz del reparto en una entrevista y encaja con la escena poscréditos de VisionQuest (Doom rescatando a Wanda), pero Marvel no lo confirma.",
+   "urgencia": "oportuna",
+   "urgencia_razon": "Vale hasta el estreno; después se resuelve en la película.",
+   "spoiler": true,
+   "dimensiones": {
+    "demanda": 8,
+    "momentum": 6,
+    "oportunidad_tiempo": 8,
+    "curiosidad": 8,
+    "retencion": 6,
+    "originalidad": 7,
+    "credibilidad": 7,
+    "mercado": 6
+   },
+   "senales": [
+    "medido: barrido: 8 notas en inglés (ComicBook, TheWrap, ScreenRant, IBTimes, Comicbookmovie) y Cinemascomics en español",
+    "cualitativo: el canal tiene el largo del Wandaverso antes de Doomsday: es un seguimiento natural"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "En una entrevista, Kirby habló de un personaje «que no te defrauda» y los fans lo leyeron como la confirmación de Wanda.",
+    "que_es_nuevo": "Primer indicio desde el reparto después de la escena poscréditos de VisionQuest.",
+    "por_que_importa": "Wanda contra Doom es una de las grandes teorías de la película.",
+    "contexto": "En VisionQuest, Doom saca a Wanda de los escombros de Multiverse of Madness.",
+    "confirmado": [
+     "la escena poscréditos de VisionQuest"
+    ],
+    "incierto": [
+     "la presencia de Wanda en Doomsday (sin anuncio)"
+    ],
+    "reaccion": "La llaman «la nueva Tom Holland».",
+    "interes_creciente": "Moderado."
+   },
+   "contenido": {
+    "titulos": [
+     "Vanessa Kirby se le escapó el regreso de Wanda",
+     "¿Wanda está en Doomsday? Una actriz lo dejó escapar",
+     "El spoiler de Vanessa Kirby sobre Scarlet Witch"
+    ],
+    "angulo": "Short de seguimiento que lleva al largo del Wandaverso.",
+    "hook": "Una actriz de Doomsday acaba de soltar el regreso que Marvel no quería que supieras.",
+    "formato": "short",
+    "duracion": "Short 30 s",
+    "puntos": [
+     "la frase de Kirby",
+     "la escena poscréditos de VisionQuest",
+     "Wanda contra Doom (TEORÍA)",
+     "enlace al Wandaverso"
+    ],
+    "miniatura": "Wanda + Kirby con la mano en la boca.",
+    "seguimiento": [
+     "confirmación en el estreno"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "ComicBook.com",
+     "autor": "ComicBook.com",
+     "fecha": "2026-12-12",
+     "url": "https://comicbook.com/movies/news/fantastic-fours-vanessa-kirby-just-confirmed-another-unannounced-character-return-for-doomsday/",
+     "tipo": "secundaria",
+     "respalda": "la declaración de Kirby"
+    },
+    {
+     "fuente": "TheWrap",
+     "autor": "TheWrap",
+     "fecha": "2026-12-11",
+     "url": "https://www.thewrap.com/creative-content/movies/marvel-fans-react-vanessa-kirby-wanda-avengers-doomsday-spoiler/",
+     "tipo": "secundaria",
+     "respalda": "reacción de los fans"
+    }
+   ],
+   "puntaje": 71,
+   "sello": "FILTRACIÓN"
+  },
+  {
+   "id": "dunesday-preventa-amc-100m",
+   "titular": "Doomsday y Dune 3 superan los 100 millones de dólares en preventa solo en AMC",
+   "categoria": "cine",
+   "franquicia": "Marvel / Dune",
+   "fecha_original": "2026-12-14",
+   "clasificacion": "CONFIRMADO",
+   "confianza": 90,
+   "confianza_razon": "Lo anunció AMC y lo publican Variety y THR.",
+   "urgencia": "alta",
+   "urgencia_razon": "Es el dato previo a la taquilla del 21-dic.",
+   "spoiler": false,
+   "dimensiones": {
+    "demanda": 7,
+    "momentum": 8,
+    "oportunidad_tiempo": 8,
+    "curiosidad": 6,
+    "retencion": 4,
+    "originalidad": 4,
+    "credibilidad": 10,
+    "mercado": 6
+   },
+   "senales": [
+    "medido: barrido: «box office» es el bigrama más caliente (18 medios / 22 notas)",
+    "cualitativo: es un seguimiento de dunesday-doomsday-vs-dune; mejor meterlo en el Short de reacciones o en el de taquilla del 21"
+   ],
+   "cualitativo": false,
+   "hallazgos": {
+    "que_paso": "AMC reportó un récord de más de 100M USD en preventa para el fin de semana «Dunesday».",
+    "que_es_nuevo": "La cifra de preventa.",
+    "por_que_importa": "Anticipa un fin de semana histórico (tracking de 470M+ combinado).",
+    "contexto": "Ya se dio la historia del choque Doomsday contra Dune 3.",
+    "confirmado": [
+     "100M+ en preventa en AMC"
+    ],
+    "incierto": [
+     "cuánto corresponde a cada película"
+    ],
+    "reaccion": "Neutral.",
+    "interes_creciente": "Sí, hacia el fin de semana."
+   },
+   "contenido": {
+    "titulos": [
+     "Doomsday y Dune 3 rompen récord antes de estrenarse",
+     "100 millones antes del estreno: el Dunesday ya es histórico",
+     "Doomsday vs Dune 3: quién va ganando la preventa"
+    ],
+    "angulo": "No da para pieza propia: entra como dato en el Short de taquilla del 21-dic.",
+    "hook": "Faltan cuatro días y Doomsday ya rompió un récord.",
+    "formato": "short",
+    "duracion": "Short 25 s",
+    "puntos": [
+     "100M+ en AMC",
+     "tracking de 470M+",
+     "qué significa"
+    ],
+    "miniatura": "Doom contra Paul Atreides + «$100M».",
+    "seguimiento": [
+     "taquilla real del 21-dic"
+    ]
+   },
+   "evidencia": [
+    {
+     "fuente": "Variety",
+     "autor": "Variety",
+     "fecha": "2026-12-14",
+     "url": "https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-advance-sales-amc-theatres-1236973614/",
+     "tipo": "secundaria",
+     "respalda": "100M+ en preventa en AMC"
+    },
+    {
+     "fuente": "The Hollywood Reporter",
+     "autor": "THR",
+     "fecha": "2026-12-14",
+     "url": "https://hollywoodreporter.com/movies/movie-news/amc-theatres-100-million-advance-sales-1236775888",
+     "tipo": "secundaria",
+     "respalda": "récord de preventa de AMC"
+    }
+   ],
+   "puntaje": 67,
+   "sello": "CONFIRMADO"
+  }
+ ],
+ "recomendaciones": {
+  "publicar_ya": {
+   "id": "doomsday-primeras-reacciones-rt",
+   "porque": "Las reacciones salen esta noche y la calificación el martes; en español hay 0 videos sobre la calificación. Deja el Short preparado (plantilla y assets de Doom) y llénalo con las citas en cuanto salgan."
+  },
+  "largo": {
+   "id": "russo-polemica-premeditada",
+   "porque": "No hay largo nuevo que convenga antes del estreno: el largo de esta semana es publicar los que ya están terminados (Doom a fondo, ranking de poder). La frase de los Russo da para un Short que empuja al largo de teorías."
+  },
+  "short": {
+   "id": "russo-polemica-premeditada",
+   "porque": "CONFIRMADO, 0 videos en español y un bucle abierto natural («¿cuál es la polémica?»)."
+  },
+  "vigilar": {
+   "id": "man-of-tomorrow-trailer-dunesday",
+   "porque": "Si el tráiler sale el 18, es Short el mismo día; 0 videos en español."
+  },
+  "evergreen": {
+   "id": "caza-de-gollum-trailer",
+   "porque": "El ángulo de la cronología (entre El Hobbit y La Comunidad) vive hasta dic-2027."
+  }
+ },
+ "watchlist": [
+  {
+   "item": "Primeras reacciones de Avengers: Doomsday (redes)",
+   "tipo": "evento",
+   "fecha": "2026-12-14",
+   "nota": "Short de reacciones esta noche"
+  },
+  {
+   "item": "Embargo de reseñas de Doomsday: martes 6 PM ET",
+   "tipo": "evento",
+   "fecha": "2026-12-15",
+   "nota": "Short con la calificación de RT contra Endgame"
+  },
+  {
+   "item": "Tráiler de Superman: Man of Tomorrow con Doomsday",
+   "tipo": "anuncio",
+   "fecha": "2026-12-18",
+   "nota": "Short del tráiler el mismo día"
+  }
+ ],
+ "descartadas": [
+  {
+   "titular": "Zero A.D.: The Birth of Christ encabeza la taquilla",
+   "razon": "fuera del nicho"
+  },
+  {
+   "titular": "GTA 6: Rob Nelson frustrado tras 100 horas",
+   "razon": "dato menor, ya tenemos cobertura de GTA 6 en TGA"
+  },
+  {
+   "titular": "Resident Evil 0 Remake reiniciado (Dusk Golem)",
+   "razon": "RUMOR de un solo insider"
+  },
+  {
+   "titular": "Tu amigo y vecino Spider-Man T2 (13-ene)",
+   "razon": "animación de nicho; competiría con Doomsday esta semana"
+  },
+  {
+   "titular": "Feige: Miles Morales no estará en Secret Wars",
+   "razon": "ya cubierto en el video de Beyond the Spider-Verse"
+  },
+  {
+   "titular": "Taquilla de Bollywood (Eetha, Maatrubhumi)",
+   "razon": "fuera del nicho"
+  }
+ ],
+ "limites": [
+  "Reddit/discusiones: Brave no devolvió hilos en el barrido; sin score de comunidad",
+  "Google Trends no consultado",
+  "Contexto del portal del canal no consultado en esta corrida; se usó ./tl estado y las memorias de métricas",
+  "La hora del embargo viene de una cuenta de seguimiento (EmbargoLiftsFor), no de Disney"
+ ]
+}

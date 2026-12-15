@@ -132,6 +132,14 @@ class Seccion:
                 return b
         raise KeyError(f"[{self.id}] no hay clip {name}")
 
+    def pausa(self, n=1):
+        """(start, end) absolutos de la n-ésima pausa explícita de la sección."""
+        pausas = [b for b in self.beats if b["type"] == "pausa"]
+        if n < 1 or n > len(pausas):
+            raise KeyError(f"[{self.id}] no hay pausa {n}")
+        b = pausas[n - 1]
+        return b["start"], b["end"]
+
     def add(self, tipo, t, entrada="fundido", **p):
         self.shots.append(dict(tipo=tipo, t=max(self.t0, t - 0.12), entrada=entrada, p=p))
         return self

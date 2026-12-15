@@ -14,7 +14,7 @@ import subprocess
 from .proyecto import ROOT, Video, die
 
 
-def preview(slug, draft=True):
+def preview(slug, draft=True, tema=None):
     d = ROOT / "estilos" / slug
     pv = d / "preview"
     for f in ("guion.md", "escenas.py"):
@@ -27,7 +27,7 @@ def preview(slug, draft=True):
         (w / sub).mkdir(parents=True, exist_ok=True)
     (w / "video.json").write_text(json.dumps({
         "titulo": f"Preview {slug}", "formato": "short" if vertical else "largo+short", "estilo": slug, "voz": None,
-        "piezas": [{"id": pieza, "tipo": "short" if vertical else "largo"}], "musica": {}, "estado": {}}, indent=1))
+        "piezas": [{"id": pieza, "tipo": "short" if vertical else "largo"}], "musica": {}, "estado": {}, **({"tema": tema} if tema else {})}, indent=1))
     shutil.copy(pv / "guion.md", w / "guion" / f"{pieza}.md")
     shutil.copy(pv / "escenas.py", w / "escenas" / f"{pieza}.py")
     for f in (pv / "img").glob("*") if (pv / "img").exists() else []:

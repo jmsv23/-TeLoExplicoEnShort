@@ -1,0 +1,112 @@
+{
+  "descripcion": "Análisis audiovisual de un resumen narrado, cobertura continua y cuantificable.",
+  "contexto_obligatorio": true,
+  "cobertura": "planos",
+  "lista_hoja": "destacados",
+  "ajustar_palabras": {
+    "lista": "destacados",
+    "si": {
+      "uso": "escena_con_sonido"
+    }
+  },
+  "sistema": "Eres analista audiovisual. Mapea de forma consecutiva y exhaustiva todo el video de referencia. No recomiendes cortes ni juzgues.",
+  "instrucciones": "Analiza el video completo como referencia de formato resumen narrado para producir un resumen de Dune 1 y 2 (15-20 min, clips de película e ilustraciones). Contexto: Canal @TeLoExplicoEnShort en español; aquí se estudia la ejecución audiovisual del formato El Fedelobo.\n\nDevuelve planos consecutivos que cubran TODO el video, con granularidad por cambio visual y máximo aproximado 15 s. Para cada plano reporta inicio/fin, descripción, tipo de imagen (panel de cómic, ilustración, clip, texto en pantalla, mapa, rostro/facecam, otro), movimiento cámara/zoom/pan (incluida imagen fija), transición desde plano anterior, texto legible en pantalla literal o vacío, audio audible (música/SFX/voz/silencio) y descripción de música/SFX. Incluye resumen y duración. No inventes detalles no observables. Transcripción adjunta para contexto temporal.",
+  "esquema": {
+    "type": "object",
+    "properties": {
+      "resumen": {
+        "type": "string"
+      },
+      "duracion": "HMS",
+      "planos": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "inicio": "HMS",
+            "fin": "HMS",
+            "descripcion": {
+              "type": "string"
+            },
+            "tipo_imagen": {
+              "type": "string"
+            },
+            "movimiento": {
+              "type": "string"
+            },
+            "transicion": {
+              "type": "string"
+            },
+            "texto_pantalla": {
+              "type": "string"
+            },
+            "audio": {
+              "type": "string"
+            },
+            "musica_sfx": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "inicio",
+            "fin",
+            "descripcion",
+            "tipo_imagen",
+            "movimiento",
+            "transicion",
+            "texto_pantalla",
+            "audio",
+            "musica_sfx"
+          ]
+        }
+      },
+      "destacados": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "inicio": "HMS",
+            "fin": "HMS",
+            "titulo": {
+              "type": "string"
+            },
+            "por_que_retiene": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "inicio",
+            "fin",
+            "titulo",
+            "por_que_retiene"
+          ]
+        }
+      },
+      "evitar": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "inicio": "HMS",
+            "fin": "HMS",
+            "motivo": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "inicio",
+            "fin",
+            "motivo"
+          ]
+        }
+      }
+    },
+    "required": [
+      "resumen",
+      "duracion",
+      "planos",
+      "destacados",
+      "evitar"
+    ]
+  }
+}

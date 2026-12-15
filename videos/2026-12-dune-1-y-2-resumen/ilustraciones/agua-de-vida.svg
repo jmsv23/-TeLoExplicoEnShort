@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<g data-capa="0" class="cut"><rect width="1920" height="1080" fill="var(--noche)"/></g>
+<g data-capa="1" class="cut"><circle cx="1510" cy="155" r="82" fill="var(--papel)"/><circle cx="1690" cy="220" r="42" fill="var(--acento2)"/></g>
+<g data-capa="2" class="cut"><path d="M0 820Q400 650 800 790T1500 740T1920 790V1080H0Z" fill="var(--oxido)"/><circle cx="960" cy="470" r="280" fill="var(--noche)"/><circle cx="960" cy="470" r="220" fill="var(--sombra)"/></g>
+<g data-capa="3" class="cut"><path d="M720 900Q745 700 830 605L780 490 900 550 960 420 1020 550 1140 490 1090 605Q1175 710 1200 900Z" fill="var(--sombra)"/><path d="M790 900Q805 720 875 625L850 560 935 610 960 500 985 610 1070 560 1045 625Q1115 730 1130 900Z" fill="var(--noche)"/><path d="M760 890Q960 820 1160 890L1130 945H790Z" fill="var(--oxido)"/></g>
+<g data-capa="4" class="cut"><path d="M815 830Q960 790 1105 830L1065 900H855Z" fill="var(--sombra)"/><path d="M850 820Q960 785 1070 820L1035 870H885Z" fill="var(--acento2)"/><path d="M960 760C920 700 1000 680 960 620M900 755C860 715 920 690 895 660M1020 755C1060 715 1000 690 1025 660" fill="none" stroke="var(--acento2)" stroke-width="22" stroke-linecap="round"/></g>
+<g data-capa="5" class="cut" data-revela="brillo"><circle cx="960" cy="600" r="18" fill="var(--texto)"/><circle cx="895" cy="630" r="12" fill="var(--texto)"/><circle cx="1025" cy="630" r="12" fill="var(--texto)"/></g></svg>

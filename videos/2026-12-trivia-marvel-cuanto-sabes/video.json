@@ -1,0 +1,110 @@
+{
+ "titulo": "Trivia Marvel: ¿Cuánto sabes de…?",
+ "fecha": "2026-12-14",
+ "formato": "serie",
+ "estilo": "trivia",
+ "voz": "narrador-comics",
+ "serie": null,
+ "piezas": [
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "trivia-doctor-doom",
+   "gaps": {
+    "seccion": 0.25,
+    "bloque": 0.22,
+    "cola": 0.4
+   }
+  },
+  {
+   "id": "short-02",
+   "tipo": "short",
+   "slug": "trivia-endgame",
+   "gaps": {
+    "seccion": 0.25,
+    "bloque": 0.22,
+    "cola": 0.4
+   }
+  },
+  {
+   "id": "short-03",
+   "tipo": "short",
+   "slug": "trivia-x-men",
+   "gaps": {
+    "seccion": 0.25,
+    "bloque": 0.22,
+    "cola": 0.4
+   }
+  }
+ ],
+ "musica": {},
+ "pronunciacion": [
+  [
+   "Chris Hemsworth",
+   "Cris Jémsuorth"
+  ],
+  [
+   "Toby Kebbell",
+   "Tóbi Kébel"
+  ],
+  [
+   "Michael B. Jordan",
+   "Máikel Bi Yórdan"
+  ],
+  [
+   "Jamie Bell",
+   "Yéimi Bel"
+  ],
+  [
+   "Fantastic Four",
+   "Fantástic For"
+  ],
+  [
+   "Harley Keener",
+   "Járli Kíner"
+  ],
+  [
+   "Ned Leeds",
+   "Ned Lids"
+  ],
+  [
+   "Flash Thompson",
+   "Flash Tómpson"
+  ],
+  [
+   "Giant-Size",
+   "Yáiant Sáis"
+  ],
+  [
+   "Mister Sinister",
+   "Míster Sínister"
+  ],
+  [
+   "Comic-Con",
+   "Cómic Con"
+  ],
+  [
+   "Pedro Pascal",
+   "Pédro Pascál"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "short-01": "hecho",
+   "short-02": "hecho",
+   "short-03": "hecho"
+  },
+  "montaje": {
+   "short-01": "hecho",
+   "short-02": "hecho",
+   "short-03": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {}
+}

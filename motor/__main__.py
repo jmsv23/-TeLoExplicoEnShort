@@ -73,6 +73,7 @@ def main():
     p = sp.add_parser("preview", help="renderiza el preview de 10-15 s de un estilo (gate de nuevo-estilo)")
     p.add_argument("estilo")
     p.add_argument("--final", action="store_true", help="calidad final en vez de draft")
+    p.add_argument("--tema", help="tema visual para el preview, por ejemplo noche")
     p = sp.add_parser("planos", help="catálogo de planos, entradas y SFX de un estilo")
     p.add_argument("estilo")
     p = sp.add_parser("voces", help="listar | respaldar <slug> <nombre en Voicebox> | restaurar <slug>")
@@ -163,7 +164,7 @@ def main():
             A.hoja_fuente(v, a.args[0])
     elif c == "preview":
         from .preview import preview
-        preview(a.estilo, not a.final)
+        preview(a.estilo, not a.final, a.tema)
     elif c == "planos":
         from .build import catalogo
         catalogo(a.estilo)

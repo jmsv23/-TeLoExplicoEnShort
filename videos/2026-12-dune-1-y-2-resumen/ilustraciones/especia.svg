@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<g data-capa="0" class="cut"><rect width="1920" height="1080" fill="var(--papel)"/><circle cx="1480" cy="220" r="115" fill="var(--duna)"/></g>
+<g data-capa="1" class="cut"><path d="M0 450 Q320 330 620 440 T1240 420 T1920 390 L1920 1080 L0 1080Z" fill="var(--oxido)"/><path d="M0 518 Q300 390 600 490 T1200 478 T1920 445" fill="none" stroke="var(--duna)" stroke-width="20"/></g>
+<g data-capa="2" class="cut"><path d="M0 660 Q240 520 520 640 T1040 610 T1530 565 T1920 610 L1920 1080 L0 1080Z" fill="var(--duna)"/><path d="M0 725 Q260 590 540 685 T1120 655 T1600 625 T1920 655" fill="none" stroke="var(--papel)" stroke-width="19"/></g>
+<g data-capa="3" class="cut" fill="var(--sombra)"><path d="M1390 570 l0 -76 26 -27 27 27 0 76z M1377 496 l12 -28 12 28 M1450 496 l12 -28 12 28"/><path d="M1382 570 L1374 612 M1438 570 L1450 612" fill="none" stroke="var(--sombra)" stroke-width="12"/><path d="M1360 610 l62 -12 42 18 -62 12z" fill="var(--oxido)"/></g>
+<g data-capa="4" data-revela="chispas" class="cut" fill="var(--acento)"><path d="M420 590 l15 -34 12 27 30 -4 -20 22 10 28 -29 -16 -22 15 7 -27 -21 -18z M725 500 l12 -29 13 24 26 -2 -19 18 7 25 -25 -14 -21 13 6 -24 -18 -17z M1015 620 l14 -32 12 26 31 -4 -21 22 8 27 -28 -16 -24 14 7 -25 -20 -17z M1675 510 l12 -28 12 24 28 -3 -18 20 7 24 -24 -13 -22 13 6 -23 -17 -16z"/><circle cx="560" cy="555" r="9"/><circle cx="875" cy="570" r="8"/><circle cx="1200" cy="525" r="10"/></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<g data-capa="0" class="cut"><rect width="1920" height="1080" fill="var(--noche)"/><circle cx="260" cy="220" r="86" fill="var(--papel)"/><circle cx="435" cy="290" r="46" fill="var(--acento2)"/></g>
+<g data-capa="1" class="cut"><path d="M0 900Q450 780 900 890T1920 850V1080H0Z" fill="var(--oxido)"/><path d="M230 950V475Q280 225 530 180Q760 100 960 285Q1160 100 1400 180Q1660 255 1680 510V950Z" fill="var(--sombra)"/><path d="M330 930V510Q370 300 560 255Q770 185 960 390Q1150 185 1370 265Q1570 340 1590 535V930Z" fill="var(--noche)"/></g>
+<g data-capa="2" class="cut"><path d="M510 930Q455 800 560 680Q620 610 625 500Q740 615 700 720Q820 660 840 535Q950 680 875 790Q995 735 1015 625Q1125 790 1030 930Z" fill="var(--acento)"/><path d="M635 930Q595 825 680 745Q725 685 720 625Q800 700 770 785Q855 740 865 665Q940 790 875 930Z" fill="var(--duna)"/></g>
+<g data-capa="3" class="cut"><path d="M1240 355l145-70 130 28-85 48 100 6-145 52-145-16z M1510 445l145-70 130 28-85 48 100 6-145 52-145-16z" fill="var(--sombra)"/><path d="M1320 350l175-35M1590 440l175-35" stroke="var(--papel)" stroke-width="12"/></g>
+<g data-capa="4" class="cut"><path d="M340 400Q510 300 650 365T920 335T1190 370" fill="none" stroke="var(--sombra)" stroke-width="75" opacity=".8"/></g>
+<g data-capa="5" class="cut" data-revela="fuego"><path d="M1410 335l25 22-25 22-25-22z M1680 425l25 22-25 22-25-22z" fill="var(--acento)"/></g></svg>

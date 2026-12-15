@@ -1,0 +1,60 @@
+[
+  {
+    "id": "miniatura-A",
+    "pieza": "largo",
+    "layout": "hero",
+    "datos": {
+      "img": {
+        "img": "p-paul",
+        "pos": "53% 24%",
+        "css": "transform:scale(1.55);transform-origin:54% 24%;"
+      },
+      "l1": "ANTES DE",
+      "l2": "DUNE 3",
+      "top": 165,
+      "ancho": 760,
+      "css1": "font-family:Jost,sans-serif;font-weight:700;font-size:58px;letter-spacing:.05em;color:var(--papel);text-shadow:3px 4px 0 var(--sombra);",
+      "css2": "font-family:Jost,sans-serif;display:inline-block;white-space:nowrap;transform:scaleX(.8);transform-origin:left center;font-weight:800;font-size:184px;letter-spacing:.015em;color:var(--acento);-webkit-text-stroke:2px var(--sombra);text-shadow:5px 6px 0 var(--sombra),9px 10px 0 var(--papel);"
+    },
+    "css": ".hero{transform:scale(1.55);transform-origin:54% 24%;filter:sepia(.15) saturate(.95) brightness(.8)!important;}"
+  },
+  {
+    "id": "miniatura-B",
+    "pieza": "largo",
+    "layout": "versus",
+    "datos": {
+      "a": {
+        "img": "p-paul",
+        "pos": "54% 24%",
+        "css": "transform:scale(1.22);transform-origin:62% 30%;"
+      },
+      "b": {
+        "img": "p-chani",
+        "pos": "52% 30%",
+        "css": "transform:scale(1.22);transform-origin:38% 28%;"
+      },
+      "l1": "LA GUERRA",
+      "l2": "SANTA",
+      "abajo": 0,
+      "css1": "font-family:Jost,sans-serif;font-weight:800;font-size:78px;line-height:1;color:var(--papel);text-shadow:3px 4px 0 var(--noche);",
+      "css2": "font-family:Jost,sans-serif;font-weight:800;font-size:78px;line-height:1;letter-spacing:.03em;color:var(--acento);text-shadow:3px 4px 0 var(--noche);"
+    },
+    "css": ".bloque.centro{height:216px;box-sizing:border-box;background:var(--sombra);padding:12px 24px;box-shadow:0 -7px 0 var(--duna),0 -12px 0 var(--papel);display:flex;flex-direction:row;align-items:center;justify-content:center;gap:18px;white-space:nowrap;}"
+  },
+  {
+    "id": "portada-short-01",
+    "pieza": "short-01",
+    "layout": "portada",
+    "datos": {
+      "img": {
+        "img": "p-paul",
+        "pos": "52% 24%",
+        "css": "transform:scale(1.8);transform-origin:52% 24%;"
+      },
+      "l1": "¿EL MESÍAS?",
+      "top": 1190,
+      "css1": "font-family:Jost,sans-serif;font-weight:800;font-size:204px;line-height:1.02;letter-spacing:.005em;color:var(--acento);-webkit-text-stroke:3px var(--noche);text-shadow:5px 6px 0 var(--noche),9px 10px 0 var(--papel);"
+    },
+    "css": ".hero-v{width:1080px!important;height:1920px!important;top:0!important;object-position:52% 24%!important;mask-image:none!important;transform:scale(1.8);transform-origin:52% 24%;}.fade-v{background:linear-gradient(180deg,transparent 42%,color-mix(in srgb,var(--noche) 34%,transparent) 68%,color-mix(in srgb,var(--noche) 70%,transparent) 100%);}.bloque.centro{left:24px!important;right:24px!important;}"
+  }
+]

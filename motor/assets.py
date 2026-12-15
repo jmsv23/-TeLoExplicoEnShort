@@ -134,6 +134,8 @@ def cortar_uno(v, c):
         vf.append(f"crop=iw/{z}:ih/{z}:(iw-iw/{z})/2:(ih-ih/{z})/2")
     if zoom > 1:  # centrado en x, pegado arriba: saca subtítulos quemados abajo
         vf.append(f"crop=iw/{zoom}:ih/{zoom}:(iw-iw/{zoom})/2:0")
+    if c.get("gamma"):  # > 1 aclara sombras y medios sin levantar el negro (escenas oscuras de origen)
+        vf.append(f"eq=gamma={float(c['gamma']):.2f}")
     vel = float(c.get("vel") or 1.0)  # < 1: cámara lenta (solo b-roll mudo; alarga tomas muy cortas del tráiler)
     if vel != 1.0:
         vf.append(f"setpts=PTS/{vel}")

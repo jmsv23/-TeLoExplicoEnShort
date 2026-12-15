@@ -63,6 +63,7 @@ Robert Pattinson. Edward de Crepúsculo. Batman. Y ahora, cero cero siete.
   - En el largo, la última sección se llama `cierre`. La música de cierre se ancla ahí.
 - **Una línea = un bloque de voz.** Cada bloque se genera y se alinea por separado. Usa 1-3 frases y menos de 800 caracteres.
 - `[clip: <id>]` mete una escena con sonido original (`assets/video/cortes/<id>.mp4`). El narrador calla mientras suena.
+- `[pausa 5]` inserta 5 segundos de silencio exacto (admite decimales), sin gaps extra a sus lados.
 - `direccion` es la instrucción de actuación para el TTS (tono, energía, ritmo). Va una por pieza.
 - `> nota` y `<!-- -->` son comentarios y no se leen.
 

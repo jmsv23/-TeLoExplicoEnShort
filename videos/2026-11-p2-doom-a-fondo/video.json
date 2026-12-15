@@ -196,9 +196,15 @@
    "largo": "hecho",
    "short-01": "hecho"
   },
-  "montaje": null,
-  "entrega": null,
-  "publicado": null
+  "montaje": {
+   "short-01": "hecho",
+   "largo": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": "2026-12-14"
  },
- "youtube": {}
+ "youtube": {
+  "largo": "https://youtu.be/9kZuFYDgJGs",
+  "short-01": "https://youtube.com/shorts/C-j2wvf6fzk"
+ }
 }

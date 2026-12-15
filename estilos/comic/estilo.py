@@ -50,6 +50,8 @@ def timeline_motor(v, pieza):
         if b["type"] == "vo":
             out["words"] += [[w, a, e, b["id"]] for w, a, e in b["words"]]
             out["blocks"].append({"id": b["id"], "sec": b["sec"], "type": "vo", "start": b["start"], "end": b["end"], "text": b["text"]})
+        elif b["type"] == "pausa":
+            out["blocks"].append({"id": b["id"], "sec": b["sec"], "type": "pausa", "start": b["start"], "end": b["end"]})
         else:
             n[b["sec"]] = n.get(b["sec"], 0) + 1
             c = cortes.get(b["clip"], {})

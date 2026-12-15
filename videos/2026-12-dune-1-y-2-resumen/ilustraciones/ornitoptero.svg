@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g data-capa="0" class="cut"><rect width="1920" height="1080" fill="var(--papel)"/><circle cx="1450" cy="225" r="150" fill="var(--acento)"/><circle cx="1450" cy="225" r="113" fill="var(--duna)"/></g>
+  <g data-capa="1" class="cut"><path d="M0 665 Q250 535 500 645 T1000 615 T1500 600 T1920 630 L1920 1080 L0 1080Z" fill="var(--oxido)"/><path d="M0 710 Q300 592 570 680 T1100 650 T1600 635 T1920 670" fill="none" stroke="var(--duna)" stroke-width="27"/></g>
+  <g data-capa="2" class="cut"><path d="M0 820 Q240 700 510 805 T1030 780 T1510 730 T1920 770 L1920 1080 L0 1080Z" fill="var(--duna)"/><path d="M0 885 Q300 780 600 855 T1160 825 T1660 788 T1920 815" fill="none" stroke="var(--papel)" stroke-width="23"/></g>
+  <g data-capa="3" class="cut"><ellipse cx="1120" cy="690" rx="260" ry="38" transform="rotate(-8 1120 690)" fill="var(--sombra)" opacity=".5"/><path d="M0 970 Q260 880 540 950 T1100 920 T1600 875 T1920 900 L1920 1080 L0 1080Z" fill="var(--sombra)"/></g>
+  <g data-capa="4" class="cut">
+    <!-- Four long dragonfly-like wings, fanned from the insect body. -->
+    <path d="M1000 420 C820 220 620 170 475 220 C630 370 810 470 1010 485Z" fill="var(--acento2)" stroke="var(--sombra)" stroke-width="15"/>
+    <path d="M1050 420 C1160 205 1360 140 1500 205 C1400 360 1250 465 1060 485Z" fill="var(--papel)" stroke="var(--sombra)" stroke-width="15"/>
+    <path d="M1000 465 C790 470 650 570 610 680 C790 680 930 590 1030 515Z" fill="var(--papel)" stroke="var(--sombra)" stroke-width="15"/>
+    <path d="M1050 465 C1230 465 1410 555 1465 670 C1275 665 1140 575 1040 515Z" fill="var(--acento2)" stroke="var(--sombra)" stroke-width="15"/>
+    <path d="M1000 420 L490 230 M1020 455 L640 650 M1055 420 L1480 215 M1040 455 L1445 645" fill="none" stroke="var(--duna)" stroke-width="13"/>
+    <!-- elongated fuselage, cockpit and tail -->
+    <path d="M830 490 Q1010 410 1225 448 Q1305 463 1375 488 L1230 518 Q1040 545 830 510Z" fill="var(--sombra)" stroke="var(--oxido)" stroke-width="16"/>
+    <path d="M970 477 Q1030 442 1100 448 L1085 500 L965 510Z" fill="var(--acento)" stroke="var(--papel)" stroke-width="10"/>
+    <path d="M835 492 L755 465 L785 500 L755 530 L840 510" fill="var(--oxido)"/>
+    <path d="M1120 518 l-25 64 35 -16 22 -49 M1200 512 l40 61 18 -23 -28 -47" fill="none" stroke="var(--sombra)" stroke-width="17" stroke-linecap="round"/>
+  </g>
+</svg>

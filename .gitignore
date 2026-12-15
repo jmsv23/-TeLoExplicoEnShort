@@ -48,3 +48,7 @@ research/radar/*/canal.json
 
 # ---- Pantalla final del canal: se renderiza desde base/canal/pantalla-final/index.html ----
 base/canal/pantalla-final/pantalla-final.mp4
+
+# Videos de referencia descargados para análisis (no versionar)
+research/referencias/**/*.mp4
+.impeccable

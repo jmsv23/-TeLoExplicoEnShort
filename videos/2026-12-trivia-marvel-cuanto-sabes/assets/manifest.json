@@ -1,0 +1,193 @@
+{
+  "imagenes": [
+    {
+      "id": "s1-hook",
+      "archivo": "img/s1-hook.jpeg",
+      "url": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengersdoomsday_dr_doom_6cc246af.jpeg?region=0,0,1300,730",
+      "pagina": "https://movies.disney.com",
+      "fuente": "Disney",
+      "pin": false,
+      "tam": "1300x730"
+    },
+    {
+      "id": "s1-p1-q",
+      "archivo": "img/s1-p1-q.jpg",
+      "url": null,
+      "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "fuente": "Fotograma oficial del tráiler final de Avengers: Doomsday (1:39), reusado de 2026-12-escena-filtrada-strange-brand-new-day",
+      "pin": true
+    },
+    {
+      "id": "s1-p1-r",
+      "archivo": "img/s1-p1-r.jpg",
+      "url": null,
+      "pagina": null,
+      "fuente": "Fotograma oficial Marvel The Return, Comic-Con 2024 (31 s), reusado de 2026-11-magneto-vs-doom",
+      "pin": true
+    },
+    {
+      "id": "s1-p2-r",
+      "archivo": "img/s1-p2-r.jpg",
+      "url": "https://thefanaticfour.wordpress.com/wp-content/uploads/2017/04/img_4822.jpg",
+      "pagina": "https://thefanaticfour.wordpress.com/2017/04/23/fantastic-four-no-5-1962",
+      "fuente": "thefanaticfour.wordpress.com",
+      "pin": false,
+      "tam": "2246x2807"
+    },
+    {
+      "id": "s1-p3-q",
+      "archivo": "img/s1-p3-q.jpg",
+      "url": "https://m.media-amazon.com/images/M/MV5BZjk5MTQzYTktYmRiYS00YTgxLTkzNTYtMDM4Y2UwNmJlNDU5XkEyXkFqcGc@.jpg",
+      "pagina": "https://www.imdb.com/title/tt1502712/characters/nm1527905/",
+      "fuente": "IMDb",
+      "pin": false,
+      "tam": "1200x600"
+    },
+    {
+      "id": "s1-p3-r",
+      "archivo": "img/s1-p3-r.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Toby_Kebbell.jpg",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Toby_Kebbell.jpg",
+      "fuente": "Wikimedia_Commons",
+      "pin": false,
+      "tam": "2135x2449"
+    },
+    {
+      "id": "s2-p1-q",
+      "archivo": "img/s2-p1-q.jpg",
+      "url": "https://i.sstatic.net/jirU3.png",
+      "pagina": "https://scifi.stackexchange.com/questions/238192/what-happened-to-the-marvel-timeline-where-thor-stole-mjolnir-from-himself",
+      "fuente": "Avengers Endgame, martillo sobre plataforma temporal",
+      "pin": false,
+      "tam": "1102x510"
+    },
+    {
+      "id": "s2-p1-r",
+      "archivo": "img/s2-p1-r.jpg",
+      "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/10/captain-america-holding-mjolnir-in-avengers-endgame.jpg?q=49&fit=crop&w=1650&dpr=1",
+      "pagina": "https://screenrant.com/avengers-doomsday-will-never-top-endgame-cap-holding-mjolnir/",
+      "fuente": "ScreenRant still de Avengers Endgame",
+      "pin": false,
+      "tam": "1650x825"
+    },
+    {
+      "id": "s2-p2-r",
+      "archivo": "img/s2-p2-r.jpg",
+      "url": "https://cdn.grove.wgbh.org/b0/10/fef3296608b3b6d6d4578d812d10/avengers-endgame-premiere.jpg",
+      "pagina": "https://www.wgbh.org/culture/2019-04-28/avengers-endgame-obliterates-records-with-12b-opening",
+      "fuente": "WGBH / Associated Press premiere",
+      "pin": false,
+      "tam": "4000x2571"
+    },
+    {
+      "id": "s2-p3-q",
+      "archivo": "img/s2-p3-q.jpg",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/funeral-tony-stark-1564383823.jpg",
+      "pagina": "https://www.fotogramas.es/noticias-cine/a28533589/vengadores-endgame-funeral-tony-stark-escena-mas-cara-cine/",
+      "fuente": "Fotogramas funeral de Tony",
+      "pin": false,
+      "tam": "1214x697"
+    },
+    {
+      "id": "s2-p3-r",
+      "archivo": "img/s2-p3-r.jpg",
+      "url": "https://s.yimg.com/ny/api/res/1.2/Z7I1xrlBeIrXivBXc3b9.Q--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD0xNjAwO2NmPXdlYnA-/https%3A/media.zenfs.com/en/wwd_409/76428d9cc6db5a55d14e1791e90a04fd",
+      "pagina": "https://www.yahoo.com/lifestyle/ty-simpkins-takes-lead-insidious-205923941.html",
+      "fuente": "WWD via Yahoo portrait Ty Simpkins",
+      "pin": false,
+      "tam": "1200x1600"
+    },
+    {
+      "id": "s1-p2-q",
+      "archivo": "img/s1-p2-q.jpg",
+      "url": "https://www.worldsendcomics.com/images/content/products/2019-12/JAN200993.jpg",
+      "pagina": "https://www.worldsendcomics.com/EN/products/issues/1072405/doctor-doom-6",
+      "fuente": "Marvel Comics Doctor Doom 6 cover via Worlds End Comics",
+      "pin": false,
+      "tam": "1200x1846"
+    },
+    {
+      "id": "s2-hook",
+      "archivo": "img/s2-hook.jpg",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/avengers-endgame-battle-1572596584.jpg?resize=2000:*",
+      "pagina": "https://www.digitalspy.com/movies/a32300009/avengers-endgame-errors-final-battle-ant-man/",
+      "fuente": "Avengers Endgame final battle still via Digital Spy",
+      "pin": false,
+      "tam": "2000x1055"
+    },
+    {
+      "id": "s3-hook",
+      "archivo": "img/s3-hook.jpg",
+      "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A240%2Ccw%3A1440%2Cch%3A1080%2Cq%3A80%2Cw%3A1440/3oqciQct3trTA8H6RyJmVn.jpg",
+      "pagina": "https://www.gamesradar.com/x-men-97-episode-easter-eggs/",
+      "fuente": "GamesRadar X-Men 97 ensemble still",
+      "pin": false,
+      "tam": "1440x1080"
+    },
+    {
+      "id": "s3-p1-q",
+      "archivo": "img/s3-p1-q.jpg",
+      "url": "https://cs8.pikabu.ru/post_img/big/2016/05/20/0/1463694232143270490.jpg",
+      "pagina": "https://pikabu.ru/story/kak_snimalsya_film_lyudi_iks_4211272",
+      "fuente": "X-Men 2000 still via Pikabu",
+      "pin": false,
+      "tam": "1000x712"
+    },
+    {
+      "id": "s3-p1-r",
+      "archivo": "img/s3-p1-r.jpg",
+      "url": "https://www.impawards.com/2000/posters/xmen_ver1_xxlg.jpg",
+      "pagina": "https://www.impawards.com/2000/xmen_ver1_xxlg.html",
+      "fuente": "X-Men theatrical poster",
+      "pin": false,
+      "tam": "1501x2220"
+    },
+    {
+      "id": "s3-p2-q",
+      "archivo": "img/s3-p2-q.jpg",
+      "url": "https://media.thepopverse.com/media/costumes-x-men-zwpme3dcg1hfzb2a553f4h2dsy.jpg",
+      "pagina": "https://www.thepopverse.com/personas/roy-thomas",
+      "fuente": "Popverse original five comic illustration",
+      "pin": false,
+      "tam": "2185x1745"
+    },
+    {
+      "id": "s3-p2-r",
+      "archivo": "img/s3-p2-r.jpg",
+      "url": "https://img.hipcomic.com/p/a9b817b9cf3b06f014ba1d7060efbf63.jpg",
+      "pagina": "https://www.hipcomic.com/listing/x-men-1-1963-staples-attached-at-cover-wrap-and-cf/21162996",
+      "fuente": "X-Men 1 1963 cover via HipComic",
+      "pin": false,
+      "tam": "2216x3242"
+    },
+    {
+      "id": "s3-p3-r",
+      "archivo": "img/s3-p3-r.jpg",
+      "url": "https://image.invaluable.com/housePhotos/Anzardos/66/741766/H22093-L318915249_original.jpg",
+      "pagina": "https://www.invaluable.com/auction-lot/marvel-comics-giant-size-x-men-comic-book-24-c-86d49a9aa1",
+      "fuente": "Marvel Comics Giant Size X-Men 1 cover via Invaluable",
+      "pin": false,
+      "tam": "2625x3500"
+    },
+    {
+      "id": "s3-p3-q",
+      "archivo": "img/s3-p3-q.jpg",
+      "url": "https://m.media-amazon.com/images/M/MV5BZTc3MTMwYTQtNWRlYS00Y2FhLWEwY2EtNTIyZWI2MTI3ZWI3XkEyXkFqcGc%40._V1_.jpg",
+      "pagina": "https://m.imdb.com/es-es/title/tt0120903/characters/nm0000932/",
+      "fuente": "Halle Berry as Storm in X-Men 2000 via IMDb",
+      "pin": false,
+      "tam": "2944x2944"
+    },
+    {
+      "id": "s2-p2-q",
+      "archivo": "img/s2-p2-q.jpg",
+      "url": "https://planetamarvel.net/wp-content/uploads/2019/04/Avengers-Endgame-Banner.jpg",
+      "pagina": "https://planetamarvel.net/avengers-endgame-banner/",
+      "fuente": "Póster promocional horizontal oficial de Marvel Studios vía Planeta Marvel, recortado antes de la fecha (sin cifras)",
+      "pin": false,
+      "tam": "3000x680"
+    }
+  ],
+  "fuentes_video": [],
+  "cortes": []
+}

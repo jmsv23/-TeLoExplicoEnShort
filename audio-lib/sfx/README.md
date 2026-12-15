@@ -8,8 +8,9 @@ Son pequeños y los usan todos los estilos, así que se versionan. `picos.json` 
 |---|---|
 | whoosh, whoosh-rapido | transiciones (iris, zoom, barrido, látigo) |
 | golpe | revelaciones, cifras, flash |
+| ding | respuesta correcta de concurso (trivia) |
 | sello | sellos (CONFIRMADO, PETICIÓN…) |
-| tick | datos que aparecen en una ficha |
+| tick | cuenta regresiva seca y corta; datos que aparecen en una ficha |
 | teclas | URL que se escribe |
 | riser | subida antes de un clímax |
 | obturador | flash de cámara (portada) |

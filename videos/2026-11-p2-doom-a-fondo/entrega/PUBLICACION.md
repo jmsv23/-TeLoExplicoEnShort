@@ -71,3 +71,11 @@ Avengers: Doomsday (todo lo que sabemos) · Marvel explicado
 ## Orden y calendario sugerido
 1. **Largo** — sábado 12-dic-2026, 12:00 (hora CDMX). Arranca la cuenta a 6 días del estreno.
 2. **Short-01** — domingo 13-dic-2026, 14:00, con el largo ya como video relacionado. Si se publica el mismo día, al menos 3 h después del largo.
+
+---
+
+## TikTok · `short-01-rdj-doom-marvel-rivals-tiktok.mp4` (34 s)
+
+**Texto:** Robert Downey Jr. preguntó «¿dónde está él?»… y Doctor Doom por fin llega jugable a Marvel Rivals el 8 de enero 👑 ¿Lo vas a jugar o a odiar en cada partida? El video completo de su origen está en YouTube: @teloexplicoenshort #MarvelRivals #DoctorDoom #RobertDowneyJr #AvengersDoomsday #Marvel
+**Comentario fijado:** ¿Main Doom el 8 de enero o lo baneas en cada partida? 👑 Su historia completa (la máscara ardiendo, su madre y cuando fue Iron Man) está en YouTube: @teloexplicoenshort (enlace en la bio)
+**Fecha:** domingo 13-dic-2026, después del short de YouTube (TikTok no permite enlaces en el texto: el enlace va en la bio).

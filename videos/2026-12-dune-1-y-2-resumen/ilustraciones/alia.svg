@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<g data-capa="0" class="cut"><rect width="1920" height="1080" fill="var(--noche)"/><circle cx="1510" cy="180" r="86" fill="var(--papel)"/><circle cx="1685" cy="250" r="46" fill="var(--acento2)"/></g>
+<g data-capa="1" class="cut"><path d="M0 850Q360 720 760 830T1500 780T1920 820V1080H0Z" fill="var(--oxido)"/><path d="M700 940Q720 680 800 555L750 330 880 390 960 220 1040 390 1170 330 1120 555Q1200 690 1230 940Z" fill="var(--sombra)"/><path d="M780 940Q800 690 850 570L820 415 900 465 960 330 1020 465 1100 415 1070 570Q1125 700 1145 940Z" fill="var(--noche)"/></g>
+<g data-capa="2" class="cut"><circle cx="960" cy="810" r="52" fill="var(--acento2)"/><circle cx="780" cy="590" r="22" fill="var(--papel)"/><circle cx="1140" cy="590" r="22" fill="var(--papel)"/><circle cx="850" cy="500" r="15" fill="var(--acento)"/><circle cx="1070" cy="500" r="15" fill="var(--acento)"/></g>
+<g data-capa="3" class="cut" data-revela="memorias"><path d="M960 680l16 40 42 2-32 27 10 42-36-23-35 23 10-42-32-27 42-2z M760 690l10 24 25 2-19 16 6 25-22-14-21 14 6-25-19-16 25-2z M1160 690l10 24 25 2-19 16 6 25-22-14-21 14 6-25-19-16 25-2z" fill="var(--texto)"/></g>
+<g data-capa="4" class="cut"><path d="M0 1010Q500 900 1000 1010T1920 970V1080H0Z" fill="var(--duna)"/></g>
+<g data-capa="5" class="cut"><path d="M640 530l10 24 25 2-19 16 6 25-22-14-21 14 6-25-19-16 25-2z M1280 530l10 24 25 2-19 16 6 25-22-14-21 14 6-25-19-16 25-2z" fill="var(--texto)"/></g>\n</svg>

@@ -33,9 +33,9 @@ def fin_util(p, umbral_db=-40):
     return (vivos[-1] / 8000) if len(vivos) else dur(p)
 
 
-def cues(v, pieza, total):
+def cues(v, pieza, total, E=None):
     """[(archivo, desde_s_en_archivo, inicio_s_en_video, fin_s_en_video, fade_in, fade_out, gain_db)]"""
-    m = v.meta.get("musica") or {}
+    m = v.meta.get("musica") or getattr(E, "MUSICA_DEFAULT", {}) or {}
     if not m.get("tema"):
         return []
     tema = MUS / m["tema"]
@@ -80,7 +80,7 @@ def mezclar(v, pieza, E, video_mudo, salida):
     if faltan:
         print(f"  ⚠ SFX sin archivo en audio-lib/sfx/: {', '.join(faltan)}")
     gain, pico_antes = getattr(E, "SFX_GAIN", {}), getattr(E, "PICO_ANTES", {})
-    cs = cues(v, pieza, total)
+    cs = cues(v, pieza, total, E)
     ins = ["-i", str(video_mudo), "-i", str(master)]
     fc = ["[1:a]aformat=sample_rates=48000:channel_layouts=stereo,asplit=2[vo][key]"]
     mix = ["[vo]"]

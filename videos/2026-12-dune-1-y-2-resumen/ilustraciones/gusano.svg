@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g data-capa="0" class="cut"><rect width="1920" height="1080" fill="var(--noche)"/></g>
+  <g data-capa="1" class="cut"><circle cx="1440" cy="190" r="92" fill="var(--papel)"/><circle cx="1660" cy="270" r="54" fill="var(--acento2)"/><circle cx="1410" cy="160" r="24" fill="var(--texto)" /></g>
+  <g data-capa="2" class="cut"><path d="M0 625 Q230 510 470 615 T960 595 T1440 575 T1920 600 L1920 1080 L0 1080Z" fill="var(--oxido)"/><path d="M0 695 Q260 575 535 680 T1060 650 T1590 630 T1920 665" fill="none" stroke="var(--duna)" stroke-width="24"/></g>
+  <g data-capa="3" class="cut"><path d="M0 790 Q220 680 440 770 T900 735 T1370 745 T1920 705 L1920 1080 L0 1080Z" fill="var(--duna)"/><path d="M0 855 Q270 748 550 820 T1100 798 T1600 760 T1920 790" fill="none" stroke="var(--papel)" stroke-width="20"/></g>
+  <g data-capa="4" class="cut" fill="var(--papel)"><path d="M930 810 l-35 -36 20 -44 44 16 24 46z"/><path d="M1055 730 l-22 -40 32 -35 34 28 -12 45z"/><path d="M1460 795 l-34 -24 12 -42 43 7 17 41z"/><path d="M1550 730 l-16 -33 23 -22 29 28 -9 38z"/><circle cx="1170" cy="816" r="22"/><circle cx="1360" cy="760" r="15"/><circle cx="1010" cy="676" r="11"/></g>
+  <g data-capa="5" class="cut">
+    <path d="M820 930 C890 810 960 725 1055 675 C1130 635 1198 630 1275 622" fill="none" stroke="var(--sombra)" stroke-width="178" stroke-linecap="round"/>
+    <path d="M830 900 C905 795 970 715 1060 670 C1130 638 1196 628 1270 620" fill="none" stroke="var(--acento)" stroke-width="132" stroke-linecap="round"/>
+    <path d="M820 920 C890 814 965 730 1055 685" fill="none" stroke="var(--papel)" stroke-width="22" stroke-linecap="round"/>
+    <!-- Head rises from the dune; the dark oval mouth is ringed by visible paper teeth. -->
+    <ellipse cx="1370" cy="570" rx="246" ry="176" transform="rotate(-18 1370 570)" fill="var(--sombra)"/>
+    <ellipse cx="1370" cy="570" rx="214" ry="147" transform="rotate(-18 1370 570)" fill="var(--duna)"/>
+    <ellipse cx="1380" cy="585" rx="142" ry="89" transform="rotate(-18 1380 585)" fill="var(--noche)" stroke="var(--oxido)" stroke-width="22"/>
+    <ellipse cx="1380" cy="585" rx="112" ry="62" transform="rotate(-18 1380 585)" fill="var(--sombra)"/>
+    <path d="M1233 532 l42 20 -39 26z M1268 489 l35 31 -43 17z M1310 462 l28 37 -42 7z M1358 452 l18 44 -38 -4z M1405 454 l6 46 -34 -13z M1450 467 l-6 45 -30 -20z M1492 490 l-18 42 -24 -26z M1520 526 l-30 32 -17 -35z" fill="var(--papel)" stroke="var(--sombra)" stroke-width="7"/>
+    <path d="M1240 640 l38 -24 -28 -26z M1280 681 l34 -33 -39 -12z M1327 706 l26 -40 -39 5z M1374 713 l16 -43 -35 13z M1421 704 l5 -45 -33 19z M1463 682 l-8 -43 -28 25z M1499 650 l-20 -39 -22 31z" fill="var(--papel)" stroke="var(--sombra)" stroke-width="7"/>
+    <path d="M1195 500 Q1270 365 1390 365 Q1510 369 1580 470" fill="none" stroke="var(--oxido)" stroke-width="28" stroke-linecap="round"/>
+  </g>
+</svg>

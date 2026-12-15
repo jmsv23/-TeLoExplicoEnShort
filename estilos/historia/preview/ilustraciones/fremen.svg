@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g data-capa="0" class="cut"><rect width="1920" height="1080" fill="var(--noche)"/><circle cx="1460" cy="205" r="94" fill="var(--papel)"/><circle cx="1675" cy="270" r="54" fill="var(--acento2)"/></g>
+  <g data-capa="1" class="cut"><path d="M0 610 Q280 465 550 585 T1080 570 T1580 535 T1920 585 L1920 1080 L0 1080Z" fill="var(--oxido)"/></g>
+  <g data-capa="2" class="cut"><path d="M0 760 Q240 640 510 740 T1010 700 T1500 650 T1920 705 L1920 1080 L0 1080Z" fill="var(--duna)"/><path d="M0 795 Q300 670 610 766 T1190 715 T1730 680" fill="none" stroke="var(--papel)" stroke-width="22"/></g>
+  <g data-capa="3" class="cut"><path d="M0 920 Q280 830 560 905 T1120 870 T1630 830 T1920 860 L1920 1080 L0 1080Z" fill="var(--sombra)"/></g>
+  <g data-capa="4" class="cut" fill="var(--noche)" stroke="var(--oxido)" stroke-width="12">
+    <path d="M590 872 Q580 740 630 670 L605 620 L690 650 L735 615 L720 680 Q778 752 756 872Z"/>
+    <path d="M892 864 Q885 700 948 625 L922 570 L1012 605 L1062 565 L1044 641 Q1112 738 1080 864Z"/>
+    <path d="M1215 854 Q1200 744 1250 687 L1228 635 L1305 660 L1350 630 L1334 700 Q1390 765 1374 854Z"/>
+    <path d="M625 682 Q666 640 718 678 M945 647 Q990 595 1045 642 M1255 704 Q1290 670 1336 700" fill="none" stroke="var(--papel)" stroke-width="16"/>
+    <path d="M651 735 L707 735 M963 705 L1030 705 M1271 747 L1324 747" fill="none" stroke="var(--duna)" stroke-width="15"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "portada-short-01",
+    "pieza": "short-01",
+    "layout": "portada",
+    "datos": {
+      "img": { "img": "s1-hook", "pos": "50% 50%" },
+      "kick": "TRIVIA MARVEL",
+      "l1": "¿CUÁNTO SABES DE",
+      "l2": "DOCTOR DOOM?",
+      "sub": "3 preguntas · 5 segundos"
+    }
+  },
+  {
+    "id": "portada-short-02",
+    "pieza": "short-02",
+    "layout": "portada",
+    "datos": {
+      "img": { "img": "s2-hook", "pos": "50% 50%" },
+      "kick": "TRIVIA MARVEL",
+      "l1": "¿CUÁNTO RECUERDAS DE",
+      "l2": "ENDGAME?",
+      "sub": "3 preguntas · 5 segundos"
+    }
+  },
+  {
+    "id": "portada-short-03",
+    "pieza": "short-03",
+    "layout": "portada",
+    "datos": {
+      "img": { "img": "s3-hook", "pos": "50% 50%" },
+      "kick": "TRIVIA MARVEL",
+      "l1": "¿CUÁNTO SABES DE",
+      "l2": "LOS X-MEN?",
+      "sub": "3 preguntas · 5 segundos"
+    }
+  }
+]

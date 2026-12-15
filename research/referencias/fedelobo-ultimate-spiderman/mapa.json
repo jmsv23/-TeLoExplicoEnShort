@@ -1,0 +1,350 @@
+{
+ "resumen": "El video es un análisis narrativo y humorístico del videojuego 'Ultimate Spider-Man' (2005) para consolas de la época, presentado por el creador de contenido El Fedelobo. El resumen abarca la trama del juego, que explora el origen de Venom y la relación entre Peter Parker y Eddie Brock, intercalando clips de gameplay, paneles de cómic y comentarios en cámara del presentador.",
+ "duracion": "00:18:11",
+ "planos": [
+  {
+   "inicio": "00:00:00",
+   "fin": "00:00:08",
+   "descripcion": "Introducción al universo Ultimate de Marvel con paneles de cómic.",
+   "tipo_imagen": "panel de cómic",
+   "movimiento": "zoom lento",
+   "transicion": "corte",
+   "texto_pantalla": "TIERRA-1610 MARVEL",
+   "audio": "voz en off",
+   "musica_sfx": "música épica",
+   "inicio_s": 0.0,
+   "fin_s": 8.0
+  },
+  {
+   "inicio": "00:00:08",
+   "fin": "00:00:23",
+   "descripcion": "Presentación de los personajes principales del juego.",
+   "tipo_imagen": "panel de cómic",
+   "movimiento": "panorámica",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música épica",
+   "inicio_s": 8.0,
+   "fin_s": 23.0
+  },
+  {
+   "inicio": "00:00:23",
+   "fin": "00:00:36",
+   "descripcion": "El Fedelobo aparece en cámara comentando el juego.",
+   "tipo_imagen": "rostro/facecam",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música de fondo",
+   "inicio_s": 23.0,
+   "fin_s": 36.0
+  },
+  {
+   "inicio": "00:00:36",
+   "fin": "00:01:19",
+   "descripcion": "Gameplay de 'Spider-Man: Battle for New York' y paneles de cómic.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "SPIDER-MAN BATTLE FOR NEW YORK",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 36.0,
+   "fin_s": 79.0
+  },
+  {
+   "inicio": "00:01:19",
+   "fin": "00:01:27",
+   "descripcion": "El Fedelobo reacciona al gameplay.",
+   "tipo_imagen": "rostro/facecam",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música de fondo",
+   "inicio_s": 79.0,
+   "fin_s": 87.0
+  },
+  {
+   "inicio": "00:01:27",
+   "fin": "00:02:12",
+   "descripcion": "Narración de la historia de origen de Peter Parker y Eddie Brock.",
+   "tipo_imagen": "panel de cómic",
+   "movimiento": "zoom",
+   "transicion": "corte",
+   "texto_pantalla": "TRASK INDUSTRIES",
+   "audio": "voz en off",
+   "musica_sfx": "música dramática",
+   "inicio_s": 87.0,
+   "fin_s": 132.0
+  },
+  {
+   "inicio": "00:02:12",
+   "fin": "00:02:29",
+   "descripcion": "Resumen de los eventos trágicos de la infancia de Peter.",
+   "tipo_imagen": "panel de cómic",
+   "movimiento": "panorámica",
+   "transicion": "corte",
+   "texto_pantalla": "BEN PARKER R.I.P.",
+   "audio": "voz en off",
+   "musica_sfx": "música triste",
+   "inicio_s": 132.0,
+   "fin_s": 149.0
+  },
+  {
+   "inicio": "00:02:29",
+   "fin": "00:03:24",
+   "descripcion": "Gameplay de la transformación de Eddie Brock en Venom.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 149.0,
+   "fin_s": 204.0
+  },
+  {
+   "inicio": "00:03:24",
+   "fin": "00:03:49",
+   "descripcion": "Gameplay de la pelea entre Spider-Man y Venom.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "ULTIMATE SPIDER-MAN",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 204.0,
+   "fin_s": 229.0
+  },
+  {
+   "inicio": "00:03:49",
+   "fin": "00:04:48",
+   "descripcion": "Narración de la trama con clips de gameplay y paneles.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 229.0,
+   "fin_s": 288.0
+  },
+  {
+   "inicio": "00:04:48",
+   "fin": "00:05:16",
+   "descripcion": "El Fedelobo comenta sobre el personaje de Venom.",
+   "tipo_imagen": "rostro/facecam",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música de fondo",
+   "inicio_s": 288.0,
+   "fin_s": 316.0
+  },
+  {
+   "inicio": "00:05:16",
+   "fin": "00:06:08",
+   "descripcion": "Gameplay de la pelea contra Wolverine.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "WOLVERINE",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 316.0,
+   "fin_s": 368.0
+  },
+  {
+   "inicio": "00:06:08",
+   "fin": "00:07:06",
+   "descripcion": "Gameplay de la pelea contra Rhino.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 368.0,
+   "fin_s": 426.0
+  },
+  {
+   "inicio": "00:07:06",
+   "fin": "00:08:40",
+   "descripcion": "Gameplay de la pelea contra Electro.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "ELECTRO",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 426.0,
+   "fin_s": 520.0
+  },
+  {
+   "inicio": "00:08:40",
+   "fin": "00:10:09",
+   "descripcion": "El Fedelobo comenta sobre la trama.",
+   "tipo_imagen": "rostro/facecam",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música de fondo",
+   "inicio_s": 520.0,
+   "fin_s": 609.0
+  },
+  {
+   "inicio": "10:09:00",
+   "fin": "10:17:00",
+   "descripcion": "Gameplay de la pelea contra Beetle.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "THE BEETLE",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 609.0,
+   "fin_s": 617.0,
+   "_tiempo_corregido": true
+  },
+  {
+   "inicio": "10:17:00",
+   "fin": "12:30:00",
+   "descripcion": "Narración de la parte final del juego.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 617.0,
+   "fin_s": 750.0,
+   "_tiempo_corregido": true
+  },
+  {
+   "inicio": "12:30:00",
+   "fin": "14:05:00",
+   "descripcion": "Gameplay de la pelea final contra Carnage.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "CARNAGE",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 750.0,
+   "fin_s": 845.0,
+   "_tiempo_corregido": true
+  },
+  {
+   "inicio": "14:05:00",
+   "fin": "16:17:00",
+   "descripcion": "Desenlace de la historia y créditos.",
+   "tipo_imagen": "clip",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "ULTIMATE SPIDER-MAN",
+   "audio": "voz en off",
+   "musica_sfx": "música de juego",
+   "inicio_s": 845.0,
+   "fin_s": 977.0,
+   "_tiempo_corregido": true
+  },
+  {
+   "inicio": "16:17:00",
+   "fin": "18:11:00",
+   "descripcion": "Conclusión del video y despedida de El Fedelobo.",
+   "tipo_imagen": "rostro/facecam",
+   "movimiento": "fijo",
+   "transicion": "corte",
+   "texto_pantalla": "",
+   "audio": "voz en off",
+   "musica_sfx": "música de cierre",
+   "inicio_s": 977.0,
+   "fin_s": 1091.0,
+   "_tiempo_corregido": true
+  }
+ ],
+ "destacados": [
+  {
+   "inicio": "00:00:23",
+   "fin": "00:00:36",
+   "titulo": "Introducción de El Fedelobo",
+   "por_que_retiene": "El presentador establece un tono humorístico y cercano con la audiencia desde el inicio.",
+   "inicio_s": 23.0,
+   "fin_s": 36.0
+  },
+  {
+   "inicio": "00:03:24",
+   "fin": "00:03:49",
+   "titulo": "Pelea icónica",
+   "por_que_retiene": "Muestra el gameplay más dinámico del juego, capturando la atención visual.",
+   "inicio_s": 204.0,
+   "fin_s": 229.0
+  },
+  {
+   "inicio": "14:05:00",
+   "fin": "14:15:00",
+   "titulo": "Pelea final",
+   "por_que_retiene": "Es el clímax narrativo y de acción del video, manteniendo la tensión.",
+   "inicio_s": 845.0,
+   "fin_s": 855.0,
+   "_tiempo_corregido": true
+  }
+ ],
+ "evitar": [
+  {
+   "inicio": "00:07:06",
+   "fin": "00:08:40",
+   "motivo": "El ritmo de la narración decae ligeramente durante esta sección de gameplay.",
+   "inicio_s": 426.0,
+   "fin_s": 520.0
+  },
+  {
+   "inicio": "17:31:00",
+   "fin": "18:11:00",
+   "motivo": "Sección de autopromoción y cierre que puede ser omitida en un resumen enfocado solo en la historia.",
+   "inicio_s": 1051.0,
+   "fin_s": 1091.0,
+   "_tiempo_corregido": true
+  }
+ ],
+ "_meta": {
+  "modelo": "gemini-3.1-flash-lite",
+  "media_resolution": "MEDIUM",
+  "perfil": "research/referencias/fedelobo-ultimate-spiderman/perfil-estilo.json",
+  "video": "/home/jmsv23/Documentos/youtube/@TeLoExplicoEnShort/research/referencias/fedelobo-ultimate-spiderman/ref.mp4",
+  "sonda": {
+   "dur": 1091.430748,
+   "fps": 60.0,
+   "timebase": "1/15360",
+   "ancho": 1280,
+   "alto": 720
+  },
+  "tramo": [
+   0.0,
+   1091.430748
+  ],
+  "contexto": "Referencia audiovisual de El Fedelobo, Ultimate Spider-Man: resumen narrado; medir cobertura, planos, recursos visuales y audio para análisis del formato. Canal usuario @TeLoExplicoEnShort.",
+  "seg": 108.3,
+  "uso": {
+   "promptTokenCount": 99776,
+   "candidatesTokenCount": 2924,
+   "totalTokenCount": 102700,
+   "promptTokensDetails": [
+    {
+     "modality": "VIDEO",
+     "tokenCount": 99284
+    },
+    {
+     "modality": "TEXT",
+     "tokenCount": 492
+    }
+   ],
+   "serviceTier": "standard"
+  }
+ }
+}

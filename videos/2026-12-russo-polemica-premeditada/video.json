@@ -1,0 +1,74 @@
+{
+ "titulo": "Los Russo ya saben qué va a enojar a los fans de Doomsday",
+ "fecha": "2026-12-14",
+ "formato": "short",
+ "estilo": "comic",
+ "voz": "narrador-comics",
+ "serie": null,
+ "piezas": [
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": null,
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "cita",
+       "candidatas",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": [
+     "POLÉMICA PLANEADA",
+     "ESTRENO 18 DE DICIEMBRE"
+    ],
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -21
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "cita": "misterio",
+   "candidatas": "doom",
+   "cierre": "hook"
+  }
+ },
+ "pronunciacion": [
+  [
+   "Russo",
+   "Rúso"
+  ],
+  [
+   "Tobey",
+   "Tóbi"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": "hecho",
+  "montaje": {
+   "short-01": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {}
+}

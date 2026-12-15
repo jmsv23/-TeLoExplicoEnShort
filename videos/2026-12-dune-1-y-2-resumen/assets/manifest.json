@@ -1,0 +1,1745 @@
+{
+ "imagenes": [
+  {
+   "id": "p-paul",
+   "archivo": "img/p-paul.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/01/rev-1-DUN2-43018r_High_Res_JPEG_56eef6.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "4000x5167"
+  },
+  {
+   "id": "p-paul-alt",
+   "archivo": "img/p-paul-alt.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/02/rev-1-DUN2-47223rv3_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "6000x3455"
+  },
+  {
+   "id": "p-jessica",
+   "archivo": "img/p-jessica.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/01/rev-1-DUN2-42692rv3_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "6000x4000"
+  },
+  {
+   "id": "p-chani",
+   "archivo": "img/p-chani.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/02/rev-1-DUN2-26901r_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "6000x4000"
+  },
+  {
+   "id": "p-chani-alt",
+   "archivo": "img/p-chani-alt.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/01/rev-1-DUN2-09393r_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "4000x4606"
+  },
+  {
+   "id": "p-baron",
+   "archivo": "img/p-baron.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/01/rev-1-DUN2-07016_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "6000x4000"
+  },
+  {
+   "id": "p-feyd",
+   "archivo": "img/p-feyd.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/02/rev-1-DUN2-FP-0029r_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "4096x1716"
+  },
+  {
+   "id": "p-feyd-alt",
+   "archivo": "img/p-feyd-alt.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/01/rev-1-DUN2-T3-0035r_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "4096x2160"
+  },
+  {
+   "id": "p-gurney",
+   "archivo": "img/p-gurney.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/01/rev-1-DUN2-35002r_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "6000x4000"
+  },
+  {
+   "id": "p-stilgar",
+   "archivo": "img/p-stilgar.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/01/rev-1-DUN2-43340r_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "6000x4000"
+  },
+  {
+   "id": "p-rabban",
+   "archivo": "img/p-rabban.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/01/rev-1-DUN2-34758_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "6000x4000"
+  },
+  {
+   "id": "p-irulan",
+   "archivo": "img/p-irulan.jpeg",
+   "url": "https://deadline.com/wp-content/uploads/2024/02/rev-1-DUN2-24722_High_Res_JPEG.jpeg",
+   "pagina": "https://deadline.com/gallery/dune-part-two-posters-photos/",
+   "fuente": "Deadline; foto de prensa con crédito Warner Bros.",
+   "pin": false,
+   "tam": "4000x6000"
+  },
+  {
+   "id": "p-shaddam",
+   "archivo": "img/p-shaddam.jpg",
+   "url": "https://images.immediate.co.uk/production/volatile/sites/3/2024/02/Dune-Part-Two-Christopher-Walken-Emperor-Shaddam-b91c158.jpg",
+   "pagina": "https://www.radiotimes.com/movies/scifi/dune-part-2-christopher-walken-padishah-emperor-shaddam-iv-corrino-explained/",
+   "fuente": "Radio Times; still de Warner Bros.",
+   "pin": false,
+   "tam": "2555x1470"
+  },
+  {
+   "id": "p-duncan",
+   "archivo": "img/p-duncan.jpeg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2023/10/jason-momoa-duncan-idaho-dune.jpeg?w=1600&h=900&fit=crop",
+   "pagina": "https://screenrant.com/is-jason-momoa-in-dune-2/",
+   "fuente": "Screen Rant; still de Dune (2021), personaje identificado en la página.",
+   "pin": false,
+   "tam": "1600x900"
+  },
+  {
+   "id": "p-kynes",
+   "archivo": "img/p-kynes.jpg",
+   "url": "https://images.squarespace-cdn.com/content/v1/5efce5920d28887981c5bd9b/1634623016258-KSZHTDGN6AF0JDD6VSDX/Dune+-+Sharon+Duncan-Brewster+as+Liet+Kynes.jpg?format=2500w",
+   "pagina": "https://www.blackfilmandtv.com/exclusives/exclusive-sharon-duncan-brewster-talks-playing-dr-liet-kynes-in-dune-and-diversity",
+   "fuente": "BlackFilmandTV; still de Warner Bros., foto de prensa.",
+   "pin": false,
+   "tam": "1600x1055"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "d1-gom-jabbar",
+   "url": "https://www.youtube.com/watch?v=7SCWy9gsw3E"
+  },
+  {
+   "id": "d1-spice-harvester",
+   "url": "https://www.youtube.com/watch?v=26bgYpJOqcw"
+  },
+  {
+   "id": "d1-duncan-ornithopter",
+   "url": "https://www.youtube.com/watch?v=PA3Pz45lt9c"
+  },
+  {
+   "id": "d1-jamis-duel",
+   "url": "https://www.youtube.com/watch?v=HUTi0-QujQs"
+  },
+  {
+   "id": "d1-trailer-latino",
+   "url": "https://www.youtube.com/watch?v=TTgk_iT8Uts"
+  },
+  {
+   "id": "d2-raid-harvester",
+   "url": "https://www.youtube.com/watch?v=RT3zGuKkf7M"
+  },
+  {
+   "id": "d2-trailer-final",
+   "url": "https://www.youtube.com/watch?v=U2Qp5pL3ovA"
+  },
+  {
+   "id": "d2-feyd-arena",
+   "url": "https://www.youtube.com/watch?v=v2m_lrqgc8M"
+  },
+  {
+   "id": "d2-paul-feyd-duel",
+   "url": "https://www.youtube.com/watch?v=1gJfjupEB14"
+  },
+  {
+   "id": "d2-final-battle",
+   "url": "https://www.youtube.com/watch?v=2HSKZhb3J_M"
+  },
+  {
+   "id": "d2-worm-ride",
+   "url": "https://www.youtube.com/watch?v=igNyLmTc7Po"
+  },
+  {
+   "id": "d2-paul-speech",
+   "url": "https://www.youtube.com/watch?v=ofRdPtkUmJ4"
+  },
+  {
+   "id": "d2-water-filmbook",
+   "url": "https://www.youtube.com/watch?v=29zQBzteAh0"
+  },
+  {
+   "id": "d1-training-room",
+   "url": "https://www.youtube.com/watch?v=AvqgxCw75JA"
+  },
+  {
+   "id": "d1-house-attack",
+   "url": "https://www.youtube.com/watch?v=NbAYeM9C684"
+  },
+  {
+   "id": "d1-voice-escape",
+   "url": "https://www.youtube.com/watch?v=3nglNatrSWo"
+  },
+  {
+   "id": "d2-paul-chani-kiss",
+   "url": "https://www.youtube.com/watch?v=NqbWXgVLkvo"
+  },
+  {
+   "id": "d2-paul-kills-baron",
+   "url": "https://www.youtube.com/watch?v=BEO2D_hhXDs"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "c-gom-jabbar",
+   "fuente": "d1-gom-jabbar",
+   "inicio": 15.0,
+   "fin": 20.0,
+   "tipo": "voz",
+   "nota": "Mohiam: “Put your right hand in the box. Your mother bade you obey me.” Paul aparece en cuadro; rango de 5 s con mayor pico audible que el anterior.",
+   "crop": [
+    251,
+    140,
+    1418,
+    798
+   ],
+   "gamma": 1.45
+  },
+  {
+   "id": "c-gusano-monta",
+   "fuente": "d2-worm-ride",
+   "inicio": 96.0,
+   "fin": 102.0,
+   "tipo": "voz",
+   "nota": "Paul se sostiene de pie sobre el lomo del gusano en medio del grito/ovación Fremen.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "c-lisan-al-gaib",
+   "fuente": "d2-paul-speech",
+   "inicio": 182.0,
+   "fin": 187.0,
+   "tipo": "voz",
+   "zoom": 1,
+   "nota": "Paul proclama su identidad ante la multitud; zoom 1.25 recorta desde arriba para eliminar subtítulos ingleses quemados.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "c-duelo-feyd",
+   "fuente": "d2-paul-feyd-duel",
+   "inicio": 2.0,
+   "fin": 7.0,
+   "tipo": "voz",
+   "nota": "Arranque del duelo: Paul y Feyd chocan cuchillos ante la multitud; sin tarjeta Movieclips.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p01-grito-fremen",
+   "fuente": "d2-final-battle",
+   "inicio": 0.0,
+   "fin": 5.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul grita a los combatientes Fremen; zoom superior elimina el subtítulo quemado.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p01-paul-batalla",
+   "fuente": "d2-final-battle",
+   "inicio": 10.0,
+   "fin": 15.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y las fuerzas Fremen tras el grito inicial.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p01-explosion",
+   "fuente": "d2-final-battle",
+   "inicio": 17.0,
+   "fin": 22.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Explosión en el horizonte; Paul observa.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p02-chani-arrakis",
+   "fuente": "d2-paul-chani-kiss",
+   "inicio": 47.0,
+   "fin": 52.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Chani y Paul juntos en las dunas de Arrakis.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p02-reaccion-chani",
+   "fuente": "d2-worm-ride",
+   "inicio": 139.0,
+   "fin": 144.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Chani y Stilgar reaccionan a Paul sobre el gusano.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p02-incursion-pareja",
+   "fuente": "d2-raid-harvester",
+   "inicio": 75.0,
+   "fin": 80.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Chani coordinan la incursión junto a la cosechadora.",
+   "crop": [
+    251,
+    142,
+    1418,
+    798
+   ]
+  },
+  {
+   "id": "b-p03-caladan-trailer-a",
+   "fuente": "d1-trailer-latino",
+   "inicio": 32.0,
+   "fin": 37.0,
+   "tipo": "broll",
+   "zoom": 1.5,
+   "nota": "Montaje oficial de Caladan y los Atreides; no muestra el traspaso del feudo.",
+   "crop": [
+    246,
+    138,
+    1428,
+    804
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p04-entrenamiento-uno",
+   "fuente": "d1-training-room",
+   "inicio": 52.0,
+   "fin": 57.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Gurney intercambian golpes en la sala de práctica.",
+   "gamma": 1.2
+  },
+  {
+   "id": "b-p04-entrenamiento-dos",
+   "fuente": "d1-training-room",
+   "inicio": 114.0,
+   "fin": 119.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Gurney continúan el combate coreografiado."
+  },
+  {
+   "id": "b-p04-chani-vision",
+   "fuente": "d2-paul-chani-kiss",
+   "inicio": 10.0,
+   "fin": 15.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Chani en las dunas, como imagen de los sueños de Paul.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p05-caja",
+   "fuente": "d1-gom-jabbar",
+   "inicio": 45.0,
+   "fin": 50.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul pregunta por la caja; Mohiam responde que contiene dolor.",
+   "crop": [
+    253,
+    142,
+    1414,
+    796
+   ],
+   "gamma": 1.45
+  },
+  {
+   "id": "b-p05-prueba",
+   "fuente": "d1-gom-jabbar",
+   "inicio": 75.0,
+   "fin": 80.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul soporta el dolor con la aguja de Mohiam junto al cuello.",
+   "crop": [
+    251,
+    140,
+    1418,
+    798
+   ],
+   "gamma": 1.45
+  },
+  {
+   "id": "b-p05-grito",
+   "fuente": "d1-gom-jabbar",
+   "inicio": 105.0,
+   "fin": 110.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul grita durante la prueba; Mohiam le ordena guardar silencio.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.45
+  },
+  {
+   "id": "b-p06-baron-giedi",
+   "fuente": "d2-feyd-arena",
+   "inicio": 32.0,
+   "fin": 37.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "El barón observa a Feyd en la arena de Giedi Prime.",
+   "crop": [
+    303,
+    140,
+    1314,
+    740
+   ]
+  },
+  {
+   "id": "b-p06-margot-giedi",
+   "fuente": "d2-feyd-arena",
+   "inicio": 52.0,
+   "fin": 57.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Margot Fenring observa a Feyd y lo evalúa.",
+   "crop": [
+    303,
+    140,
+    1314,
+    740
+   ]
+  },
+  {
+   "id": "b-p06-feyd-arena",
+   "fuente": "d2-feyd-arena",
+   "inicio": 68.0,
+   "fin": 73.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Feyd se prepara para combatir ante el público de Giedi Prime.",
+   "crop": [
+    303,
+    140,
+    1314,
+    740
+   ]
+  },
+  {
+   "id": "b-p07-nave-desierto",
+   "fuente": "d1-spice-harvester",
+   "inicio": 8.0,
+   "fin": 13.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Nave Atreides cruza el desierto al llegar a Arrakis.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p07-paul-cabina",
+   "fuente": "d1-spice-harvester",
+   "inicio": 22.0,
+   "fin": 27.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul mira Arrakis desde la cabina.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p07-nave-cosechadora",
+   "fuente": "d1-spice-harvester",
+   "inicio": 94.0,
+   "fin": 99.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "La nave se aproxima a la zona de cosecha; no muestra la ciudad de Arrakeen.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p08-cosechadora",
+   "fuente": "d1-spice-harvester",
+   "inicio": 50.0,
+   "fin": 55.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Cosechadora de especia sobre la arena.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p08-senal-gusano",
+   "fuente": "d1-spice-harvester",
+   "inicio": 143.0,
+   "fin": 148.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Kynes detecta indicios del gusano.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p08-gusano-devora",
+   "fuente": "d1-spice-harvester",
+   "inicio": 557.5,
+   "fin": 560.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Detalle frontal del gusano de arena; termina antes de la tarjeta promocional del video fuente.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p09-bombardeo",
+   "fuente": "d1-house-attack",
+   "inicio": 0.0,
+   "fin": 5.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Bombardeo nocturno contra la base Atreides.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p09-gurney-ataque",
+   "fuente": "d1-house-attack",
+   "inicio": 94.0,
+   "fin": 99.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Gurney combate durante el ataque Harkonnen/Sardaukar.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p09-sardaukar",
+   "fuente": "d1-house-attack",
+   "inicio": 144.0,
+   "fin": 149.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Sardaukar avanzan por los pasillos de la base.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.45
+  },
+  {
+   "id": "b-p10-voz-escape-a",
+   "fuente": "d1-voice-escape",
+   "inicio": 15.0,
+   "fin": 20.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Jessica liberan el paso usando la Voz; recorte superior para subtítulos.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.45
+  },
+  {
+   "id": "b-p10-ornitoptero-b",
+   "fuente": "d1-voice-escape",
+   "inicio": 27.0,
+   "fin": 32.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Jessica escapan del transporte Harkonnen; recorte superior.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.45
+  },
+  {
+   "id": "b-p10-escape-c",
+   "fuente": "d1-voice-escape",
+   "inicio": 32.0,
+   "fin": 37.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Continuación de la huida en el ornithóptero, sin repetir rango; recorte superior.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.45
+  },
+  {
+   "id": "b-p12-duncan",
+   "fuente": "d1-duncan-ornithopter",
+   "inicio": 14.0,
+   "fin": 19.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Duncan Idaho en combate; recorte centrado elimina la placa 4K quemada. No es el reencuentro con Paul y Jessica.",
+   "crop": [
+    271,
+    150,
+    1378,
+    776
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p12-kynes",
+   "fuente": "d1-spice-harvester",
+   "inicio": 104.0,
+   "fin": 109.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Liet Kynes explica señales de gusano a la tripulación.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p13-tormenta-a",
+   "fuente": "d1-trailer-latino",
+   "inicio": 152.0,
+   "fin": 154.5,
+   "tipo": "broll",
+   "zoom": 1.5,
+   "nota": "Ornithóptero y arena en la tormenta; trailer oficial con recorte para subtítulos.",
+   "crop": [
+    246,
+    138,
+    1428,
+    804
+   ]
+  },
+  {
+   "id": "b-p13-tormenta-b",
+   "fuente": "d1-trailer-latino",
+   "inicio": 153.15,
+   "fin": 156.25,
+   "tipo": "broll",
+   "zoom": 1.5,
+   "nota": "Continuación del montaje de tormenta; Jamis no queda identificable en esta toma.",
+   "crop": [
+    246,
+    138,
+    1428,
+    804
+   ],
+   "gamma": 1.2
+  },
+  {
+   "id": "b-p14-encuentro",
+   "fuente": "d1-jamis-duel",
+   "inicio": 0.0,
+   "fin": 5.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Jessica se encuentran con el grupo de Stilgar y Chani.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.45
+  },
+  {
+   "id": "b-p14-chani-stilgar",
+   "fuente": "d1-jamis-duel",
+   "inicio": 22.0,
+   "fin": 27.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Chani y Stilgar con el grupo Fremen.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p14-fremen-rechazan",
+   "fuente": "d1-jamis-duel",
+   "inicio": 38.0,
+   "fin": 43.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Jamis confronta al grupo mientras los Fremen se preparan para partir; recorte superior elimina subtítulos ingleses.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p15-duelo-inicio",
+   "fuente": "d1-jamis-duel",
+   "inicio": 148.0,
+   "fin": 153.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Jamis comienzan el duelo con cuchillos.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p15-duelo-centro",
+   "fuente": "d1-jamis-duel",
+   "inicio": 312.0,
+   "fin": 317.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Jamis continúan el combate ritual.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.2
+  },
+  {
+   "id": "b-p15-jamis-herido",
+   "fuente": "d1-jamis-duel",
+   "inicio": 431.0,
+   "fin": 436.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul hiere a Jamis en el momento decisivo.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p16-monta-gusano-a",
+   "fuente": "d2-worm-ride",
+   "inicio": 96.0,
+   "fin": 101.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul ya está sobre el lomo del gusano.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p18-chani-duda",
+   "fuente": "d2-paul-speech",
+   "inicio": 132.0,
+   "fin": 137.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Chani observa a Paul con preocupación; recorte superior para sacar subtítulos.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p19-carrera-duna",
+   "fuente": "d2-worm-ride",
+   "inicio": 11.0,
+   "fin": 16.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul corre por la duna como parte de su aprendizaje Fremen.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p19-gusano-emerge",
+   "fuente": "d2-worm-ride",
+   "inicio": 35.0,
+   "fin": 40.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul corre por la cresta y el gusano emerge junto a él.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p21-feyd-ataque",
+   "fuente": "d2-feyd-arena",
+   "inicio": 7.0,
+   "fin": 12.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Feyd esquiva y contraataca en la arena.",
+   "crop": [
+    303,
+    140,
+    1314,
+    740
+   ]
+  },
+  {
+   "id": "b-p21-feyd-desafio",
+   "fuente": "d2-feyd-arena",
+   "inicio": 107.0,
+   "fin": 112.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Feyd ataca con precisión ante los espectadores.",
+   "crop": [
+    303,
+    140,
+    1314,
+    740
+   ]
+  },
+  {
+   "id": "b-p21-feyd-lucha",
+   "fuente": "d2-feyd-arena",
+   "inicio": 130.0,
+   "fin": 135.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Feyd somete a su rival en el combate.",
+   "crop": [
+    303,
+    140,
+    1314,
+    740
+   ]
+  },
+  {
+   "id": "b-p22-domina-gusano",
+   "fuente": "d2-worm-ride",
+   "inicio": 130.0,
+   "fin": 135.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Plano final de Paul cabalgando antes de los planos de reacción de Chani y Stilgar.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p22-chanistilgar",
+   "fuente": "d2-worm-ride",
+   "inicio": 139.0,
+   "fin": 144.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Chani y Stilgar observan la monta de Paul.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p22-gusano-horizonte",
+   "fuente": "d2-worm-ride",
+   "inicio": 183.0,
+   "fin": 188.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul avanza sobre el gusano hacia el horizonte.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p23-incursion-fremen",
+   "fuente": "d2-raid-harvester",
+   "inicio": 20.0,
+   "fin": 25.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Fremen atacan soldados Harkonnen bajo la cosechadora.",
+   "crop": [
+    251,
+    142,
+    1418,
+    798
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p23-paul-cohete",
+   "fuente": "d2-raid-harvester",
+   "inicio": 90.0,
+   "fin": 95.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul usa el lanzacohetes durante la incursión.",
+   "crop": [
+    251,
+    142,
+    1418,
+    798
+   ]
+  },
+  {
+   "id": "b-p23-victoria",
+   "fuente": "d2-raid-harvester",
+   "inicio": 225.0,
+   "fin": 230.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Los Fremen celebran la destrucción de la cosechadora.",
+   "crop": [
+    251,
+    142,
+    1418,
+    798
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p26-feyd-arena",
+   "fuente": "d2-feyd-arena",
+   "inicio": 89.0,
+   "fin": 94.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Feyd pelea ante la multitud; el traspaso de mando no aparece.",
+   "crop": [
+    303,
+    140,
+    1314,
+    740
+   ]
+  },
+  {
+   "id": "b-p26-feyd-victoria",
+   "fuente": "d2-feyd-arena",
+   "inicio": 155.0,
+   "fin": 160.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Feyd somete a su rival; no representa la orden del barón.",
+   "crop": [
+    303,
+    140,
+    1314,
+    740
+   ]
+  },
+  {
+   "id": "b-p29-proclamacion",
+   "fuente": "d2-paul-speech",
+   "inicio": 157.0,
+   "fin": 162.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul se declara líder ante los Fremen; recorte superior elimina subtítulos.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p29-voz-lider",
+   "fuente": "d2-paul-speech",
+   "inicio": 169.0,
+   "fin": 174.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul sigue su proclamación; plano recortado para retirar texto quemado.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.2
+  },
+  {
+   "id": "b-p29-multitud",
+   "fuente": "d2-paul-speech",
+   "inicio": 187.0,
+   "fin": 192.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "La multitud responde al discurso; recorte superior para quitar subtítulos.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p31-gusanos-muro",
+   "fuente": "d2-final-battle",
+   "inicio": 145.0,
+   "fin": 150.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Gusanos atraviesan las murallas.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p31-ciudad-ataque",
+   "fuente": "d2-final-battle",
+   "inicio": 165.0,
+   "fin": 170.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Vista aérea de la ciudad atacada por gusanos y Fremen.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p31-piramide-explota",
+   "fuente": "d2-final-battle",
+   "inicio": 252.0,
+   "fin": 257.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "La pirámide central explota."
+  },
+  {
+   "id": "b-p32-barón-muere",
+   "fuente": "d2-paul-kills-baron",
+   "inicio": 74.0,
+   "fin": 79.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul apuñala al barón en la sala imperial.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p32-duelo-inicio",
+   "fuente": "d2-paul-feyd-duel",
+   "inicio": 27.0,
+   "fin": 32.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Feyd luchan ante la multitud.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p32-duelo-continuacion",
+   "fuente": "d2-paul-feyd-duel",
+   "inicio": 36.0,
+   "fin": 41.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Feyd mantienen el duelo; Shaddam capturado y el anuncio de matrimonio requieren gráfico.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p37-pareja-dunas",
+   "fuente": "d2-paul-chani-kiss",
+   "inicio": 57.0,
+   "fin": 62.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Chani juntos en las dunas como cierre circular.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p08-cosecha-avanza",
+   "fuente": "d1-spice-harvester",
+   "inicio": 62.0,
+   "fin": 67.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "La cosechadora avanza mientras trabaja en la arena.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p09-complejo-explota",
+   "fuente": "d1-house-attack",
+   "inicio": 58.0,
+   "fin": 63.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Explosiones destruyen el complejo Atreides.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p14-jamis-reto",
+   "fuente": "d1-jamis-duel",
+   "inicio": 68.0,
+   "fin": 73.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Jamis exige el duelo ante Paul y Jessica.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "b-p15-duelo-sigue",
+   "fuente": "d1-jamis-duel",
+   "inicio": 395.0,
+   "fin": 400.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Jamis continúan el combate después de negarse a rendirse.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.2
+  },
+  {
+   "id": "b-p23-discusion-paul-chani",
+   "fuente": "d2-raid-harvester",
+   "inicio": 150.0,
+   "fin": 155.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Chani coordinan la incursión; recorte superior para texto quemado si aparece.",
+   "crop": [
+    251,
+    142,
+    1418,
+    798
+   ]
+  },
+  {
+   "id": "b-p31-carga-fremen",
+   "fuente": "d2-final-battle",
+   "inicio": 209.0,
+   "fin": 214.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Los Fremen avanzan en masa hacia la pirámide durante el asalto final.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ]
+  },
+  {
+   "id": "b-p32-duelo-final",
+   "fuente": "d2-paul-feyd-duel",
+   "inicio": 45.0,
+   "fin": 50.0,
+   "tipo": "broll",
+   "zoom": 1,
+   "nota": "Paul y Feyd siguen combatiendo ante la multitud.",
+   "crop": [
+    249,
+    140,
+    1422,
+    800
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "tf-paul-explosion",
+   "fuente": "d2-trailer-final",
+   "inicio": 0.2,
+   "fin": 3.6,
+   "tipo": "broll",
+   "nota": "Paul ante una explosión en el desierto",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-harkonnen-tropas",
+   "fuente": "d2-trailer-final",
+   "inicio": 14.5,
+   "fin": 17.9,
+   "tipo": "broll",
+   "nota": "tropas y maquinaria Harkonnen",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-fremen-ejercito",
+   "fuente": "d2-trailer-final",
+   "inicio": 18,
+   "fin": 21.4,
+   "tipo": "broll",
+   "nota": "ejército Fremen en las dunas",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-paul-luz",
+   "fuente": "d2-trailer-final",
+   "inicio": 21.0,
+   "fin": 22.6,
+   "tipo": "broll",
+   "nota": "Paul a contraluz",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-explosiones",
+   "fuente": "d2-trailer-final",
+   "inicio": 30,
+   "fin": 33.4,
+   "tipo": "broll",
+   "nota": "explosiones, Fremen corren",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-dorado",
+   "fuente": "d2-trailer-final",
+   "inicio": 36,
+   "fin": 39.4,
+   "tipo": "broll",
+   "nota": "figura imperial en dorado",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "tf-fremen-estandarte",
+   "fuente": "d2-trailer-final",
+   "inicio": 39.55,
+   "fin": 42.15,
+   "tipo": "broll",
+   "nota": "Fremen con estandarte",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-pareja-atardecer",
+   "fuente": "d2-trailer-final",
+   "inicio": 45,
+   "fin": 48.4,
+   "tipo": "broll",
+   "nota": "Paul y Chani caminan al atardecer",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-paul-chani-close",
+   "fuente": "d2-trailer-final",
+   "inicio": 48,
+   "fin": 51.4,
+   "tipo": "broll",
+   "nota": "Paul y Chani de cerca",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-pareja-dunas",
+   "fuente": "d2-trailer-final",
+   "inicio": 54,
+   "fin": 57.4,
+   "tipo": "broll",
+   "nota": "Paul y Chani sentados en las dunas",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-feyd",
+   "fuente": "d2-trailer-final",
+   "inicio": 66,
+   "fin": 69.4,
+   "tipo": "broll",
+   "nota": "Feyd-Rautha",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ],
+   "gamma": 1.4
+  },
+  {
+   "id": "tf-feyd-arena",
+   "fuente": "d2-trailer-final",
+   "inicio": 69,
+   "fin": 72.4,
+   "tipo": "broll",
+   "nota": "Feyd en la arena de gladiadores",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-feyd-blanco",
+   "fuente": "d2-trailer-final",
+   "inicio": 70.65,
+   "fin": 74.65,
+   "tipo": "broll",
+   "nota": "arena blanca de Giedi Prime",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-mar",
+   "fuente": "d2-trailer-final",
+   "inicio": 75.95,
+   "fin": 78.65,
+   "tipo": "broll",
+   "nota": "mar de Caladan",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-fuego",
+   "fuente": "d2-trailer-final",
+   "inicio": 78,
+   "fin": 81.4,
+   "tipo": "broll",
+   "nota": "incendio nocturno",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ],
+   "gamma": 1.2
+  },
+  {
+   "id": "tf-sardaukar",
+   "fuente": "d2-trailer-final",
+   "inicio": 84,
+   "fin": 87.4,
+   "tipo": "broll",
+   "nota": "soldados Sardaukar",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-gusano-boca",
+   "fuente": "d2-trailer-final",
+   "inicio": 87,
+   "fin": 90.4,
+   "tipo": "broll",
+   "nota": "boca del gusano",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-gusanos-carga",
+   "fuente": "d2-trailer-final",
+   "inicio": 93,
+   "fin": 96.4,
+   "tipo": "broll",
+   "nota": "gusanos y carga en tormenta",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-feyd-retrato",
+   "fuente": "d2-trailer-final",
+   "inicio": 99,
+   "fin": 102.4,
+   "tipo": "broll",
+   "nota": "Feyd de frente",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ],
+   "gamma": 1.2
+  },
+  {
+   "id": "tf-chani-close",
+   "fuente": "d2-trailer-final",
+   "inicio": 102.5,
+   "fin": 104.8,
+   "tipo": "broll",
+   "nota": "Chani de cerca",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ],
+   "gamma": 1.2
+  },
+  {
+   "id": "tf-bene-gesserit",
+   "fuente": "d2-trailer-final",
+   "inicio": 108,
+   "fin": 111.4,
+   "tipo": "broll",
+   "nota": "reverendas madres",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-irulan",
+   "fuente": "d2-trailer-final",
+   "inicio": 111,
+   "fin": 114.4,
+   "tipo": "broll",
+   "nota": "Irulan con velo",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-cosechadora",
+   "fuente": "d2-trailer-final",
+   "inicio": 120,
+   "fin": 123.4,
+   "tipo": "broll",
+   "nota": "Fremen corren junto a una cosechadora",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-paul-chani-2",
+   "fuente": "d2-trailer-final",
+   "inicio": 123,
+   "fin": 126.4,
+   "tipo": "broll",
+   "nota": "Paul y Chani juntos",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ],
+   "gamma": 1.2
+  },
+  {
+   "id": "tf-paul-retrato",
+   "fuente": "d2-trailer-final",
+   "inicio": 132,
+   "fin": 135.4,
+   "tipo": "broll",
+   "nota": "Paul de frente",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-ornitopteros",
+   "fuente": "d2-trailer-final",
+   "inicio": 138,
+   "fin": 141.4,
+   "tipo": "broll",
+   "nota": "campo de batalla con ornitópteros",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-guerrero",
+   "fuente": "d2-trailer-final",
+   "inicio": 141,
+   "fin": 144.4,
+   "tipo": "broll",
+   "nota": "guerrero Fremen apunta",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-ataque",
+   "fuente": "d2-trailer-final",
+   "inicio": 142.65,
+   "fin": 146.65,
+   "tipo": "broll",
+   "nota": "ataque en las dunas",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  },
+  {
+   "id": "tf-paul-solo",
+   "fuente": "d2-trailer-final",
+   "inicio": 148.05,
+   "fin": 150.25,
+   "tipo": "broll",
+   "nota": "Paul solo en la duna",
+   "crop": [
+    64,
+    36,
+    1792,
+    1008
+   ]
+  }
+ ]
+}
