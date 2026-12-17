@@ -1,6 +1,6 @@
 """Rutas, configuración y lectura de un video (video.json + guion/*.md).
 
-Todo el motor pasa por aquí para saber dónde está cada cosa. Un video vive en videos/<slug>/ y una «pieza»
+Todo el motor pasa por aquí para saber dónde está cada cosa. Un video vive en videos/NNN-AAAA-MM-<slug>/ y una «pieza»
 es cada render que sale de él: "largo" (16:9) o "short-NN" (9:16).
 """
 import json
@@ -41,21 +41,36 @@ def voicebox_url():
     return _VB[0]
 
 
+class Fallo(SystemExit):
+    """Salida de die(): código 1, con el mensaje a mano para quien reporta el error (motor/progreso.py)."""
+    def __init__(self, msg):
+        super().__init__(1)
+        self.msg = msg
+
+
 def die(msg):
     print(f"✗ {msg}", file=sys.stderr)
-    sys.exit(1)
+    raise Fallo(msg)
 
 
 def resolver_video(nombre):
-    """Acepta el slug completo (2026-11-james-bond), el slug sin fecha (james-bond) o una ruta."""
+    """Acepta la carpeta completa (006-2026-11-james-bond), el número (006 o 6), el slug sin número ni fecha
+    (james-bond), el slug con fecha sin número (2026-11-james-bond) o una ruta."""
     p = Path(nombre)
     if (p / "video.json").exists():
         return p.resolve()
     vids = ROOT / "videos"
     if (vids / nombre / "video.json").exists():
         return vids / nombre
-    hits = [d for d in vids.iterdir() if d.is_dir() and re.sub(r"^\d{4}-\d{2}-", "", d.name) == nombre]
-    hits = hits or [d for d in vids.iterdir() if d.is_dir() and nombre in d.name]
+    dirs = [d for d in vids.iterdir() if d.is_dir() and (d / "video.json").exists()]
+    if nombre.isdigit():
+        hits = [d for d in dirs if re.match(rf"^0*{int(nombre)}-\d{{4}}-\d{{2}}-", d.name)]
+        if len(hits) == 1:
+            return hits[0]
+    sin_num = lambda n: re.sub(r"^\d{3,}-", "", n)  # noqa: E731
+    hits = [d for d in dirs if sin_num(d.name) == nombre]
+    hits = hits or [d for d in dirs if re.sub(r"^\d{4}-\d{2}-", "", sin_num(d.name)) == nombre]
+    hits = hits or [d for d in dirs if nombre in d.name]
     if len(hits) == 1:
         return hits[0]
     die(f"no encuentro el video «{nombre}»" + (f" (ambiguo: {', '.join(h.name for h in hits)})" if hits else ""))

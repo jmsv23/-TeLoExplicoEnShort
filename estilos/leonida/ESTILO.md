@@ -1,14 +1,14 @@
 ---
 nombre: Leonida sunset
 voz: narrador-comics
-ejemplo: 2026-11-evolucion-del-gta
+ejemplo: 005-2026-11-evolucion-del-gta
 ---
 
 # Estilo «Leonida sunset»
 
 **Cuándo usarlo:** videojuegos (GTA y mundo abierto), comparativas por épocas, listas de datos de un juego. Atardecer morado→magenta→naranja, Pricedown con contorno, paneles tipo carátula.
 
-**Video de referencia:** `videos/2026-11-evolucion-del-gta/`. Su render publicado es el preview del estilo.
+**Video de referencia:** `videos/005-2026-11-evolucion-del-gta/`. Su render publicado es el preview del estilo.
 
 Planos, entradas y SFX: `./tl planos leonida`. Los parámetros de cada plano están en la función `r_<tipo>` de `estilo.py`.
 Miniaturas: `miniatura.css` (skin de los layouts `hero`, `versus` y `portada`).

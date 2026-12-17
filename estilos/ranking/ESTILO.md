@@ -1,7 +1,7 @@
 ---
 nombre: Ranking
 voz: narrador-comics
-ejemplo: 2026-12-personajes-doomsday-ranking-de-poder
+ejemplo: 028-2026-12-personajes-doomsday-ranking-de-poder
 ---
 
 # Estilo «Ranking»

@@ -4,7 +4,7 @@ Hay dos referencias:
 - Marvel con Tony:
   - 6 miniaturas: `scratchpad/tony/hoja.png`;
   - minutos 0–3 de «Los 10 Personajes Más ROTOS De Marvel» (2.7 M), en una hoja cada 4 s: `scratchpad/tony/vid/hoja.jpg`.
-- La ficha de personaje con barras de poder del borrador de perfiles: `videos/2026-11-p3-perfiles-doomsday/brief.md`.
+- La ficha de personaje con barras de poder del borrador de perfiles: `videos/012-2026-11-p3-perfiles-doomsday/brief.md`.
 
 ## Paleta
 - **Miniatura de Tony:**

@@ -87,7 +87,7 @@ tracción 4.0 · es · 2 notas en 2 medios · hace 11.6 h
 - [Jointly News] Marvel's Iron Man llega a PS5, Xbox Series X|S y PC: fecha y hora de su primer tráiler - Jointly News (12 h) https://news.jointly.mx/marvels-iron-man-ps5-xbox-pc-primer-trailer-fecha/
 
 ### 12. Olivia Colman "Begging" To Be "M" In Robert Pattinson's James Bond Movie
-tracción 2.4 · cine · 2 notas en 2 medios · hace 28.3 h · **video del canal: 2026-11-james-bond-pattinson**
+tracción 2.4 · cine · 2 notas en 2 medios · hace 28.3 h · **video del canal: 006-2026-11-james-bond-pattinson**
 - [Deadline] Olivia Colman "Begging" To Be "M" In Robert Pattinson's James Bond Movie (28 h) https://deadline.com/2026/12/olivia-colman-chief-m-robert-pattinson-james-bond-movie-1237237913/
 - [Collider] Robert Pattinson Officially Proves Why He’s the Next James Bond in First Trailer for New Crime Thriller (34 h) https://collider.com/robert-pattinson-denzel-washington-netflix-the-take-trailer
 
@@ -134,7 +134,7 @@ tracción 2.0 · es · 1 notas en 1 medios · hace 1.3 h
 - [La Vanguardia] Los Game Awards llegan a Disney+: ¿Es este el momento de los Oscar de los videojuegos? (1 h) https://lavanguardia.com/neo/videojuegos/20261203/11692189/game-awards-llegan-disney-momento-oscar-videojuegos.html
 
 ### 22. Denis Villeneuve Was Manifesting Robert Pattinson Collab Before Dune, Bond
-tracción 2.0 · cine · 1 notas en 1 medios · hace 2.5 h · **video del canal: 2026-11-james-bond-pattinson**
+tracción 2.0 · cine · 1 notas en 1 medios · hace 2.5 h · **video del canal: 006-2026-11-james-bond-pattinson**
 - [Hollywood Reporter] Denis Villeneuve Was Manifesting Robert Pattinson Collab Before Dune, Bond (2 h) https://hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-collab-dune-james-bond-1236766601
 
 ### 23. Las incursiones de Marvel: qué son y su relación con Doomsday
@@ -154,7 +154,7 @@ tracción 2.0 · cine · 1 notas en 1 medios · hace 4.6 h
 - [Collider] ‘Sherlock’ Star’s Near-Perfect Tearjerker Officially Lands 108% Box Office Boost (5 h) https://collider.com/andrew-scott-elsinore-box-office-1-million
 
 ### 27. Doomsday: ¿quiénes conformarán el equipo del Doctor Doom?
-tracción 2.0 · es · 1 notas en 1 medios · hace 5.3 h · **video del canal: 2026-11-p2-doom-a-fondo**
+tracción 2.0 · es · 1 notas en 1 medios · hace 5.3 h · **video del canal: 011-2026-11-p2-doom-a-fondo**
 - [Cinemascomics] Doomsday: ¿quiénes conformarán el equipo del Doctor Doom? (5 h) https://cinemascomics.com/doomsday-quien-equipo-doctor-doom-dr-strange
 
 ### 28. Disney's Brand-New Christmas Sequel Is Already the Adventure Movie Event of the Decade
@@ -186,7 +186,7 @@ tracción 2.0 · comics · 1 notas en 1 medios · hace 8.4 h
 - [Comicbook] The MCU Took Years to Figure Out What Spider-Verse Perfected in a Single Movie - ComicBook.com (8 h) https://comicbook.com/movies/feature/the-mcu-took-years-to-figure-out-what-spider-verse-perfected-in-a-single-movie
 
 ### 35. Marvel Studios adds leaked Doctor Doom tease to Brand New Day rerelease
-tracción 2.0 · comics · 1 notas en 1 medios · hace 8.5 h · **video del canal: 2026-12-escena-filtrada-strange-brand-new-day**
+tracción 2.0 · comics · 1 notas en 1 medios · hace 8.5 h · **video del canal: 026-2026-12-escena-filtrada-strange-brand-new-day**
 - [A 90s Kid] Marvel Studios adds leaked Doctor Doom tease to Brand New Day rerelease (9 h) https://www.a90skid.com/marvel-studios-adds-leaked-doctor-doom-tease-to-brand-new-day-rerelease/
 
 ### 36. Classic Sega Game Confirmed to Get New Remake to Kick Off 2027
@@ -265,7 +265,7 @@ tracción 2.0 · comics · 1 notas en 1 medios · hace 11.9 h
 - [ComicBook.com] 5 Modern DC Characters Who Could Make DC All In Even Better - ComicBook.com (12 h) https://comicbook.com/comics/list/5-modern-dc-characters-who-could-make-dc-all-in-even-better
 
 ### 54. Qué películas y series debes ver antes del estreno de Avengers: Doomsday, según Marvel - La Tercera
-tracción 2.0 · es · 1 notas en 1 medios · hace 12.0 h · **video del canal: 2026-11-lo-que-debes-saber-antes-de-doomsday**
+tracción 2.0 · es · 1 notas en 1 medios · hace 12.0 h · **video del canal: 007-2026-11-lo-que-debes-saber-antes-de-doomsday**
 - [La Tercera] Qué películas y series debes ver antes del estreno de Avengers: Doomsday, según Marvel - La Tercera (12 h) https://www.latercera.com/tendencias/noticia/que-peliculas-y-series-debes-ver-antes-del-estreno-de-avengers-doomsday-segun-marvel/
 
 ### 55. 'Coffy' Reboot in the Works at Orion Pictures From Krystin Ver Linden

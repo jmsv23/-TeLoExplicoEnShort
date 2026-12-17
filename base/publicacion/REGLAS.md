@@ -29,7 +29,7 @@ Esta es la base del canal. Cada video llena `entrega/PUBLICACION.md` a partir de
 5. **Crédito de producción, siempre** (regla del 2-dic-2026), justo antes de los hashtags:
    `Te Lo Explico en Short · Producido por Horizonte Studio → https://horizonte.studio`
    El largo cierra con la pantalla final del canal (`base/canal/pantalla-final/`), que dice «enlace en la descripción»: este es ese enlace.
-   En Studio, coloca los elementos de pantalla final sobre sus zonas en los últimos 10 s: **video** (el siguiente de la serie o el más visto) sobre el recuadro negro y **suscribirse** sobre el círculo del logo.
+   En Studio, coloca los elementos de pantalla final sobre sus zonas en los últimos 14 s: **video** (el siguiente de la serie o el más visto) sobre el recuadro negro y **suscribirse** sobre el círculo del logo.
 6. Exactamente 3 hashtags.
 
 ## Tags

@@ -32,6 +32,7 @@ Sale del guion y del brief: por sección, qué imagen o clip necesita cada momen
 1. Busca fuentes con `bx` (videos) y `videos-search`: tráilers oficiales, escenas, gameplay, entrevistas. Agrégalas a `fuentes_video` del manifiesto (`{"id", "url"}`) y bájalas con `./tl assets fetch <video>`.
 2. Para encontrar los momentos de una fuente larga usa la skill `gemini-video-map` (un mapa JSON por fuente). Para confirmar los tiempos exactos usa `./tl assets hoja <video> <fuente>` (1 fps).
 3. Anota cada corte en `cortes`: `{"id", "fuente", "inicio", "fin", "tipo": "voz"|"broll", "zoom", "nota"}`.
+   - **Memes:** se usan desde la biblioteca `memes/` con `{"id": "<x>", "meme": "<id del meme>"}`, sin fuente ni tiempos (`./tl memes <palabra>` para buscar). Un meme nuevo se agrega a `memes/memes.json` según `memes/README.md`, nunca solo al manifiesto del video, para que el siguiente video no tenga que buscarlo otra vez.
    - `zoom` > 1 recorta hacia arriba para sacar subtítulos quemados; < -1 recorta al centro.
    - Escenas con sonido de 4 a 8 s (≤ 60 s en total).
 4. `./tl assets cortar <video> [ids]`.

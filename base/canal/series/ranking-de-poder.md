@@ -99,4 +99,4 @@ Anota el resultado en la tabla de abajo.
 
 | # | Video | Publicado | Impresiones / CTR | Retención | Vistas a 14 días | Nota |
 |---|---|---|---|---|---|---|
-| 1 | `videos/2026-12-personajes-doomsday-ranking-de-poder` | (lun 8 o mar 9-dic) | | | | |
+| 1 | `videos/028-2026-12-personajes-doomsday-ranking-de-poder` | (lun 8 o mar 9-dic) | | | | |

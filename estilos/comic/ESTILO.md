@@ -1,7 +1,7 @@
 ---
 nombre: Cómic (Camino a Doomsday)
 voz: narrador-comics
-ejemplo: 2026-11-analisis-trailer-final-doomsday
+ejemplo: 001-2026-11-analisis-trailer-final-doomsday
 ---
 
 # Estilo «Cómic»
@@ -10,7 +10,7 @@ ejemplo: 2026-11-analisis-trailer-final-doomsday
 
 **Motor propio.** No usa planos `r_<tipo>`: las escenas se escriben con la API de escenas de `lib_h.py`, en `escenas/<pieza>/<sección>.py` con `def build(S)` (helpers comunes en `_k.py`).
 - Catálogo: `./tl planos comic`.
-- Ejemplos de referencia: `videos/2026-11-analisis-trailer-final-doomsday/escenas/largo/` (16:9) y `…/escenas/short-01/` (9:16).
+- Ejemplos de referencia: `videos/001-2026-11-analisis-trailer-final-doomsday/escenas/largo/` (16:9) y `…/escenas/short-01/` (9:16).
 
 **Config por pieza** (`video.json → piezas[i]`):
 - `"comic": {"partes": [...], "dias": 24, "placa": ["d(\\d+)", "DETALLE", 10]}`:

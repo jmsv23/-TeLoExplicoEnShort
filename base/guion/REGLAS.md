@@ -41,8 +41,16 @@ Las reglas salen de ese diagnóstico.
 
 La sección `cierre` es el remate del tema: 1-3 frases que cierran la tesis o los bucles (por ejemplo, «El hechicero supremo no llega a Doomsday a salvar el día. Llega huyendo.»).
 - **Nunca prometas un video concreto** («te lo explico en el siguiente video», «aquí te dejo el video de Doom a fondo»). Ese video puede no existir todavía y, de todos modos, el recomendado lo elige el usuario en Studio al subir.
-- **No pidas la suscripción en la voz del cierre.** La pantalla final del canal (`base/canal/pantalla-final/`, 10 s) va justo después y ya lo dice: «¿Te gustó? Suscríbete para no perderte lo que viene. Y aquí te dejo otro video que te va a encantar», con «Producido por horizonte.studio» abajo. `./tl render` la pega sola.
+- **No pidas la suscripción en la voz del cierre.** La pantalla final del canal (`base/canal/pantalla-final/`, 14 s) va justo después y ya lo dice El Anónimo: «Soy El Anónimo. Esto fue Te Lo Explico En Short: la cultura pop, sin secretos… o casi. Suscríbete y únete a los anónimos. Y aquí te dejo otro video que te va a encantar», con «Producido por horizonte.studio» abajo. `./tl render` la pega sola.
 - En pantalla, el cierre lleva solo el remate. Nada de miniaturas ni tarjetas de «próximo video».
+
+## El Anónimo: el narrador (desde el 16-dic-2026)
+
+El narrador del canal es **El Anónimo**, un informante enmascarado de la cultura pop que nunca muestra la cara. A la audiencia le dice **«anónimos»**. Ficha y capas en `base/canal/personaje/README.md`.
+- **No se presenta ni saluda al arrancar** (la regla del hook manda). Se presenta una sola vez, en la pantalla final.
+- **Cada vez que le habla o le pregunta algo a la audiencia, la llama «anónimos»**, sobre todo en la pregunta de debate («A ver, anónimos: ¿quién gana?»). Escribe esa frase en un bloque de voz propio y corto, porque su burbuja dura lo que dura el bloque.
+- En el largo, `./tl render` pone sola la burbuja de El Anónimo (abajo a la izquierda) en el hook, en cada bloque que dice «anónimos» y en el cierre. Para agregar otro bloque usa `"personaje_beats": ["<id>"]` en la pieza; para quitarla, `"personaje": false`. Los videos sin `"personaje": true` en video.json (todos los de antes del 16-dic-2026) no la llevan.
+- Los **shorts** no llevan la burbuja ni le dicen «anónimos» a nadie: cortaría el bucle y el short llega a gente que no conoce el canal.
 
 ## guion/<pieza>.md
 
@@ -65,6 +73,7 @@ Robert Pattinson. Edward de Crepúsculo. Batman. Y ahora, cero cero siete.
 - `[clip: <id>]` mete una escena con sonido original (`assets/video/cortes/<id>.mp4`). El narrador calla mientras suena.
 - `[pausa 5]` inserta 5 segundos de silencio exacto (admite decimales), sin gaps extra a sus lados.
 - `direccion` es la instrucción de actuación para el TTS (tono, energía, ritmo). Va una por pieza.
+- Si `video.json` tiene `"registro"`, el guion sigue `base/guion/registros/<registro>.md` (jerga, memes, dirección del TTS). Los memes vienen de la biblioteca `memes/` y se meten con `[clip: <id>]`.
 - `> nota` y `<!-- -->` son comentarios y no se leen.
 
 ## Escribir para TTS

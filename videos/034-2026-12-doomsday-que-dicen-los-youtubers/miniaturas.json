@@ -1,0 +1,47 @@
+[
+ {
+  "id": "miniatura-A",
+  "pieza": "largo",
+  "layout": "hero",
+  "datos": {
+   "img": {
+    "img": "doom-poster",
+    "pos": "50% 22%"
+   },
+   "kick": "AVENGERS: DOOMSDAY · SIN SPOILERS",
+   "l1": "CRÍTICA: 48%",
+   "l2": "¿Y LOS YOUTUBERS?"
+  },
+  "css": ".l1{font-size:96px;white-space:nowrap}.l2{font-size:100px;line-height:.95}"
+ },
+ {
+  "id": "miniatura-B",
+  "pieza": "largo",
+  "layout": "hero",
+  "datos": {
+   "img": {
+    "img": "doom-mascara",
+    "pos": "50% 30%"
+   },
+   "kick": "SIN SPOILERS",
+   "l1": "9 YOUTUBERS",
+   "l2": "¿BUENA O PODRIDA?"
+  },
+  "css": ".l1{font-size:120px;white-space:nowrap}.l2{font-size:104px;line-height:.95}"
+ },
+ {
+  "id": "portada-short-01",
+  "pieza": "short-01",
+  "layout": "portada",
+  "datos": {
+   "img": {
+    "img": "doom-poster",
+    "pos": "50% 22%"
+   },
+   "kick": "AVENGERS: DOOMSDAY",
+   "l1": "CRÍTICA: 48%",
+   "l2": "¿Y LOS YOUTUBERS?"
+  },
+  "css": ".short .l1{font-size:128px;white-space:nowrap}.short .l2{font-size:150px;line-height:.95}"
+ }
+]

@@ -16,6 +16,7 @@ import subprocess
 
 import numpy as np
 
+from . import progreso as P
 from .proyecto import CONFIG, ROOT, die
 from .voz import dur
 
@@ -112,5 +113,5 @@ def mezclar(v, pieza, E, video_mudo, salida):
         salida.unlink()  # entrega/ tiene un hardlink al final: no pisar la versión ya entregada
     cmd = ["ffmpeg", "-loglevel", "error", "-y", *ins, "-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[a]",
            "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", str(salida)]
-    subprocess.run(cmd, check=True)
+    P.ffmpeg(cmd)
     print(f"✓ {salida.name} · {len(ev)} SFX · " + (", ".join(f"{f.stem}@{a:.1f}-{b:.1f}" for f, _, a, b, *_ in cs) or "sin música"))

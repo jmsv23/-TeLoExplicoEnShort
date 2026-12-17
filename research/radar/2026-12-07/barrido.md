@@ -153,12 +153,12 @@ tracción 4.0 · videojuegos · 2 notas en 2 medios · hace 22.4 h
 - [TheGamer] The Legend Of Zelda Movie “Greatest” Video Game Adaptation, Nintendo Believes (24 h) https://www.thegamer.com/the-legend-of-zelda-movie-nintendo-greatest-video-game-adaptation-ever/
 
 ### 20. Why Korea gets the world’s first look at ‘Avengers: Doomsday’ - The Korea Herald
-tracción 2.5 · comics · 1 notas en 1 medios · Reddit 1 hilos, score 455, 205 comentarios · hace 10.1 h · **video del canal: 2026-12-tv-spots-doomsday**
+tracción 2.5 · comics · 1 notas en 1 medios · Reddit 1 hilos, score 455, 205 comentarios · hace 10.1 h · **video del canal: 033-2026-12-tv-spots-doomsday**
 - [The Korea Herald] Why Korea gets the world’s first look at ‘Avengers: Doomsday’ - The Korea Herald (10 h) https://www.koreaherald.com/article/10961496
 - [r/MarvelStudiosSpoilers] New Avengers Doomsday Scene. (72 h · score 455) https://www.reddit.com/r/MarvelStudiosSpoilers/comments/1ycqf4d/new_avengers_doomsday_scene/
 
 ### 21. Avengers: Doomsday Final Trailer and Poster Released
-tracción 2.4 · cine, comics · 2 notas en 2 medios · hace 26.1 h · **video del canal: 2026-11-analisis-trailer-final-doomsday**
+tracción 2.4 · cine, comics · 2 notas en 2 medios · hace 26.1 h · **video del canal: 001-2026-11-analisis-trailer-final-doomsday**
 - [The Arts Shelf] Avengers: Doomsday Final Trailer and Poster Released (26 h) https://theartsshelf.com/2026/12/06/avengers-doomsday-final-trailer-and-poster-released-by-marvel-studios/
 - [Collider] ’Avengers: Doomsday’s Final Trailer Finally Reveals Who the Real Star Is (175 h) https://collider.com/avengers-doomsday-final-trailer-steve-rogers-focus
 

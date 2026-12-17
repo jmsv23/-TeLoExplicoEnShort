@@ -1,14 +1,14 @@
 ---
 nombre: Facecam Leonida
 voz: narrador-comics
-ejemplo: 2026-11-mejores-momentos-gta6
+ejemplo: 009-2026-11-mejores-momentos-gta6
 ---
 
 # Estilo «Facecam Leonida»
 
 **Cuándo usarlo:** recopilaciones de momentos de streamers o clips de gameplay con sonido original (top N momentos). Familia visual de leonida, pero el protagonista es el clip: panel con subtítulos que tapan los quemados y rótulo «#N · STREAMER».
 
-**Video de referencia:** `videos/2026-11-mejores-momentos-gta6/`. Su render publicado es el preview del estilo.
+**Video de referencia:** `videos/009-2026-11-mejores-momentos-gta6/`. Su render publicado es el preview del estilo.
 
 Planos, entradas y SFX: `./tl planos facecam`. Los parámetros de cada plano están en la función `r_<tipo>` de `estilo.py`.
 Miniaturas: `miniatura.css` (skin de los layouts `hero`, `versus` y `portada`).

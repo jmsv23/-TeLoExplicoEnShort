@@ -1,14 +1,14 @@
 ---
 nombre: Portada
 voz: narrador-comics
-ejemplo: 2026-11-top-5-actrices-marvel
+ejemplo: 020-2026-11-top-5-actrices-marvel
 ---
 
 # Estilo «Portada»
 
 **Cuándo usarlo:** rankings de personas (actrices, actores, looks, alfombra roja), temas de moda y celebridades. Revista editorial y luminosa: papel claro, rojo de acento, Fraunces.
 
-**Video de referencia:** `videos/2026-11-top-5-actrices-marvel/`. Su render publicado es el preview del estilo.
+**Video de referencia:** `videos/020-2026-11-top-5-actrices-marvel/`. Su render publicado es el preview del estilo.
 
 Planos, entradas y SFX: `./tl planos portada`. Los parámetros de cada plano están en la función `r_<tipo>` de `estilo.py`.
 Miniaturas: `miniatura.css` (skin de los layouts `hero`, `versus` y `portada`).

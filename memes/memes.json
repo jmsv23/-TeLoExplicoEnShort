@@ -1,0 +1,140 @@
+{
+ "memes": [
+  {
+   "id": "michael-no",
+   "url": "https://www.youtube.com/watch?v=31g0YE61PLQ",
+   "inicio": 3.6,
+   "fin": 9.86,
+   "tipo": "voz",
+   "frase": "«No! God, please, no! No! No! NOOO!»",
+   "origen": "The Office (Michael Scott)",
+   "emocion": [
+    "horror",
+    "negación",
+    "malas noticias",
+    "decepción"
+   ],
+   "uso": "remate justo después de una mala noticia (calificación baja, retraso, cancelación)",
+   "nota": "primer uso: short de reseñas de Doomsday (dic-2026)"
+  },
+  {
+   "id": "mision-fallida",
+   "url": "https://www.youtube.com/watch?v=_lLJGvygENo",
+   "inicio": 4.3,
+   "fin": 7.6,
+   "tipo": "voz",
+   "frase": "«Mission failed. We'll get 'em next time.»",
+   "origen": "Call of Duty: Modern Warfare 2",
+   "emocion": [
+    "fracaso",
+    "casi",
+    "no les alcanzó",
+    "derrota"
+   ],
+   "uso": "después de un «no llegó» o «se quedó corto» (calificación, taquilla, expectativa)",
+   "nota": "la imagen es pobre (gris, 720p): suena mejor que se ve; ponlo en un panel chico. Primer uso: 034 Doomsday youtubers"
+  },
+  {
+   "id": "emotional-damage",
+   "url": "https://www.youtube.com/watch?v=iIexvx2SAoI",
+   "inicio": 0.9,
+   "fin": 3.4,
+   "tipo": "voz",
+   "frase": "«Emotional damage!»",
+   "origen": "Steven He",
+   "emocion": [
+    "golpe",
+    "burla",
+    "crítica dura",
+    "ouch"
+   ],
+   "uso": "justo después de una crítica que pega (a un personaje, actor o película)",
+   "nota": "fuente: recopilación; la primera toma es la cara de Steven He. Primer uso: 034"
+  },
+  {
+   "id": "here-we-go-again",
+   "url": "https://www.youtube.com/watch?v=QK_Ro6fHNwI",
+   "inicio": 0.0,
+   "fin": 2.4,
+   "tipo": "voz",
+   "frase": "«Ah shit, here we go again.»",
+   "origen": "GTA San Andreas (CJ)",
+   "emocion": [
+    "otra vez",
+    "cansancio",
+    "resignación",
+    "tarea"
+   ],
+   "uso": "cuando algo se repite o toca volver a hacerlo (maratón, remake, otra vez la misma polémica)",
+   "nota": "trae una grosería en inglés; sin pitido. Primer uso: 034"
+  },
+  {
+   "id": "thanos-balanced",
+   "url": "https://www.youtube.com/watch?v=Vx5prDjKAcw",
+   "inicio": 8.6,
+   "fin": 12.3,
+   "tipo": "voz",
+   "frase": "«Perfectly balanced, as all things should be.»",
+   "origen": "Avengers: Infinity War (Thanos)",
+   "emocion": [
+    "empate",
+    "equilibrio",
+    "ni bien ni mal",
+    "mixto"
+   ],
+   "uso": "para un resultado parejo o mixto (marcadores, opiniones divididas)",
+   "nota": "Primer uso: 034, el marcador 2/6/1"
+  },
+  {
+   "id": "leo-senalando",
+   "url": "https://www.youtube.com/watch?v=Qu4pYvGBp5s",
+   "inicio": 0.2,
+   "fin": 4.2,
+   "tipo": "broll",
+   "frase": "DiCaprio señalando la tele",
+   "origen": "Once Upon a Time in Hollywood",
+   "emocion": [
+    "reconocimiento",
+    "¡ese!",
+    "referencia",
+    "emoción"
+   ],
+   "uso": "mudo, 1-2 s encima de la voz, cuando aparece algo o alguien que el fan reconoce",
+   "nota": "Primer uso: 034"
+  },
+  {
+   "id": "travolta-confundido",
+   "url": "https://www.youtube.com/watch?v=RqJVa0fl01w",
+   "inicio": 1.5,
+   "fin": 5.5,
+   "tipo": "broll",
+   "frase": "Travolta perdido mirando a todos lados",
+   "origen": "Pulp Fiction",
+   "emocion": [
+    "confusión",
+    "perdido",
+    "¿dónde está?",
+    "¿quién es?"
+   ],
+   "uso": "mudo, encima de la voz, cuando algo no se entiende o alguien no encuentra su lugar",
+   "nota": "la fuente es 1920×824; el corte la llena recortando arriba y abajo. Primer uso: 034"
+  },
+  {
+   "id": "this-is-fine",
+   "url": "https://www.youtube.com/watch?v=0oBx7Jg4m-o",
+   "inicio": 3.8,
+   "fin": 7.8,
+   "tipo": "broll",
+   "frase": "«This is fine» (el perro en el cuarto en llamas)",
+   "origen": "KC Green / Adult Swim",
+   "emocion": [
+    "negación",
+    "todo mal",
+    "calma falsa",
+    "desastre"
+   ],
+   "uso": "mudo, encima de la voz, cuando algo está mal y alguien finge que no (efectos, producción, polémica)",
+   "nota": "versión animada oficial de Adult Swim; el logo sale al final (no se usa). Primer uso: 034"
+  }
+ ]
+}

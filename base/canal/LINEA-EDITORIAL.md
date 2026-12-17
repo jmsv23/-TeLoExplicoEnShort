@@ -2,7 +2,9 @@
 
 **Nicho:** cultura pop: cómics/superhéroes, cine y videojuegos. Ya no hay temas generales (ciencia, finanzas, cocina): eso queda en la descripción anterior (`propuestas/descripcion-v1-generalista.txt`).
 
-**Tono:** explicativo/noticias. Cada video responde «qué pasó, qué significa y por qué te importa».
+**Tono:** explicativo/noticias. Cada video responde «qué pasó, qué significa y por qué te importa». Un video puede usar otro registro narrativo con `"registro"` en video.json; los disponibles están en `base/guion/registros/INDEX.md`.
+
+**Narrador:** El Anónimo, un informante enmascarado (capucha negra y máscara con un «?»). A la audiencia le dice «anónimos». Sale en una burbuja en los largos, se presenta en la pantalla final y busca que la audiencia sienta que pertenece. Piloto en los 3 largos desde el 16-dic-2026, medido con retención al 10 %, comentarios y suscriptores por cada 1,000 vistas. Reglas en `base/guion/REGLAS.md` → «El Anónimo» y ficha en `base/canal/personaje/README.md`.
 
 **Reglas de estructura (viralidad):**
 1. La tesis o lo más fuerte del video va en los primeros 3-5 s (en el Short, desde el segundo 0). Sin saludo ni intro.
@@ -20,6 +22,7 @@
 |---|---|---|
 | **Ranking de poder** | Catálogo de todos los personajes de un universo o grupo, del más débil al más poderoso. 13–16 min, uno por semana, siempre con el mismo look. Fórmula, inspiración y datos en `series/ranking-de-poder.md`. | Horas de visualización que duran semanas |
 | **Explicado / noticias** | Cine, cómics y videojuegos del momento (Bond, Starfighter, Doomsday, GTA) | Llegar primero a lo caliente y ganar suscriptores |
+| **Trivia / ¿Sabías que…?** | Shorts de reto «¿Cuánto sabes de X?» (3 preguntas) y datos curiosos confirmados de cualquier universo. 35–40 s, el primer cuadro ya es el reto. Fórmula y datos en `series/trivia.md`. | Retención y suscriptores sin depender de la noticia del día |
 | **Shorts** | Clips del momento y perfiles de un personaje | Alcance y suscriptores. Llevan al largo con el video relacionado. |
 
 **Qué hace despegar un video (datos de Studio y Analytics, 4-sep a 3-dic-2026):**

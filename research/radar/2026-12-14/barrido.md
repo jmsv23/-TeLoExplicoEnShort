@@ -59,7 +59,7 @@ tracción 4.0 · cine · 2 notas en 2 medios · hace 1.2 h
 - [My Nintendo News] Dusk Golem says Resident Evil 0 Remake started back in 2022 but was rebooted - My Nintendo News (7 h) https://mynintendonews.com/2026/12/14/dusk-golem-says-resident-evil-0-remake-started-back-in-2022-but-was-rebooted
 
 ### 8. Las 10 películas de Marvel que tienes que ver antes de 'Vengadores: Doomsday': De 'X-Men' a 'Los 4 Fantásticos'
-tracción 4.0 · es · 2 notas en 2 medios · hace 1.6 h · **video del canal: 2026-11-lo-que-debes-saber-antes-de-doomsday**
+tracción 4.0 · es · 2 notas en 2 medios · hace 1.6 h · **video del canal: 007-2026-11-lo-que-debes-saber-antes-de-doomsday**
 - [Fotogramas] Las 10 películas de Marvel que tienes que ver antes de 'Vengadores: Doomsday': De 'X-Men' a 'Los 4 Fantásticos' (2 h) https://fotogramas.es/noticias-cine/a74696525/peliculas-series-marvel-ver-antes-vengadores-doomsday-estreno
 - [El Universal] ¿Qué películas ver antes de "Avengers: Doomsday"?, guía para entender la nueva película de Marvel (22 h) https://eluniversal.com.mx/espectaculos/que-peliculas-ver-antes-de-avengers-doomsday-guia-para-entender-la-nueva-pelicula-de-marvel
 
@@ -75,7 +75,7 @@ tracción 4.0 · cine · 3 notas en 2 medios · hace 11.2 h
 - [Hindustan Times] Eetha box office collection day 10: Shraddha Kapoor’s film sees stronger 2nd weekend, earns ₹86 crore | Bollywood (25 h) https://www.hindustantimes.com/entertainment/bollywood/eetha-box-office-collection-day-10-shraddha-kapoor-s-film-eyes-100-crore-mark-after-stronger-2nd-weekend-101797176676568.html
 
 ### 11. Por qué Doctor Doom es el mayor villano de la historia de Marvel
-tracción 4.0 · es · 2 notas en 2 medios · hace 20.9 h · **ya en reporte: brand-new-day-extendida; video del canal: 2026-11-p2-doom-a-fondo**
+tracción 4.0 · es · 2 notas en 2 medios · hace 20.9 h · **ya en reporte: brand-new-day-extendida; video del canal: 011-2026-11-p2-doom-a-fondo**
 - [Cinemascomics] Por qué Doctor Doom es el mayor villano de la historia de Marvel (21 h) https://cinemascomics.com/doctor-doom-mayor-villano-historia-marvel
 - [El Universal] ¿Quién es Doctor Doom?; el origen y los poderes del villano de "Avengers: Doomsday" (27 h) https://eluniversal.com.mx/espectaculos/quien-es-doctor-doom-el-origen-y-los-poderes-del-villano-de-avengers-doomsday
 
@@ -161,7 +161,7 @@ tracción 2.0 · videojuegos · 3 notas en 1 medios · hace 2.6 h
 - [Nintendo Life] How to start Silksong Sea of Sorrow DLC | Nintendo Life (72 h) https://www.nintendolife.com/guides/hollow-knight-silksong-sea-of-sorrow-how-to-access-dlc
 
 ### 31. 'Avengers: Doomsday' Criticisms Won't Change 'Secret Wars' Plot
-tracción 2.0 · cine · 1 notas en 1 medios · hace 2.8 h · **video del canal: 2026-11-secret-wars-despues-de-doomsday**
+tracción 2.0 · cine · 1 notas en 1 medios · hace 2.8 h · **video del canal: 019-2026-11-secret-wars-despues-de-doomsday**
 - [Variety] 'Avengers: Doomsday' Criticisms Won't Change 'Secret Wars' Plot (3 h) https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801
 
 ### 32. Marvel Studios on X: "We're just getting started. A brand-new season of Marvel Animation's #YourFriendlyNeighborhoodSpiderMan streams January 13, only on Disney+." / X

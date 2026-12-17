@@ -1,0 +1,73 @@
+{
+ "titulo": "Doomsday: salieron las reseñas… y no son buenas",
+ "fecha": "2026-12-16",
+ "formato": "short",
+ "estilo": "comic",
+ "voz": null,
+ "serie": null,
+ "piezas": [
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "doomsday-resenas-no-son-buenas",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "hook",
+       "critica",
+       "fans",
+       "pregunta"
+      ]
+     ]
+    ],
+    "dias": "ESTRENO: 18 DE DICIEMBRE",
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -18
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "critica": "accion",
+   "fans": "doom",
+   "pregunta": "misterio"
+  }
+ },
+ "pronunciacion": [
+  [
+   "Rotten Tomatoes",
+   "Róten Tomeitous"
+  ],
+  [
+   "Downey",
+   "Dáuni"
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "short-01": "hecho"
+  },
+  "montaje": {
+   "short-01": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {}
+}

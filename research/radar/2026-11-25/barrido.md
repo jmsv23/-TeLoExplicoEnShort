@@ -64,7 +64,7 @@ tracción 11.0 · videojuegos · 1 notas en 1 medios · Reddit 2 hilos, score 97
 - [r/rockstar] Honest opinions on GTA 6 👀 ? ... are you guys having fun ?. (96 h · score 4649) https://www.reddit.com/r/rockstar/comments/1y2efxg/honest_opinions_on_gta_6_are_you_guys_having_fun/
 
 ### 5. Will the Young Avengers finally assemble in ‘Avengers: Doomsday’?
-tracción 8.8 · cine · 1 notas en 1 medios · Reddit 5 hilos, score 7594, 1220 comentarios · hace 48.8 h · **video del canal: 2026-11-analisis-trailer-final-doomsday**
+tracción 8.8 · cine · 1 notas en 1 medios · Reddit 5 hilos, score 7594, 1220 comentarios · hace 48.8 h · **video del canal: 001-2026-11-analisis-trailer-final-doomsday**
 - [Entertainment Weekly] Will the Young Avengers finally assemble in ‘Avengers: Doomsday’? (49 h) https://ew.com/avengers-doomsday-young-avengers-speculation-12274661
 - [r/marvelstudios] New Images from 'Avengers: Doomsday' (24 h · score 5678) https://www.reddit.com/r/marvelstudios/comments/1y4ilhm/new_images_from_avengers_doomsday/
 - [r/Marvel] I just realized something about Avengers: Doomsday... (96 h · score 1202) https://www.reddit.com/r/Marvel/comments/1y2ck1v/i_just_realized_something_about_avengers_doomsday/
@@ -79,7 +79,7 @@ tracción 8.0 · videojuegos · 4 notas en 4 medios · hace 3.4 h
 - [Eurogamer] Rockstar is actively shopping Red Dead Redemption movie and TV rights around, just don't expect the same for Grand Theft Auto | Eurogamer.net (30 h) https://eurogamer.net/red-dead-redemption-movie-tv-rights-100-million-usd-no-gta
 
 ### 7. Marvel suelta el tráiler final de Avengers Doomsday y confirma el regreso de Kate Bishop
-tracción 6.7 · es · 2 notas en 2 medios · Reddit 1 hilos, score 4287, 429 comentarios · hace 34.2 h · **video del canal: 2026-11-analisis-trailer-final-doomsday**
+tracción 6.7 · es · 2 notas en 2 medios · Reddit 1 hilos, score 4287, 429 comentarios · hace 34.2 h · **video del canal: 001-2026-11-analisis-trailer-final-doomsday**
 - [Qué!] Marvel suelta el tráiler final de Avengers Doomsday y confirma el regreso de Kate Bishop (34 h) https://que.es/2026/11/24/avengers-doomsday-trailer-final
 - [MARCA] Marvel saca a la luz el tráiler final de ‘Avengers: Doomsday’ y confirma una de las teorías de internet | MARCA (50 h) https://marca.com/tiramillas/cine/2026/11/23/marvel-saca-luz-trailer-final-avengers-doomsday-confirma-teorias-internet.html
 - [r/marvelstudios] Kate Bishop will be returning in Avengers: Doomsday as confirmed by Marvel (72 h · score 4287) https://www.reddit.com/r/marvelstudios/comments/1y34xma/kate_bishop_will_be_returning_in_avengers/
@@ -113,7 +113,7 @@ tracción 5.8 · cine · 2 notas en 2 medios · Reddit 3 hilos, score 1809, 1911
 - … 1 más en barrido.json
 
 ### 12. “Avengers: Doomsday”: tráiler final y fecha de estreno en Perú y Latinoamérica | Marvel | EL COMERCIO PERÚ
-tracción 5.8 · es · 1 notas en 1 medios · Reddit 2 hilos, score 4603, 527 comentarios · hace 26.8 h · **video del canal: 2026-11-analisis-trailer-final-doomsday**
+tracción 5.8 · es · 1 notas en 1 medios · Reddit 2 hilos, score 4603, 527 comentarios · hace 26.8 h · **video del canal: 001-2026-11-analisis-trailer-final-doomsday**
 - [El Comercio] “Avengers: Doomsday”: tráiler final y fecha de estreno en Perú y Latinoamérica | Marvel | EL COMERCIO PERÚ (27 h) https://elcomercio.pe/respuestas/cuando/avengers-doomsday-trailer-final-y-fecha-de-estreno-en-peru-y-latinoamerica-marvel-tdpe-noticia
 - [r/marvelstudios] Stills from the final Avengers Doomsday trailer (48 h · score 3587) https://www.reddit.com/r/marvelstudios/comments/1y3jkjf/stills_from_the_final_avengers_doomsday_trailer/
 - [r/marvelstudios] Avengers: Doomsday - Final Trailer (Something I noticed). (24 h · score 1016) https://www.reddit.com/r/marvelstudios/comments/1y4c3i3/avengers_doomsday_final_trailer_something_i/
@@ -232,7 +232,7 @@ tracción 2.4 · es · 2 notas en 2 medios · hace 48.9 h
 - [La Crónica de Hoy México] ¡Avengers: Doomsday estrena nuevo tráiler con escenas impactantes! Thunderbolts, X-Men y los 4 Fantásticos se alían (51 h) https://cronica.com.mx/escenario/2026/11/23/avengers-doomsday-estrena-nuevo-trailer-con-escenas-impactantes-thunderbolts-x-men-y-los-4-fantasticos-se-alian
 
 ### 34. 'Avengers: Doomsday' lanza trailer final; arroja pistas sobre Capitán América y los X-Men - 24 Horas
-tracción 2.4 · es · 2 notas en 2 medios · hace 49.2 h · **video del canal: 2026-11-analisis-trailer-final-doomsday**
+tracción 2.4 · es · 2 notas en 2 medios · hace 49.2 h · **video del canal: 001-2026-11-analisis-trailer-final-doomsday**
 - [24 Horas] 'Avengers: Doomsday' lanza trailer final; arroja pistas sobre Capitán América y los X-Men - 24 Horas (49 h) https://24-horas.mx/tendencias/avengers-domsday-lanza-trailer-final-arroja-pistas-sobre-capitan-america-y-los-x-men
 - [La Jornada] 'Avengers: Doomsday': tráiler final revela el regreso de Capitán América y los X-Men | La Jornada (51 h) https://jornada.com.mx/noticia/2026/11/23/espectaculos/avengers-doomsday-marvel-lanza-trailer-final-con-el-regreso-de-capitan-america-y-los-xmen
 

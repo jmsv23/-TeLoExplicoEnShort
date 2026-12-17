@@ -1,0 +1,411 @@
+{
+ "imagenes": [
+  {
+   "id": "doom-fuego-verde",
+   "archivo": "img/doom-fuego-verde.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial 2:16 (reusado de 026-2026-12-escena-filtrada-strange-brand-new-day) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true,
+   "nota": "copiada de 024-2026-12-doomsday-resenas-meme (sin URL: respaldo)"
+  },
+  {
+   "id": "doom-ojos-verdes",
+   "archivo": "img/doom-ojos-verdes.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=DzgorMtx38c",
+   "fuente": "fotograma de spot oficial Magneto vs Doom 0:08 (reusado de 026-2026-12-escena-filtrada-strange-brand-new-day) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true,
+   "nota": "copiada de 024-2026-12-doomsday-resenas-meme (sin URL: respaldo)"
+  },
+  {
+   "id": "doom-salon-verde",
+   "archivo": "img/doom-salon-verde.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial (Marvel Entertainment) 1:24 (reusado de 026-2026-12-escena-filtrada-strange-brand-new-day) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true,
+   "nota": "copiada de 024-2026-12-doomsday-resenas-meme (sin URL: respaldo)"
+  },
+  {
+   "id": "doom-mascara",
+   "archivo": "img/doom-mascara.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma del primer tráiler (12.0 s) (reusado de 003-2026-11-doomsday-equipos-y-duelos) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true,
+   "nota": "copiada de 024-2026-12-doomsday-resenas-meme (sin URL: respaldo)"
+  },
+  {
+   "id": "doomsday-logo",
+   "archivo": "img/doomsday-logo.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 007-2026-11-lo-que-debes-saber-antes-de-doomsday (reusado de 003-2026-11-doomsday-equipos-y-duelos) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true,
+   "nota": "copiada de 024-2026-12-doomsday-resenas-meme (sin URL: respaldo)"
+  },
+  {
+   "id": "doom-poster",
+   "archivo": "img/doom-poster.jpg",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb (reusado de 028-2026-12-personajes-doomsday-ranking-de-poder) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true,
+   "tam": "1086x1609"
+  },
+  {
+   "id": "doom-recorte",
+   "archivo": "img/doom-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb (reusado de 028-2026-12-personajes-doomsday-ranking-de-poder) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true,
+   "origen": "doom-poster",
+   "recorte": "hd",
+   "caja": [
+    0.05,
+    0,
+    0.97,
+    0.7
+   ],
+   "punto": [
+    0.5,
+    0.1
+   ]
+  },
+  {
+   "id": "cap-rt-48",
+   "archivo": "img/cap-rt-48.png",
+   "pagina": "https://www.rottentomatoes.com/m/avengers_doomsday",
+   "fuente": "captura de pantalla con Playwright, 16-dic-2026",
+   "ancho": 605,
+   "alto": 176,
+   "pin": true,
+   "nota": "copiada de 024-2026-12-doomsday-resenas-meme (sin URL: respaldo)"
+  },
+  {
+   "id": "cap-mc-41",
+   "archivo": "img/cap-mc-41.png",
+   "pagina": "https://www.metacritic.com/movie/avengers-doomsday/",
+   "fuente": "captura de pantalla con Playwright, 16-dic-2026",
+   "ancho": 1233,
+   "alto": 348,
+   "pin": true,
+   "nota": "copiada de 024-2026-12-doomsday-resenas-meme (sin URL: respaldo)"
+  },
+  {
+   "id": "av-peli",
+   "archivo": "img/av-peli.jpg",
+   "url": "https://yt3.googleusercontent.com/ytc/AIdro_klt60F1T8PnhOY92_Okj0jJNB5HnQseb9qSukNaUiQo_M=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "4501x4493"
+  },
+  {
+   "id": "av-tc",
+   "archivo": "img/av-tc.jpg",
+   "url": "https://yt3.googleusercontent.com/ytc/AIdro_mu7AgtwYCdxJrt9FaDEKZcscKUZ8Rdz00Ot1HiDAYmisU=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "1134x1134"
+  },
+  {
+   "id": "av-fdf",
+   "archivo": "img/av-fdf.jpg",
+   "url": "https://yt3.googleusercontent.com/Li4nm8mVIUhMCLzf9k6rNOtWvqUX7OAi9c37hc0OtK3jqPfeCN8CTrqcsuPU_at5_0r-fc4U1w=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "921x921"
+  },
+  {
+   "id": "av-kandor",
+   "archivo": "img/av-kandor.jpg",
+   "url": "https://yt3.googleusercontent.com/dBsuQFHnjiioNBd01o16l61xT6FrUhR8tqZ6kETbU3IdHYyUpc10NBlQF3eg1rBlMPrslULTUA=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "1122x1119"
+  },
+  {
+   "id": "av-cem",
+   "archivo": "img/av-cem.jpg",
+   "url": "https://yt3.googleusercontent.com/npdpxef4rUpj8jO-dym2H7UkkAznVcDYyue37seKKL14S3c_xSfNSbiT4djc0ROaASUAxlfcCA8=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "953x953"
+  },
+  {
+   "id": "av-combo",
+   "archivo": "img/av-combo.jpg",
+   "url": "https://yt3.googleusercontent.com/ytc/AIdro_l2EXH2Q-s-jFDMtVw9v3UfNEhU_V53_23EwjW7kP2HACU=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "650x650"
+  },
+  {
+   "id": "av-andru",
+   "archivo": "img/av-andru.jpg",
+   "url": "https://yt3.googleusercontent.com/GL7-YpIC7JmduzXTs6epKqY5jRoI29nxM1T6ecLnLcFCd76QHhB3buGFdT3ftc9sb8o2xUvYRkg=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "2390x2392"
+  },
+  {
+   "id": "av-nik",
+   "archivo": "img/av-nik.jpg",
+   "url": "https://yt3.googleusercontent.com/ytc/AIdro_ks0ItYiCSNqLpKvPTrlCSqbo_rIOba4oU0K6eUCtMOsoJl=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "225x225"
+  },
+  {
+   "id": "av-hdc",
+   "archivo": "img/av-hdc.jpg",
+   "url": "https://yt3.googleusercontent.com/bVefhRLRwFL5vo2BTMT0518GwAe_y6FRO9zd9l2NkMnYZxaKdx_Lw4KMv8KwkD7XtTsHTfDL=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "2016x2017"
+  },
+  {
+   "id": "av-strip",
+   "archivo": "img/av-strip.jpg",
+   "url": "https://yt3.googleusercontent.com/kx63PqjpB8pJcYMtjiTNfJBfo02qQIoVamM1yTuJporGBhpaeFCXJZm1gs-yj9dOgTa9mQQf_A=s0",
+   "pagina": null,
+   "fuente": "avatar del canal (YouTube)",
+   "pin": false,
+   "tam": "3300x3300"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "yt-peli",
+   "url": "https://www.youtube.com/watch?v=mPilxRMqSAc"
+  },
+  {
+   "id": "yt-tc",
+   "url": "https://www.youtube.com/watch?v=qAgnR-LlK14"
+  },
+  {
+   "id": "yt-fdf",
+   "url": "https://www.youtube.com/watch?v=L8jvt4BLpAI"
+  },
+  {
+   "id": "yt-kandor",
+   "url": "https://www.youtube.com/watch?v=ieVmBOO5Eyc"
+  },
+  {
+   "id": "yt-cem",
+   "url": "https://www.youtube.com/watch?v=Cwqi4SnvhYg"
+  },
+  {
+   "id": "yt-combo",
+   "url": "https://www.youtube.com/watch?v=WsAxMDfU7JU"
+  },
+  {
+   "id": "yt-andru",
+   "url": "https://www.youtube.com/watch?v=DCpqWxqK8_0"
+  },
+  {
+   "id": "yt-nik",
+   "url": "https://www.youtube.com/watch?v=Jc6_OYuhqqo"
+  },
+  {
+   "id": "yt-hdc",
+   "url": "https://www.youtube.com/watch?v=p2y02yCG0Pw"
+  },
+  {
+   "id": "spot-tgv",
+   "url": "https://www.youtube.com/watch?v=DzgorMtx38c",
+   "nota": "spot oficial 15 s Magneto vs Doom (TGV Cinemas, 26-nov)"
+  },
+  {
+   "id": "trailer-final",
+   "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "nota": "tráiler final oficial (Marvel Entertainment)"
+  },
+  {
+   "id": "spot-marvel-31",
+   "url": "https://www.youtube.com/watch?v=UfNu7pcR0e8",
+   "nota": "spot oficial Marvel Entertainment 31 s, limpio"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "yt-hdc-infinity",
+   "fuente": "yt-hdc",
+   "inicio": 89.8,
+   "fin": 98.4,
+   "tipo": "voz",
+   "nota": "Hablemos de Cine: «la disfruté a la misma altura que Infinity War… la amé, amigos, la amé»"
+  },
+  {
+   "id": "yt-hdc-amo",
+   "fuente": "yt-hdc",
+   "inicio": 95.6,
+   "fin": 98.4,
+   "tipo": "voz",
+   "nota": "Hablemos de Cine: «pero es que la amé, amigos, la amé» (short)"
+  },
+  {
+   "id": "yt-hdc-criticos",
+   "fuente": "yt-hdc",
+   "inicio": 316.8,
+   "fin": 321.5,
+   "tipo": "voz",
+   "nota": "Hablemos de Cine: «los críticos no se emocionan con nada, esos malditos. Yo me emociono con absolutamente todo»"
+  },
+  {
+   "id": "yt-tc-ultron",
+   "fuente": "yt-tc",
+   "inicio": 997.6,
+   "fin": 1002.2,
+   "tipo": "voz",
+   "nota": "Top Comics: «creo que está más cercana a lo que podría ser Age of Ultron»"
+  },
+  {
+   "id": "yt-tc-thunderbolts",
+   "fuente": "yt-tc",
+   "inicio": 213.7,
+   "fin": 221.9,
+   "tipo": "voz",
+   "nota": "Top Comics: los Thunderbolts y el nuevo Cap «se los podrían haber ahorrado durísimo»"
+  },
+  {
+   "id": "yt-kandor-ojos",
+   "fuente": "yt-kandor",
+   "inicio": 591.9,
+   "fin": 597.4,
+   "tipo": "voz",
+   "nota": "Kandor: «de verdad, Doctor Doom es un extraordinario villano»"
+  },
+  {
+   "id": "yt-kandor-munecos",
+   "fuente": "yt-kandor",
+   "inicio": 808.9,
+   "fin": 814.1,
+   "tipo": "voz",
+   "nota": "Kandor: «esta peli es un friki jugando con todos sus muñecos»"
+  },
+  {
+   "id": "yt-nik-talon",
+   "fuente": "yt-nik",
+   "inicio": 449.6,
+   "fin": 458.6,
+   "tipo": "voz",
+   "nota": "Nik Strange: las motivaciones de Doom «no se comparan con las de Thanos… no es ni un talón»"
+  },
+  {
+   "id": "yt-nik-raro",
+   "fuente": "yt-nik",
+   "inicio": 954.6,
+   "fin": 963.1,
+   "tipo": "voz",
+   "nota": "Nik Strange: «salí raro… me gustó y la disfruté, y a la vez me decepcionó, porque también es real»"
+  },
+  {
+   "id": "yt-fdf-frase",
+   "fuente": "yt-fdf",
+   "inicio": 138.1,
+   "fin": 146.4,
+   "tipo": "voz",
+   "nota": "Fuera de Foco: «todos entran de manera muy diluida… casi una frase por personaje»"
+  },
+  {
+   "id": "yt-fdf-alcanzo",
+   "fuente": "yt-fdf",
+   "inicio": 91.4,
+   "fin": 95.4,
+   "tipo": "voz",
+   "nota": "Fuera de Foco: «siento que no les alcanzó, sus ambiciones son muy grandes» (short)"
+  },
+  {
+   "id": "yt-cem-ia",
+   "fuente": "yt-cem",
+   "inicio": 522.6,
+   "fin": 530.0,
+   "tipo": "voz",
+   "nota": "Cámara en Mano: «se ve feo, se ve plano… una textura muy de inteligencia artificial»"
+  },
+  {
+   "id": "yt-peli-panuelos",
+   "fuente": "yt-peli",
+   "inicio": 1535.8,
+   "fin": 1542.4,
+   "tipo": "voz",
+   "nota": "Pelicomic: «lloré al principio, también lloré al final. Lleven pañuelos»"
+  },
+  {
+   "id": "yt-andru-mato",
+   "fuente": "yt-andru",
+   "inicio": 194.3,
+   "fin": 201.9,
+   "tipo": "voz",
+   "nota": "ANDRU: «la definición exacta de lo que pienso: sí, me gustó, pero no me mató»"
+  },
+  {
+   "id": "yt-andru-mato-corto",
+   "fuente": "yt-andru",
+   "inicio": 198.8,
+   "fin": 202.0,
+   "tipo": "voz",
+   "nota": "ANDRU: «sí, me gustó, pero no me mató» (short)"
+  },
+  {
+   "id": "yt-combo-gloria",
+   "fuente": "yt-combo",
+   "inicio": 253.9,
+   "fin": 263.0,
+   "tipo": "voz",
+   "nota": "EstoEs COMBO: «no es que alguno lo dejen en segundo plano, a cada uno le dan sus momentos de gloria»"
+  },
+  {
+   "id": "yt-combo-sesenta-y-siete",
+   "fuente": "yt-combo",
+   "inicio": 437.8,
+   "fin": 445.1,
+   "tipo": "voz",
+   "nota": "EstoEs COMBO: «si tuviste el tiempo de echarte 67 películas y series… desde X-Men 1» (corta antes de la grosería)"
+  },
+  {
+   "id": "michael-no",
+   "meme": "michael-no"
+  },
+  {
+   "id": "mision-fallida",
+   "meme": "mision-fallida"
+  },
+  {
+   "id": "emotional-damage",
+   "meme": "emotional-damage"
+  },
+  {
+   "id": "here-we-go-again",
+   "meme": "here-we-go-again"
+  },
+  {
+   "id": "thanos-balanced",
+   "meme": "thanos-balanced"
+  },
+  {
+   "id": "leo-senalando",
+   "meme": "leo-senalando"
+  },
+  {
+   "id": "travolta-confundido",
+   "meme": "travolta-confundido"
+  },
+  {
+   "id": "this-is-fine",
+   "meme": "this-is-fine"
+  }
+ ]
+}

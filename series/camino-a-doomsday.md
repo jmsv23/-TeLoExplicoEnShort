@@ -124,10 +124,10 @@
 
 | Video | Qué es | Estado |
 |---|---|---|
-| `videos/2026-11-camino-a-doomsday-shorts/` | los 13 Shorts originales (archivo: guion, motion-script, spec y composición en `legacy/`) | publicados |
-| `videos/2026-11-lo-que-debes-saber-antes-de-doomsday/` | LF01 · largo de 15 datos | publicado |
-| `videos/2026-11-doomsday-trailer-filtrado/` | LF02 · la filtración del tráiler | publicado |
-| `videos/2026-11-secret-wars-despues-de-doomsday/` | LF03 · Secret Wars (mapa del cómic en `investigacion/mapa-comic/`) | publicado |
-| `videos/2026-11-analisis-trailer-final-doomsday/` | LF04 · análisis del tráiler final + su Short | publicado |
+| `videos/002-2026-11-camino-a-doomsday-shorts/` | los 13 Shorts originales (archivo: guion, motion-script, spec y composición en `legacy/`) | publicados |
+| `videos/007-2026-11-lo-que-debes-saber-antes-de-doomsday/` | LF01 · largo de 15 datos | publicado |
+| `videos/004-2026-11-doomsday-trailer-filtrado/` | LF02 · la filtración del tráiler | publicado |
+| `videos/019-2026-11-secret-wars-despues-de-doomsday/` | LF03 · Secret Wars (mapa del cómic en `investigacion/mapa-comic/`) | publicado |
+| `videos/001-2026-11-analisis-trailer-final-doomsday/` | LF04 · análisis del tráiler final + su Short | publicado |
 
 Todos usan el estilo `comic` (`estilos/comic/`). Los largos y el Short de LF04 se regeneran con `./tl`; los Shorts 01-13 son archivo.

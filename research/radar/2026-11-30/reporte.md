@@ -98,7 +98,7 @@ La semana la domina GTA 6 una semana después del lanzamiento: la carrera de los
 - **Duración:** Short 40 s + capítulo dentro de p1-wandaverso (8-10 min)
 - **Miniatura:** Wanda con los ojos rojos y la frase «NO MÁS MUTANTES»; sello CONFIRMADO / TEORÍA.
 - **Puntos:** Qué dijeron exactamente los Russo a SFX → Dinastía de M en 60 segundos → Por qué importa con los X-Men llegando → Las brujas latverianas del tráiler (TEORÍA) → Qué no está confirmado: Wanda
-- **Seguimiento:** Integrar en 2026-11-p1-wandaverso-antes-de-doomsday; Short post-estreno: ¿cumplió?
+- **Seguimiento:** Integrar en 010-2026-11-p1-wandaverso-antes-de-doomsday; Short post-estreno: ¿cumplió?
 
 ### Evidencia
 

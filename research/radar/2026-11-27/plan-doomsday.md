@@ -20,7 +20,7 @@ Datos: `youtube-ideas-doomsday.json`, con 10 consultas y 10 resultados por consu
 - **Wanda es noticia hoy.**
   - El 10-nov, en el final de VisionQuest, Doom despierta a Wanda.
   - Hoy, 27-nov, Marvel sacó un arte de Acción de Gracias con Wanda y Doom, y RDJ la nombró.
-  - ScreenRant habla del «regreso» de Olsen, pero el reparto oficial no la incluye. Usa el sello LECTURA/FILTRACIÓN según la fuente (`2026-11-doomsday-equipos-y-duelos/investigacion/fuentes.md`, filas 14 a 16).
+  - ScreenRant habla del «regreso» de Olsen, pero el reparto oficial no la incluye. Usa el sello LECTURA/FILTRACIÓN según la fuente (`003-2026-11-doomsday-equipos-y-duelos/investigacion/fuentes.md`, filas 14 a 16).
   - Ojo: `lo-que-debes-saber/guion/largo.md` (d13) dice «Olsen está confirmada». Eso contradice esa ficha, así que hay que revisarlo.
 - **Loki:** Feige dice que Loki era «demasiado importante para dejarlo fuera» (GeekTyrant, 25-nov). Es noticia secundaria, no un pico.
 - **Los resúmenes caducan el 18-dic.** Después del estreno ya nadie busca «lo que debes ver antes». Los perfiles («¿quién es X?») suben con el estreno y siguen vivos hasta Secret Wars.
@@ -50,16 +50,16 @@ Para empezar una: «desarrolla el video `<carpeta>` con crear-video, partiendo d
 
 | Orden | Carpeta | Formato | Publicar |
 |---|---|---|---|
-| 1 | `videos/2026-11-p1-wandaverso-antes-de-doomsday` | largo + 2 shorts | mié 2-dic |
-| 2 | `videos/2026-11-p2-doom-a-fondo` | largo + short | dom 6-dic |
-| 3 | `videos/2026-11-p3-perfiles-doomsday` | 14 shorts | 1 al día, del 3 al 16-dic |
-| 4 | `videos/2026-11-p4-loki-antes-de-doomsday` | largo + short | mié 9-dic |
-| 5 | `videos/2026-11-p5-x-men-de-doomsday` | largo + short | ~~sáb 12-dic~~ **CANCELADO** (4-dic) |
-| 6 | `videos/2026-11-p6-4-fantasticos-de-doomsday` | largo + short | ~~mar 15-dic~~ **CANCELADO** (4-dic) |
-| 7 | `videos/2026-11-p7-vengadores-de-doomsday` | largo + short | ~~jue 17-dic~~ **CANCELADO** (4-dic) |
-| 8 | `videos/2026-11-p8-nuevos-vengadores-de-doomsday` | largo + short | ~~dom 20-dic (después del estreno)~~ **CANCELADO** (4-dic) |
-| 9 | `videos/2026-11-p9-sin-equipo-de-doomsday` | largo + short | ~~mié 23-dic (después del estreno)~~ **CANCELADO** (4-dic) |
+| 1 | `videos/010-2026-11-p1-wandaverso-antes-de-doomsday` | largo + 2 shorts | mié 2-dic |
+| 2 | `videos/011-2026-11-p2-doom-a-fondo` | largo + short | dom 6-dic |
+| 3 | `videos/012-2026-11-p3-perfiles-doomsday` | 14 shorts | 1 al día, del 3 al 16-dic |
+| 4 | `videos/013-2026-11-p4-loki-antes-de-doomsday` | largo + short | mié 9-dic |
+| 5 | `videos/014-2026-11-p5-x-men-de-doomsday` | largo + short | ~~sáb 12-dic~~ **CANCELADO** (4-dic) |
+| 6 | `videos/015-2026-11-p6-4-fantasticos-de-doomsday` | largo + short | ~~mar 15-dic~~ **CANCELADO** (4-dic) |
+| 7 | `videos/016-2026-11-p7-vengadores-de-doomsday` | largo + short | ~~jue 17-dic~~ **CANCELADO** (4-dic) |
+| 8 | `videos/017-2026-11-p8-nuevos-vengadores-de-doomsday` | largo + short | ~~dom 20-dic (después del estreno)~~ **CANCELADO** (4-dic) |
+| 9 | `videos/018-2026-11-p9-sin-equipo-de-doomsday` | largo + short | ~~mié 23-dic (después del estreno)~~ **CANCELADO** (4-dic) |
 
-**4-dic-2026:** p5–p9 se cancelan. Los reemplaza un solo largo, `videos/2026-12-personajes-doomsday-ranking-de-poder` (sección «Ranking de poder», `base/canal/series/ranking-de-poder.md`), que reutiliza su investigación.
+**4-dic-2026:** p5–p9 se cancelan. Los reemplaza un solo largo, `videos/028-2026-12-personajes-doomsday-ranking-de-poder` (sección «Ranking de poder», `base/canal/series/ranking-de-poder.md`), que reutiliza su investigación.
 
 Demanda por personaje: `youtube-perfiles-doomsday.json`.

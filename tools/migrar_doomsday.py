@@ -25,14 +25,14 @@ IMGS = MOTION / "assets/images/camino-a-doomsday"
 VIDS = MOTION / "assets/video"
 
 VIDEOS = {
-    "lf04": dict(slug="2026-11-analisis-trailer-final-doomsday", fecha="2026-11-23",
+    "lf04": dict(slug="001-2026-11-analisis-trailer-final-doomsday", fecha="2026-11-23",
                  titulo="Análisis del tráiler final de Avengers: Doomsday", formato="largo+short",
                  piezas=[("lf04", "largo"), ("lf04s", "short-01")]),
-    "lf02": dict(slug="2026-11-doomsday-trailer-filtrado", fecha="2026-11-16",
+    "lf02": dict(slug="004-2026-11-doomsday-trailer-filtrado", fecha="2026-11-16",
                  titulo="Avengers: Doomsday — el tráiler final filtrado", formato="largo", piezas=[("lf02", "largo")]),
-    "lf01": dict(slug="2026-11-lo-que-debes-saber-antes-de-doomsday", fecha="2026-11-14",
+    "lf01": dict(slug="007-2026-11-lo-que-debes-saber-antes-de-doomsday", fecha="2026-11-14",
                  titulo="Lo que debes saber antes de ver Avengers: Doomsday", formato="largo", piezas=[("lf01", "largo")]),
-    "lf03": dict(slug="2026-11-secret-wars-despues-de-doomsday", fecha="2026-11-20",
+    "lf03": dict(slug="019-2026-11-secret-wars-despues-de-doomsday", fecha="2026-11-20",
                  titulo="¿Qué pasa después de Doomsday? Secret Wars", formato="largo", piezas=[("lf03", "largo")]),
 }
 

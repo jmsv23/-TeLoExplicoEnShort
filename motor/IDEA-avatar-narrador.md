@@ -38,7 +38,7 @@ Direcciones que se barajaron (sin decidir):
 
 ## Lugar en pantalla
 
-Revisado sobre el largo de Wandaverso (`videos/2026-11-p1-wandaverso-antes-de-doomsday`):
+Revisado sobre el largo de Wandaverso (`videos/010-2026-11-p1-wandaverso-antes-de-doomsday`):
 
 | Esquina | Qué hay hoy |
 |---|---|

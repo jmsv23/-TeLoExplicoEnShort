@@ -1,0 +1,177 @@
+{
+ "imagenes": [
+  {
+   "id": "doom-fuego-verde",
+   "archivo": "img/doom-fuego-verde.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial 2:16 (reusado de 026-2026-12-escena-filtrada-strange-brand-new-day) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true
+  },
+  {
+   "id": "doom-ojos-verdes",
+   "archivo": "img/doom-ojos-verdes.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=DzgorMtx38c",
+   "fuente": "fotograma de spot oficial Magneto vs Doom 0:08 (reusado de 026-2026-12-escena-filtrada-strange-brand-new-day) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true
+  },
+  {
+   "id": "doom-salon-verde",
+   "archivo": "img/doom-salon-verde.jpg",
+   "url": null,
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "fotograma de tráiler final oficial (Marvel Entertainment) 1:24 (reusado de 026-2026-12-escena-filtrada-strange-brand-new-day) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true
+  },
+  {
+   "id": "doom-mascara",
+   "archivo": "img/doom-mascara.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma del primer tráiler (12.0 s) (reusado de 003-2026-11-doomsday-equipos-y-duelos) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true
+  },
+  {
+   "id": "doomsday-logo",
+   "archivo": "img/doomsday-logo.png",
+   "url": null,
+   "pagina": null,
+   "fuente": "Camino a Doomsday (fotograma/recorte/ilustración) · reusado de 007-2026-11-lo-que-debes-saber-antes-de-doomsday (reusado de 003-2026-11-doomsday-equipos-y-duelos) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true
+  },
+  {
+   "id": "doom-poster",
+   "archivo": "img/doom-poster.jpg",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb (reusado de 028-2026-12-personajes-doomsday-ranking-de-poder) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true,
+   "tam": "1086x1609"
+  },
+  {
+   "id": "doom-recorte",
+   "archivo": "img/doom-recorte.png",
+   "url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/11/doctor-doom-avengers-doomsday-poster.jpg",
+   "pagina": "https://movieweb.com/avengers-doomsday-posters/",
+   "fuente": "Marvel Studios (póster de personaje, 18-nov-2026) vía MovieWeb (reusado de 028-2026-12-personajes-doomsday-ranking-de-poder) (reusado de 011-2026-11-p2-doom-a-fondo)",
+   "pin": true,
+   "origen": "doom-poster",
+   "recorte": "hd",
+   "caja": [
+    0.05,
+    0,
+    0.97,
+    0.7
+   ],
+   "punto": [
+    0.5,
+    0.1
+   ]
+  },
+  {
+   "id": "premier-rdj",
+   "archivo": "img/premier-rdj.jpg",
+   "url": "https://wwd.com/wp-content/uploads/2026/12/avengers-doomsday-world-premiere-celebrity-red-carpet-style-photos-22.jpg",
+   "pagina": "https://wwd.com/fashion-news/fashion-scoops/gallery/avengers-doomsday-world-premiere-celebrity-red-carpet-style-photos/",
+   "fuente": "WWD (Getty, premier 14-dic-2026)",
+   "pin": false,
+   "tam": "2000x3002"
+  },
+  {
+   "id": "premier-evans",
+   "archivo": "img/premier-evans.jpg",
+   "url": "https://wwd.com/wp-content/uploads/2026/12/avengers-doomsday-world-premiere-celebrity-red-carpet-style-photos-32.jpg",
+   "pagina": "https://wwd.com/fashion-news/fashion-scoops/gallery/avengers-doomsday-world-premiere-celebrity-red-carpet-style-photos/",
+   "fuente": "WWD (Getty, premier 14-dic-2026)",
+   "pin": false,
+   "tam": "2000x2999"
+  },
+  {
+   "id": "premier-hemsworth",
+   "archivo": "img/premier-hemsworth.jpg",
+   "url": "https://wwd.com/wp-content/uploads/2026/12/avengers-doomsday-world-premiere-celebrity-red-carpet-style-photos-26.jpg",
+   "pagina": "https://wwd.com/fashion-news/fashion-scoops/gallery/avengers-doomsday-world-premiere-celebrity-red-carpet-style-photos/",
+   "fuente": "WWD (Getty, premier 14-dic-2026)",
+   "pin": false,
+   "tam": "2000x2800"
+  },
+  {
+   "id": "cap-rt-48",
+   "archivo": "img/cap-rt-48.png",
+   "pagina": "https://www.rottentomatoes.com/m/avengers_doomsday",
+   "fuente": "captura de pantalla con Playwright, 16-dic-2026",
+   "ancho": 605,
+   "alto": 176
+  },
+  {
+   "id": "cap-mc-41",
+   "archivo": "img/cap-mc-41.png",
+   "pagina": "https://www.metacritic.com/movie/avengers-doomsday/",
+   "fuente": "captura de pantalla con Playwright, 16-dic-2026",
+   "ancho": 1233,
+   "alto": 348
+  },
+  {
+   "id": "cap-indiewire",
+   "archivo": "img/cap-indiewire.png",
+   "pagina": "https://www.metacritic.com/movie/avengers-doomsday/critic-reviews/",
+   "fuente": "captura de pantalla con Playwright, 16-dic-2026",
+   "ancho": 1487,
+   "alto": 353
+  },
+  {
+   "id": "cap-bostonglobe",
+   "archivo": "img/cap-bostonglobe.png",
+   "pagina": "https://www.metacritic.com/movie/avengers-doomsday/critic-reviews/",
+   "fuente": "captura de pantalla con Playwright, 16-dic-2026",
+   "ancho": 1487,
+   "alto": 353
+  },
+  {
+   "id": "cap-tribune",
+   "archivo": "img/cap-tribune.png",
+   "pagina": "https://www.rottentomatoes.com/m/avengers_doomsday/reviews",
+   "fuente": "captura de pantalla con Playwright, 16-dic-2026",
+   "ancho": 1100,
+   "alto": 445
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "spot-tgv",
+   "url": "https://www.youtube.com/watch?v=DzgorMtx38c",
+   "nota": "spot oficial 15 s Magneto vs Doom (TGV Cinemas, 26-nov)"
+  },
+  {
+   "id": "spot-trono",
+   "url": "https://www.youtube.com/watch?v=D7uu22_LIQU",
+   "nota": "spot Steve y Thor confrontan a Doom en el trono"
+  },
+  {
+   "id": "trailer-final",
+   "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "nota": "tráiler final oficial (Marvel Entertainment)"
+  },
+  {
+   "id": "spot-marvel-31",
+   "url": "https://www.youtube.com/watch?v=UfNu7pcR0e8",
+   "nota": "spot oficial Marvel Entertainment 31 s, limpio"
+  },
+  {
+   "id": "michael-no-god",
+   "url": "https://www.youtube.com/watch?v=31g0YE61PLQ",
+   "nota": "meme The Office: Michael Scott «No, God, please, no» (pedido por el usuario)"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "michael-no",
+   "fuente": "michael-no-god",
+   "inicio": 3.6,
+   "fin": 9.86,
+   "tipo": "voz",
+   "nota": "Michael Scott: «No! God, please, no! No! No! NOOO!» (The Office)"
+  }
+ ]
+}

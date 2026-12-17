@@ -1,0 +1,32 @@
+{
+ "titulo": "Por qué debemos dejar morir a los Skywalker",
+ "fecha": "2026-12-15",
+ "formato": "largo+short",
+ "estilo": "hiperespacio",
+ "voz": "narrador-comics",
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo"
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": null
+  }
+ ],
+ "musica": {},
+ "pronunciacion": [],
+ "estado": {
+  "investigacion": null,
+  "brief": null,
+  "guion": null,
+  "assets": null,
+  "voz": null,
+  "montaje": null,
+  "entrega": null,
+  "publicado": null
+ },
+ "youtube": {}
+}

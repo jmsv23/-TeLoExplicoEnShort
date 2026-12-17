@@ -1,0 +1,137 @@
+{
+ "imagenes": [
+  {
+   "id": "steve-odinforce",
+   "archivo": "img/steve-mjolnir.jpg",
+   "url": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/dbdf25bb-de88-405d-9d32-1e846f52c7b8/Steve+Rogers+Unleashes+the+Odinforce+in+New+AVENGERS-+DOOMSDAY+TV+Spot.jpg",
+   "pagina": "https://geektyrant.com/news/steve-rogers-unleashes-the-odinforce-in-new-avengers-doomsday-tv-spot",
+   "fuente": "GeekTyrant (fotograma del spot)",
+   "pin": true,
+   "tam": "1920x1080"
+  },
+  {
+   "id": "doom-mascara",
+   "archivo": "img/doom-cierre.jpg",
+   "url": null,
+   "pagina": null,
+   "fuente": "fotograma del primer tráiler (12.0 s) · reusado de 003-2026-11-doomsday-equipos-y-duelos",
+   "pin": true
+  },
+  {
+   "id": "russo-prensa",
+   "archivo": "img/russo-prensa.jpg",
+   "url": "https://www.hungamaexpress.com/assets/uploads/updates/2026-06-03/47569_3042052_joeAnthony_updates.jpg",
+   "pagina": "https://www.hungamaexpress.com/news/47569-avengers-doomsday-internet-disappointed-with-russo-brothers-after-latest-move",
+   "fuente": "HungamaExpress",
+   "pin": true,
+   "tam": "1200x686"
+  },
+  {
+   "id": "tobey",
+   "archivo": "img/tobey.jpg",
+   "url": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2019/07/11/16/rexfeatures-1602216a.jpg?fit=crop&height=1200&width=1200",
+   "pagina": "https://www.independent.co.uk/arts-entertainment/films/features/spiderman-2-best-superhero-movie-sam-raimi-tobey-maguire-marvel-a9001161.html",
+   "fuente": "The Independent",
+   "pin": true,
+   "tam": "1200x1200"
+  },
+  {
+   "id": "doom-russo-portada",
+   "archivo": "img/doom-russo-portada.jpg",
+   "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "pagina": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "fuente": "trailer-final · fotograma 99.0 s; recorte x=1180, y=0, 952×1072; sin logos ni subtítulos",
+   "pin": true,
+   "tam": "952x1072"
+  },
+  {
+   "id": "cap-mjolnir",
+   "archivo": "img/cap-mjolnir.jpg",
+   "url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/10/captain-america-holding-mjolnir-in-avengers-endgame.jpg?q=49&fit=crop&w=1650&dpr=1",
+   "pagina": "https://screenrant.com/avengers-doomsday-will-never-top-endgame-cap-holding-mjolnir/",
+   "fuente": "ScreenRant (still de Avengers: Endgame)",
+   "pin": true,
+   "tam": "1650x825"
+  }
+ ],
+ "fuentes_video": [
+  {
+   "id": "spot-steve-vuela",
+   "url": "https://www.youtube.com/watch?v=tWV0YhUjvjg",
+   "nota": "spot Steve en Latveria con Mjolnir, tumba, vuelo (ONE Media, 27-nov) · reusado de 033-2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "spot-trono",
+   "url": "https://www.youtube.com/watch?v=D7uu22_LIQU",
+   "nota": "spot Steve y Thor confrontan a Doom en el trono · reusado de 033-2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "trailer-final",
+   "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+   "nota": "tráiler final oficial (Marvel Entertainment) · reusado de 033-2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "endgame-mjolnir",
+   "url": "https://www.youtube.com/watch?v=5v0ZA47ZL8Y",
+   "nota": "Marvel Entertainment, clip oficial · reusado de 028-2026-12-personajes-doomsday-ranking-de-poder"
+  },
+  {
+   "id": "lf-t04-steve-bebe-vidas-robadas",
+   "url": null,
+   "nota": " · reusado de 007-2026-11-lo-que-debes-saber-antes-de-doomsday"
+  },
+  {
+   "id": "lf-t03-victor-hiciste-esto",
+   "url": null,
+   "nota": " · reusado de 007-2026-11-lo-que-debes-saber-antes-de-doomsday"
+  },
+  {
+   "id": "spot-marvel-31",
+   "url": "https://www.youtube.com/watch?v=UfNu7pcR0e8",
+   "nota": "spot oficial Marvel Entertainment 31 s, limpio · reusado de 033-2026-12-tv-spots-doomsday"
+  },
+  {
+   "id": "lf04-trailer",
+   "url": null,
+   "nota": " · reusado de 001-2026-11-analisis-trailer-final-doomsday"
+  }
+ ],
+ "cortes": [
+  {
+   "id": "doom-hook",
+   "fuente": "spot-trono",
+   "inicio": 11.5,
+   "fin": 14.5,
+   "tipo": "broll",
+   "zoom": 1.25,
+   "nota": "Doom (RDJ) con máscara/capucha verde, plano cerrado del spot."
+  },
+  {
+   "id": "steve-memorial",
+   "fuente": "spot-steve-vuela",
+   "inicio": 38.0,
+   "fin": 41.0,
+   "tipo": "broll",
+   "zoom": 1.15,
+   "nota": "Steve Rogers (Chris Evans) junto al memorial, rango reutilizado."
+  },
+  {
+   "id": "steve-mjolnir",
+   "fuente": "endgame-mjolnir",
+   "inicio": 64.0,
+   "fin": 67.0,
+   "tipo": "broll",
+   "zoom": 1.15,
+   "nota": "Steve Rogers (Chris Evans) alza Mjolnir en Avengers: Endgame."
+  },
+  {
+   "id": "doom-cierre",
+   "fuente": "spot-trono",
+   "inicio": 11.5,
+   "fin": 14.5,
+   "tipo": "broll",
+   "zoom": 1.25,
+   "nota": "Doom (RDJ) con máscara/capucha verde, plano cerrado del spot."
+  }
+ ]
+}

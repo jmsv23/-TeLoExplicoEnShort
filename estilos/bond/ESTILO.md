@@ -1,14 +1,14 @@
 ---
 nombre: Esmoquin
 voz: narrador-comics
-ejemplo: 2026-11-james-bond-pattinson
+ejemplo: 006-2026-11-james-bond-pattinson
 ---
 
 # Estilo «Esmoquin»
 
 **Cuándo usarlo:** cine clásico, espías, sagas con historia (actores de un personaje, «todos los X del peor al mejor»), noticias de casting. Elegante, negro y oro, ritmo pausado. No sirve para cómic ni para gaming.
 
-**Video de referencia:** `videos/2026-11-james-bond-pattinson/`. Su render publicado es el preview del estilo.
+**Video de referencia:** `videos/006-2026-11-james-bond-pattinson/`. Su render publicado es el preview del estilo.
 
 Planos, entradas y SFX: `./tl planos bond`. Los parámetros de cada plano están en la función `r_<tipo>` de `estilo.py`.
 Miniaturas: `miniatura.css` (skin de los layouts `hero`, `versus` y `portada`).

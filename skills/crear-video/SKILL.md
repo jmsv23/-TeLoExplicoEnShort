@@ -7,7 +7,7 @@ description: Produce un video nuevo del canal de punta a punta (investigación �
 
 Coordinas el flujo. Cada fase tiene su skill con el detalle: invócala cuando llegues a ella. `video.json → estado` registra el avance, así que si el video ya existe (`./tl estado`), retómalo desde la primera fase pendiente.
 
-## 0. Arranque: tema, formato y estilo
+## 0. Arranque: tema, formato, estilo y registro
 
 1. Haz una investigación rápida del tema (10-15 min de búsqueda; skill `investigar`, paso 1) para poder proponer.
 2. Pregunta con `AskUserQuestion`, todo en una sola ronda:
@@ -17,10 +17,11 @@ Coordinas el flujo. Cada fase tiene su skill con el detalle: invócala cuando ll
      - `short`: solo un short;
      - `serie`: serie de shorts sin largo.
    - **Estilo:** los 2 de `estilos/INDEX.md` que mejor encajan con el tema, con el porqué. Agrega «otro / crear uno nuevo» (→ skill `nuevo-estilo`).
+   - **Estilo narrativo (registro):** cómo habla el narrador. Las opciones son **todas** las filas de `base/guion/registros/INDEX.md`, leídas en ese momento para que salgan las nuevas, cada una con su «cómo suena». Va primero como recomendada la que mejor encaje con el tema según la columna «cuándo usarlo». Si hay más de 4 registros, ofrece los 3 que mejor encajan y el resto se elige con «Other».
    - **Número de shorts**, solo en las series: propón 3-6 según cuántos ángulos fuertes salieron.
-3. `./tl nuevo <slug> --titulo "…" --formato … --estilo … [--shorts N]`. El slug va en minúsculas con guiones y sin fecha (la fecha la pone el comando).
+3. `./tl nuevo <slug> --titulo "…" --formato … --estilo … [--registro <slug>] [--shorts N]`. Con `base` no hace falta `--registro`. El slug va en minúsculas con guiones y sin número ni fecha (el comando pone el número siguiente y la fecha).
 
-Se completa cuando existe `videos/AAAA-MM-<slug>/video.json` con el formato y el estilo elegidos.
+Se completa cuando existe `videos/NNN-AAAA-MM-<slug>/video.json` con el formato, el estilo y el registro elegidos.
 
 ## 1. Investigación y brief → ⏸ pausa 1
 

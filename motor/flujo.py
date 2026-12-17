@@ -13,23 +13,29 @@ FORMATOS = {"largo+short": (True, 1), "largo+serie": (True, None), "short": (Fal
 
 
 # -------------------------------------------------------------------- nuevo
-def nuevo(slug, titulo, formato, estilo, shorts=None, serie=None, voz=None):
+def nuevo(slug, titulo, formato, estilo, shorts=None, serie=None, voz=None, registro=None):
     if formato not in FORMATOS:
         die(f"formato «{formato}» no existe: {', '.join(FORMATOS)}")
     if not (ROOT / "estilos" / estilo / "estilo.py").exists():
         die(f"el estilo «{estilo}» no existe (ver estilos/INDEX.md)")
+    registro = None if registro in (None, "", "base") else registro
+    if registro and not (ROOT / "base/guion/registros" / f"{registro}.md").exists():
+        die(f"el registro «{registro}» no existe (ver base/guion/registros/INDEX.md)")
     con_largo, n = FORMATOS[formato]
     n = n or shorts or 3
     hoy = datetime.date.today()
-    d = ROOT / "videos" / f"{hoy:%Y-%m}-{slug}"
-    if d.exists():
-        die(f"ya existe {d.relative_to(ROOT)}")
+    vids = ROOT / "videos"
+    if any(re.sub(r"^\d{3,}-\d{4}-\d{2}-", "", x.name) == slug for x in vids.iterdir()):
+        die(f"ya existe un video con el slug «{slug}»")
+    nums = [int(m.group(1)) for x in vids.iterdir() if (m := re.match(r"^(\d{3,})-", x.name))]
+    d = vids / f"{max(nums, default=0) + 1:03d}-{hoy:%Y-%m}-{slug}"  # numeración continua: el orden en que se hacen
     piezas = ([{"id": "largo", "tipo": "largo"}] if con_largo else []) + \
              [{"id": f"short-{i:02d}", "tipo": "short", "slug": None} for i in range(1, n + 1)]
     for sub in ("investigacion", "guion", "escenas", "assets", "entrega"):
         (d / sub).mkdir(parents=True)
     meta = {"titulo": titulo, "fecha": f"{hoy}", "formato": formato, "estilo": estilo, "voz": voz, "serie": serie,
-            "piezas": piezas, "musica": {}, "pronunciacion": [],
+            **({"personaje": True} if con_largo else {}),
+            **({"registro": registro} if registro else {}), "piezas": piezas, "musica": {}, "pronunciacion": [],
             "estado": {f: None for f in FASES}, "youtube": {}}
     (d / "video.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n")
     pl = ROOT / "base/plantillas"
@@ -38,7 +44,7 @@ def nuevo(slug, titulo, formato, estilo, shorts=None, serie=None, voz=None):
     (d / "investigacion/fuentes.md").write_text((pl / "fuentes.md").read_text().replace("{TITULO}", titulo))
     (d / "assets/manifest.json").write_text(json.dumps({"imagenes": [], "fuentes_video": [], "cortes": []}, indent=1) + "\n")
     (d / "miniaturas.json").write_text("[]\n")
-    print(f"✓ {d.relative_to(ROOT)} · {formato} · {len(piezas)} piezas · estilo {estilo}")
+    print(f"✓ {d.relative_to(ROOT)} · {formato} · {len(piezas)} piezas · estilo {estilo} · registro {registro or 'base'}")
     return d
 
 
@@ -235,6 +241,7 @@ def regenerar(v, piezas=None, draft=False):
     """Reconstruye lo regenerable desde las fuentes versionadas: assets → voz → render → miniaturas."""
     from . import assets as A
     from . import miniaturas as M
+    from .progreso import seguir
     from .render import render
     from .voz import cmd_audio, cmd_master, cmd_words
     A.fetch(v)
@@ -244,6 +251,7 @@ def regenerar(v, piezas=None, draft=False):
         cmd_audio(v, p)
         cmd_words(v, p)
         cmd_master(v, p)
-        render(v, p, draft=draft)
+        with seguir(v, [p], draft):  # una pieza por cola: entre renders va la voz, que no es parte del progreso
+            render(v, p, draft=draft)
     if (v.dir / "miniaturas.json").exists():
         M.render(v)

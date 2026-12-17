@@ -1,14 +1,14 @@
 ---
 nombre: Hiperespacio
 voz: narrador-comics
-ejemplo: 2026-12-starfighter-gosling-skywalker
+ejemplo: 030-2026-12-starfighter-gosling-skywalker
 ---
 
 # Estilo «Hiperespacio»
 
 **Cuándo usarlo:** ciencia ficción y ópera espacial: Star Wars, Dune, Voltron, Alien, Star Trek, Interstellar. Sirve para noticias de casting, récords, teorías y versus de personajes. Es la variante espacial de **Esmoquin** (`estilos/bond`): la misma elegancia y el mismo ritmo, en el espacio. No sirve para superhéroes (usa `comic`) ni para gaming (usa `leonida`).
 
-**Video de referencia:** `videos/2026-12-starfighter-gosling-skywalker/`.
+**Video de referencia:** `videos/030-2026-12-starfighter-gosling-skywalker/`.
 
 Planos, entradas y SFX: `./tl planos hiperespacio`. Los parámetros de cada plano están en la función `r_<tipo>` de `estilo.py`.
 Miniaturas: `miniatura.css` (skin de los layouts `hero`, `versus` y `portada`).

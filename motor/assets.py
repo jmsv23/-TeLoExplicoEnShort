@@ -6,7 +6,8 @@ manifest.json
                  (hd por defecto; con origen: <id de otra imagen>, caja, punto, sam → ver recortar())
                  (skill global remove-background; ./tl assets recortar). En el estilo: AS.img("<id>-recorte", alfa=True).
   fuentes_video: [{id, url}]                         → assets/video/<id>.mp4 (yt-dlp)
-  cortes:        [{id, fuente, inicio, fin, tipo: voz|voz-alt|broll, zoom?, crop? [x,y,w,h], delogo?/negro? [[x,y,w,h]], vel?, bloque?, nota?}] → assets/video/cortes/<id>.mp4
+  cortes:        [{id, meme: <id de memes/memes.json>}]  → copia el meme de la biblioteca (sin fuente ni tiempos)
+                 [{id, fuente, inicio, fin, tipo: voz|voz-alt|broll, zoom?, crop? [x,y,w,h], delogo?/negro? [[x,y,w,h]], vel?, bloque?, nota?}] → assets/video/cortes/<id>.mp4
 pin=true marca lo que no se puede volver a bajar (sin URL directa o fuente que puede desaparecer): ./tl assets respaldar.
 """
 import json
@@ -97,7 +98,7 @@ def fetch(v, solo_img=False):
             print(f"  ✗ {i['id']}: {e}")
             fallo += 1
     if not solo_img:
-        necesarias = {c["fuente"] for c in m["cortes"] if not (v.a_cut / f"{c['id']}.mp4").exists()}
+        necesarias = {c.get("fuente") for c in m["cortes"] if not (v.a_cut / f"{c['id']}.mp4").exists()}
         for fv in m["fuentes_video"]:
             out = v.a_vid / f"{fv['id']}.mp4"
             if fv["id"] not in necesarias or out.exists():
@@ -113,15 +114,35 @@ def fetch(v, solo_img=False):
 
 
 def cortar_uno(v, c):
-    src = v.a_vid / f"{c['fuente']}.mp4"
-    if not src.exists():
-        die(f"falta la fuente {src.relative_to(ROOT)} (./tl assets fetch {v.slug})")
     out = v.a_cut / f"{c['id']}.mp4"
     out.parent.mkdir(parents=True, exist_ok=True)
     if out.exists():
         out.unlink()  # por si es un hardlink: no pisar el original
+    if c.get("meme"):  # corte de la biblioteca memes/ (ya cortado y normalizado allí)
+        from .memes import clip
+        shutil.copy2(clip(c["meme"]), out)
+        print(f"  ✓ {c['id']} (meme {c['meme']})")
+        return
+    src = v.a_vid / f"{c['fuente']}.mp4"
+    if not src.exists():
+        die(f"falta la fuente {src.relative_to(ROOT)} (./tl assets fetch {v.slug})")
+    cortar_archivo(src, out, c)
+
+
+def es_hdr(src):
+    """True si el primer stream de video es HDR (HLG o PQ)."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=color_transfer",
+                        "-of", "csv=p=0", str(src)], capture_output=True, text=True)
+    return any(k in r.stdout for k in ("arib-std-b67", "smpte2084"))
+
+
+def cortar_archivo(src, out, c):
+    """Corta c['inicio']–c['fin'] de src a 1920×1080 30 fps (voz: audio normalizado; broll: con o sin audio)."""
     zoom = c.get("zoom", 1.0) or 1.0
     vf = []
+    if es_hdr(src):  # HLG/PQ: HyperFrames pasa a «HDR layered composite» y el render sale sin el DOM (solo los videos)
+        vf.append("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,"
+                  "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
     for x, y, w, h in c.get("delogo", []):  # [[x, y, w, h]] en px de la fuente: logos/marcas de resubidas, difuminados
         vf.append(f"delogo=x={x}:y={y}:w={w}:h={h}")
     for x, y, w, h in c.get("negro", []):  # [[x, y, w, h]]: tapa en negro (barras de progreso junto al letterbox)

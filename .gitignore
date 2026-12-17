@@ -52,3 +52,6 @@ base/canal/pantalla-final/pantalla-final.mp4
 # Videos de referencia descargados para análisis (no versionar)
 research/referencias/**/*.mp4
 .impeccable
+# ---- Memes: se versiona el catálogo (memes.json, README); los videos se bajan y cortan con ./tl memes bajar ----
+memes/fuentes/
+memes/clips/

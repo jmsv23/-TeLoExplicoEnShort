@@ -1,6 +1,6 @@
 """CLI del canal: ./tl <comando> ...   (./tl -h para la lista; cada comando acepta -h)
 
-<video> acepta el slug completo (2026-11-james-bond-pattinson), sin fecha (james-bond-pattinson) o un fragmento único.
+<video> acepta el slug completo (006-2026-11-james-bond-pattinson), sin fecha (james-bond-pattinson) o un fragmento único.
 [piezas]: largo | short-01 | short-01,short-02 | shorts | (vacío = todas)
 """
 import argparse
@@ -25,7 +25,7 @@ def main():
             p.add_argument("piezas", nargs="?")
         return p
 
-    p = sp.add_parser("nuevo", help="crea videos/AAAA-MM-<slug>/ con su esqueleto")
+    p = sp.add_parser("nuevo", help="crea videos/NNN-AAAA-MM-<slug>/ con su esqueleto (NNN = siguiente número)")
     p.add_argument("slug")
     p.add_argument("--titulo", required=True)
     p.add_argument("--formato", required=True, choices=list(F.FORMATOS))
@@ -33,6 +33,7 @@ def main():
     p.add_argument("--shorts", type=int, help="número de shorts (formatos de serie)")
     p.add_argument("--serie")
     p.add_argument("--voz")
+    p.add_argument("--registro", help="registro narrativo de base/guion/registros/ (default: base, explicativo)")
     p = sp.add_parser("estado", help="tabla de videos y fases (con <video>: detalle por pieza)")
     p.add_argument("video", nargs="?")
 
@@ -70,6 +71,10 @@ def main():
     p.add_argument("--pin", action="store_true")
     p.add_argument("--force", action="store_true")
 
+    p = sp.add_parser("memes", help="biblioteca de memes: [palabras…] | bajar [ids…]  (memes/memes.json)")
+    p.add_argument("args", nargs="*", help="[palabras…] busca · bajar [ids…] baja y corta (todos si no hay ids)")
+    p.add_argument("--force", action="store_true", help="bajar: vuelve a cortar aunque exista")
+
     p = sp.add_parser("preview", help="renderiza el preview de 10-15 s de un estilo (gate de nuevo-estilo)")
     p.add_argument("estilo")
     p.add_argument("--final", action="store_true", help="calidad final en vez de draft")
@@ -90,7 +95,7 @@ def main():
     a = ap.parse_args()
     c = a.cmd
     if c == "nuevo":
-        F.nuevo(a.slug, a.titulo, a.formato, a.estilo, a.shorts, a.serie, a.voz)
+        F.nuevo(a.slug, a.titulo, a.formato, a.estilo, a.shorts, a.serie, a.voz, a.registro)
     elif c == "estado":
         F.estado(a.video)
     elif c == "voz":
@@ -110,12 +115,15 @@ def main():
         for p_ in v.seleccion(a.piezas):
             build(v, p_)
     elif c == "render":
+        from .progreso import seguir
         from .render import render
         v = Video(a.video)
-        for p_ in v.seleccion(a.piezas):
-            render(v, p_, a.workers, a.draft)
-            if not a.draft:
-                v.marcar("montaje", "hecho", p_)
+        piezas = v.seleccion(a.piezas)
+        with seguir(v, piezas, a.draft):
+            for p_ in piezas:
+                render(v, p_, a.workers, a.draft)
+                if not a.draft:
+                    v.marcar("montaje", "hecho", p_)
     elif c == "hoja":
         from .render import hoja
         v = Video(a.video)
@@ -162,6 +170,12 @@ def main():
             A.respaldar(v)
         elif a.accion == "hoja":
             A.hoja_fuente(v, a.args[0])
+    elif c == "memes":
+        from . import memes as ME
+        if a.args[:1] == ["bajar"]:
+            ME.bajar(a.args[1:] or None, a.force)
+        else:
+            ME.listar(a.args)
     elif c == "preview":
         from .preview import preview
         preview(a.estilo, not a.final, a.tema)

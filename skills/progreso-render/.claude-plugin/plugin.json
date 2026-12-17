@@ -1,0 +1,6 @@
+{
+  "name": "progreso-render",
+  "version": "0.1.0",
+  "description": "Muestra el progreso de ./tl render en la barra de estado y en un panel (/renders)",
+  "types": "./types/index.d.ts"
+}

@@ -1,7 +1,7 @@
 ---
 nombre: Historia en 1 video
 voz: narrador-comics
-ejemplo: 2026-12-dune-1-y-2-resumen
+ejemplo: 025-2026-12-dune-1-y-2-resumen
 ---
 
 # Historia en 1 video

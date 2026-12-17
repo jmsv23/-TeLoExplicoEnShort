@@ -1,6 +1,6 @@
 # Mejora: mod para monitorear el progreso de los renders
 
-**Estado:** propuesta (14-dic-2026). Se hará después de entregar los videos de Dune.
+**Estado:** implementada (15-dic-2026): `motor/progreso.py` y el mod `skills/progreso-render/`. El panel se abre solo al empezar un render; `/renders` lo abre a mano.
 **Esfuerzo estimado:** ~1 hora.
 
 ## Problema
@@ -21,7 +21,7 @@ Un render del largo tarda varios minutos y la única forma de seguirlo es espera
 
 ```json
 {
-  "video": "2026-12-dune-1-y-2-resumen",
+  "video": "025-2026-12-dune-1-y-2-resumen",
   "pieza": "largo",
   "modo": "draft",
   "paso": "video",

@@ -30,23 +30,28 @@
   .prod { position: absolute; left: 0; right: 0; bottom: 46px; display: flex; align-items: center; justify-content: center;
           gap: 16px; font-family: Brico; font-weight: 500; font-size: 26px; color: #3a3a36; }
   .prod img { height: 40px; }
+  /* El Anónimo: misma burbuja y lugar que en el video (abajo a la izquierda) */
+  .anon { position: absolute; left: 40px; top: 836px; width: 204px; height: 204px; }
+  .anon img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #signo { transform-origin: 49.5% 46.4%; }
 </style>
 </head>
 <body>
-<!-- Pantalla final del canal (regla del 2-dic-2026). 10 s con la voz del narrador invitando a suscribirse y a ver otro video, para los elementos de pantalla final de YouTube:
+<!-- Pantalla final del canal (regla del 2-dic-2026; 14 s y El Anónimo desde el 16-dic-2026). Voz de El Anónimo invitando a suscribirse, a unirse a «los anónimos» y a ver otro video, para los elementos de pantalla final de YouTube:
      video recomendado (zona izquierda) y suscripción (círculo con el logo). Crédito discreto de Horizonte Studio abajo.
      El motor la pega al final de cada largo (motor/render.py → pantalla_final). -->
-<div id="root" data-composition-id="main" data-start="0" data-duration="10.0" data-width="1920" data-height="1080">
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.0" data-width="1920" data-height="1080">
   <img class="bg" src="assets/portada.png" />
   <div class="velo"></div>
   <div class="titulo" id="tit">¿QUIERES MÁS? <b>MIRA ESTO</b></div>
   <div class="vid" id="vid"><span>▶ VIDEO RECOMENDADO</span></div>
   <div class="sub" id="sub"><img src="assets/perfil.png" /></div>
   <div class="sublbl" id="sublbl">SUSCRÍBETE<small>@TeLoExplicoEnShort</small></div>
+  <div class="anon" id="anon"><img src="assets/anonimo-base.png" /><img id="signo" src="assets/anonimo-signo.png" /></div>
   <div class="prod" id="prod">Producido por <img src="assets/lockup-recto-light.svg" /> · enlace en la descripción</div>
-  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="10.0" data-track-index="2" data-volume="0.22"></audio>
-  <!-- «¿Te gustó? Suscríbete para no perderte lo que viene. Y aquí te dejo otro video que te va a encantar.» (narrador-comics) -->
-  <audio id="voz" class="clip" src="assets/voz-cierre.wav" data-start="0.6" data-duration="5.8" data-track-index="3" data-volume="1"></audio>
+  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="14.0" data-track-index="2" data-volume="0.22"></audio>
+  <!-- «Soy El Anónimo. Esto fue Te Lo Explico En Short: la cultura pop, sin secretos… o casi. Suscríbete y únete a los anónimos. Y aquí te dejo otro video que te va a encantar.» (narrador-comics) -->
+  <audio id="voz" class="clip" src="assets/voz-cierre.wav" data-start="0.6" data-duration="12.0" data-track-index="3" data-volume="1"></audio>
 </div>
 <script>
   const tl = gsap.timeline({ paused: true });
@@ -55,8 +60,11 @@
     .fromTo("#sub", { autoAlpha: 0, scale: 0.85 }, { autoAlpha: 1, scale: 1, duration: 0.55, ease: "back.out(1.6)" }, 0.45)
     .fromTo("#sublbl", { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.4 }, 0.7)
     .fromTo("#prod", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.6 }, 1.0)
-    .fromTo(".bg", { scale: 1.0 }, { scale: 1.04, duration: 10.0, ease: "none" }, 0)
-    .to("#root", { autoAlpha: 1, duration: 0.01 }, 9.99);
+    .fromTo("#anon", { autoAlpha: 0, scale: 0.6 }, { autoAlpha: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 0.3)
+    .to("#signo", { keyframes: Array.from({ length: 60 }, (_, i) => ({ rotation: i % 2 ? -4 : 4, scale: 1 + (i % 3) * 0.05, duration: 0.2 })), ease: "sine.inOut" }, 0.6)
+    .to("#signo", { rotation: 0, scale: 1, duration: 0.2 }, 12.6)
+    .fromTo(".bg", { scale: 1.0 }, { scale: 1.04, duration: 14.0, ease: "none" }, 0)
+    .to("#root", { autoAlpha: 1, duration: 0.01 }, 13.99);
   window.__timelines = window.__timelines || {};
   window.__timelines["main"] = tl;
 </script>

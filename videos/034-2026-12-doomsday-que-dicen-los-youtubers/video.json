@@ -1,0 +1,192 @@
+{
+ "titulo": "Avengers: Doomsday: qué dicen los youtubers (sin spoilers)",
+ "fecha": "2026-12-16",
+ "formato": "largo+short",
+ "estilo": "comic",
+ "voz": null,
+ "registro": "casual",
+ "serie": null,
+ "piezas": [
+  {
+   "id": "largo",
+   "tipo": "largo",
+   "comic": {
+    "partes": [
+     [
+      "p1",
+      [
+       "hook",
+       "c1"
+      ]
+     ],
+     [
+      "p2",
+      [
+       "c2",
+       "c3"
+      ]
+     ],
+     [
+      "p3",
+      [
+       "pregunta",
+       "c4",
+       "c5"
+      ]
+     ],
+     [
+      "p4",
+      [
+       "c6",
+       "cierre"
+      ]
+     ]
+    ],
+    "dias": "ESTRENO: 17 DIC",
+    "placa": [
+     "c(\\d+)",
+     "TEMA",
+     6
+    ]
+   },
+   "partes": true,
+   "clip_lufs": -19
+  },
+  {
+   "id": "short-01",
+   "tipo": "short",
+   "slug": "doomsday-critica-vs-youtubers",
+   "comic": {
+    "partes": [
+     [
+      "s1",
+      [
+       "short"
+      ]
+     ]
+    ],
+    "dias": "ESTRENO: 17 DIC",
+    "placa": [
+     "^$",
+     "",
+     0
+    ]
+   },
+   "gaps": {
+    "seccion": 0.3,
+    "clip": 0.25,
+    "cola": 0.9
+   },
+   "clip_lufs": -19
+  }
+ ],
+ "musica": {
+  "comic": {
+   "hook": "hook",
+   "c1": "misterio",
+   "c2": "doom",
+   "c3": "accion",
+   "pregunta": "misterio",
+   "c4": "accion",
+   "c5": "misterio",
+   "c6": "misterio",
+   "cierre": "hook",
+   "short": "hook"
+  }
+ },
+ "pronunciacion": [
+  [
+   "Rotten Tomatoes",
+   "Róten Tomeitous"
+  ],
+  [
+   "The Independent",
+   "Di Indipéndent"
+  ],
+  [
+   "Pelicomic",
+   "Pelicómic"
+  ],
+  [
+   "The Top Comics",
+   "Di Top Cómics"
+  ],
+  [
+   "Top Comics",
+   "Top Cómics"
+  ],
+  [
+   "Kandor",
+   "Kandór"
+  ],
+  [
+   "Andru",
+   "Ándru"
+  ],
+  [
+   "Nik Strange",
+   "Nik Stréinch"
+  ],
+  [
+   "Strip Marvel",
+   "Strip Márvel"
+  ],
+  [
+   "EstoEs Combo",
+   "Esto Es Combo"
+  ],
+  [
+   "Age of Ultron",
+   "Éich of Últron"
+  ],
+  [
+   "Ultron",
+   "Últron"
+  ],
+  [
+   "plot twist",
+   "plot tuist"
+  ],
+  [
+   "lowkey",
+   "lóu-kii"
+  ],
+  [
+   "hype",
+   "jáip"
+  ],
+  [
+   "flop",
+   "flop"
+  ],
+  [
+   "CGI",
+   "ci yi ái"
+  ],
+  [
+   "Ok,",
+   "Okéi,"
+  ],
+  [
+   "Ok.",
+   "Okéi."
+  ]
+ ],
+ "estado": {
+  "investigacion": "hecho",
+  "brief": "aprobado",
+  "guion": "aprobado",
+  "assets": "hecho",
+  "voz": {
+   "largo": "hecho",
+   "short-01": "hecho"
+  },
+  "montaje": {
+   "largo": "hecho",
+   "short-01": "hecho"
+  },
+  "entrega": "hecho",
+  "publicado": null
+ },
+ "youtube": {}
+}
